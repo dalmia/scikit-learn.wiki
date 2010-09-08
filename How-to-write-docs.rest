@@ -39,3 +39,26 @@ The class should have a docstring with the fields Parameters, Attributes, Exampl
     OtherClass
     """
 ```
+
+The fit method
+===========
+
+The fit method should also be documented, at least a description (even if it seems obvious) and the list of parameters. Something like
+
+```python
+
+    def fit(self, X, Y):
+        """
+        Fit the SVM model according to the given training data and parameters.
+
+        Parameters
+        ----------
+        X : array-like, shape = [n_samples, n_features]
+            Training vector, where n_samples in the number of samples and
+            n_features is the number of features.
+        Y : array, shape = [n_samples]
+            Target values (integers in classification, real numbers in
+            regression)
+
+        """
+```
