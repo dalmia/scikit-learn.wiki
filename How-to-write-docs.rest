@@ -1,7 +1,13 @@
 Some guidelines on writing documentation
 
+===================
 Docstrings for estimators
-----------------------------
+===================
+
+Some guidelines on documenting estimators via docstring. 
+
+Class docstring
+===========
 
 The class should have a docstring with the fields Parameters, Attributes, Examples, See also. Example:
 
@@ -41,7 +47,7 @@ The class should have a docstring with the fields Parameters, Attributes, Exampl
 ```
 
 The fit method
-------------------
+===========
 
 The fit method should also be documented, at least a description (even if it seems obvious) and the list of parameters. Something like
 
@@ -62,3 +68,6 @@ The fit method should also be documented, at least a description (even if it see
 
         """
 ```
+
+The predict method
+==============
