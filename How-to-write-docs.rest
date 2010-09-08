@@ -1,9 +1,8 @@
+====================
+How to write documentation
+====================
 
-===================
-Docstrings for estimators
-===================
-
-Some guidelines on documenting estimators via docstring. 
+Some guidelines on documenting estimators. 
 
 Class docstring
 ===========
@@ -94,7 +93,6 @@ The predict method should also be documented in a similar way:
         """
 ```
 
-===========
 The RST docs
 ===========
 
