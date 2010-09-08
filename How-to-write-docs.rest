@@ -1,5 +1,4 @@
 
-
 ===================
 Docstrings for estimators
 ===================
@@ -94,3 +93,9 @@ The predict method should also be documented in a similar way:
         C : array, shape = [n_samples]
         """
 ```
+
+===========
+The RST docs
+===========
+
+TODO
