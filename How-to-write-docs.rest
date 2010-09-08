@@ -1,4 +1,4 @@
-Some guidelines on writing documentation
+
 
 ===================
 Docstrings for estimators
@@ -49,7 +49,7 @@ The class should have a docstring with the fields Parameters, Attributes, Exampl
 The fit method
 ===========
 
-The fit method should also be documented, at least a description (even if it seems obvious) and the list of parameters. Something like
+The fit method should also be documented, at least a description (even if it seems obvious) and the list of parameters and the return parameters. Something like
 
 ```python
 
@@ -65,9 +65,32 @@ The fit method should also be documented, at least a description (even if it see
         Y : array, shape = [n_samples]
             Target values (integers in classification, real numbers in
             regression)
-
+        
+       Returns
+       --------
+       self
         """
 ```
 
 The predict method
 ==============
+
+The predict method should also be documented in a similar way:
+
+```python
+    def predict(self, T):
+        """
+        This function does classification on an array of
+        test vectors T.
+
+
+        Parameters
+        ----------
+        T : array-like, shape = [n_samples, n_features]
+
+
+        Returns
+        -------
+        C : array, shape = [n_samples]
+        """
+```
