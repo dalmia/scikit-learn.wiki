@@ -1,10 +1,9 @@
-= Coding Sprint,  ?? Sept. 2010 =
+Paris coding Sprint,  8-9 Sept. 2010
+==========================
 
 Place:
 
- channel #scikit-learn, on irc.freenode.org. If you do not have an IRC client or behind a firewall, check out http://webchat.freenode.net/
-
-room to be determined.
+  INRIA research center in Saclay-Ile de France, also in channel #scikit-learn, on irc.freenode.org. Room to be determined.
 
 Some ideas:
 
@@ -41,7 +40,8 @@ Some ideas:
 ----
 
 
-= 0.4 Coding Sprint,  16 & 17  June 2010 =
+0.4 Coding Sprint,  16 & 17  June 2010
+=============================
 
 Place:
 
