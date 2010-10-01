@@ -93,6 +93,10 @@ The predict method should also be documented in a similar way:
         """
 ```
 
+Misc
+====
+When documenting estimated parameters, they should be sourrunded by the characters \`\` , or sphinx will interpret them as a link
+
 The RST docs
 ===========
 
