@@ -6,11 +6,10 @@ Clustering
 Scipy has some clustering algorithms, but it is essential for us that these algorithms work on graphs. The project should implement some of the algorithms:
 
 Hierarchical clustering
-Mixture models (MMs), typically Gaussian MMs
 Spectral clustering -> see manifold learning
 This page has a complete list of cluster algorithms. The spectrum is rather broad, so to be realistic the proposal should contain only a proper subset of this list.
 
-Concerning the Gaussian Mixture Models, an implementation is already available in SL (scikits.learn.em, and another one in nipy), but it offers a limited number of parameterisations. Stochastic implementation would be desirable to complement the existing EM procedure, and regularization would be a plus:
+
 
 References
 ---------------
