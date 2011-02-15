@@ -6,4 +6,4 @@ Welcome to the scikit-learn wiki!
 
 People:
 
-[[FabianPedregosa]]
+[[Fabian Pedregosa]]
