@@ -1,3 +1,5 @@
+Blog: http://fseoane.net
+
 Things I'm working on:
 
   - Manifold learning (and k-nearest neighbors)
