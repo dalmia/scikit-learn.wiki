@@ -1,4 +1,4 @@
-Blog: http://fseoane.net
+Blog: [[http://fseoane.net/blog/]]
 
 Things I'm working on:
 
