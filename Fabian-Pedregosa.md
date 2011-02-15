@@ -4,6 +4,7 @@ Things I'm working on:
 
   - Manifold learning (and k-nearest neighbors)
 
+
 Future work (hopefully before June 2011):
 
   - Implement KKT conditions for Lasso and ElasticNet
