@@ -7,7 +7,7 @@ Things I'm working on:
 
 Future work (hopefully before June 2011):
 
-  - Implement KKT conditions for Lasso and ElasticNet
+  - Implement active sets (KKT conditions) in coordinate descent implementations for Lasso and ElasticNet
   - Work some more in the API of Gaussian Mixture Models
   - Make Sparse Affinity Propagation faster
   - See how Spectral clustering could benefit from function implemented in pyamg
