@@ -9,5 +9,5 @@ Future work (hopefully before June 2011):
 
   - Implement active sets (KKT conditions) in coordinate descent implementations for Lasso and ElasticNet
   - Work some more in the API of Gaussian Mixture Models
-  - Make Sparse Affinity Propagation faster
+  - Implement Affinity Propagation for sparse data.
   - See how Spectral clustering could benefit from function implemented in pyamg
