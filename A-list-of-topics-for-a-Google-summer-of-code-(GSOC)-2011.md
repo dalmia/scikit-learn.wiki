@@ -1,6 +1,6 @@
 **Online learning**
 
-Mentor : O. Grisel ?
+Mentor : O. Grisel
 
 **Boosting**
 
