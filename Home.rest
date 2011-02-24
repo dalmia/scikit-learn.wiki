@@ -10,4 +10,4 @@ People:
 
 GSOC:
 
-[[Possible topics for a GSOC]]
+[[A-list-of-topics-for-a-Google-summer-of-code-(GSOC)-2011]]
