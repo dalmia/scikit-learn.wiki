@@ -7,3 +7,7 @@ Welcome to the scikit-learn wiki!
 People:
 
 [[Fabian Pedregosa]]
+
+GSOC:
+
+[[Possible topics for a GSOC]]
