@@ -12,7 +12,7 @@ See [this thread on the mailing list](http://sourceforge.net/mailarchive/forum.p
 
 **Boosting**
 
-Mentor : ? Satra?
+Mentor : Satra
 
 **Manifold learning**
 
@@ -34,7 +34,9 @@ Vlad candidate?
 
 **Random forest**
 
-Mentor : ?
+Mentor : Satra 
+
+(there is already a preliminary implementation in my fork) i would combine this with boosting/bagging
 
 **Locality Sensitive Hashing**
 
