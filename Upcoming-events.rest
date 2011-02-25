@@ -2,6 +2,24 @@
 Sprint planning
 ============
 
+Coding Sprint,  end of March 2011
+================================
+
+Places
+--------
+
+  * In Paris: at Logilab's
+  * On IRC
+
+Tasks
+------
+
+  * Improve test coverage
+
+_____
+
+**Past sprints**
+
 Paris coding Sprint,  8-9 Sept. 2010
 ==========================
 
