@@ -16,7 +16,7 @@ Mentor : ? Satra?
 
 **Manifold learning**
 
-Mentor : ?
+Mentor : [[Fabian Pedregosa]]
 
 **Dictionary Learning a.k.a. Sparse Coding**
 
