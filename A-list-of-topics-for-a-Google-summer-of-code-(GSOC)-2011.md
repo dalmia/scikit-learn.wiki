@@ -18,9 +18,17 @@ Mentor : ? Satra?
 
 Mentor : ?
 
-**Dictionary Learning**
+**Dictionary Learning a.k.a. Sparse Coding**
 
-Mentor : Gael Varoquaux, Alex Gramfort
+Mentor : Gael Varoquaux, Alex Gramfort, Alex Passos
+
+Some useful ressources with compatible License:
+
+- [Sparse PCA gist](https://gist.github.com/800069)
+
+- [Another gist by A. Passos](https://gist.github.com/799628)
+
+- NMF + Hoyer method in [milk](https://github.com/luispedro/milk)
 
 Vlad candidate?
 
