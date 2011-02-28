@@ -1,0 +1,1 @@
+If sphinx refuses to work generate reference for functions, use sphinx 1.0.0 (which seems to work fine).
