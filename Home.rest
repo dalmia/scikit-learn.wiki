@@ -4,7 +4,9 @@ Welcome to the scikit-learn wiki!
 
 [[SprintPlanning | Upcoming events]]
 
-[[DeveloperResources]]
+[[Developer-Resources]]
+
+[[How-to-write-docs]]
 
 People:
 
