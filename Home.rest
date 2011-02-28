@@ -4,6 +4,8 @@ Welcome to the scikit-learn wiki!
 
 [[SprintPlanning | Upcoming events]]
 
+[[DeveloperResources]]
+
 People:
 
 [[Fabian Pedregosa]]
