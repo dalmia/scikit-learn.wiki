@@ -15,6 +15,7 @@ Tasks
 ------
 
   * Improve test coverage
+  * Logging
 
 _____
 
