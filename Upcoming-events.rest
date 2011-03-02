@@ -9,13 +9,29 @@ Places
 --------
 
   * In Paris: at Logilab's
+  * In Boston at MIT
   * On IRC
 
 Tasks
-------
+-----
 
   * Improve test coverage
   * Logging
+
+Possible Tasks
+--------------
+
+  * Random Forest
+  * Matrix factorization
+  * Fused Lasso
+  * Hierarchical Clustering
+  * Partial Least Squares
+  * Group Lasso
+  * MultiTask Lasso
+  * KMeans with triangular inequality
+  * Add transform to LDA + pipe LDA with covariance estimator
+  * Manifold learning
+  * Bayesian classification (e.g. RVM)
 
 _____
 
