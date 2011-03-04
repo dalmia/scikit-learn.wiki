@@ -6,8 +6,6 @@ Welcome to the scikit-learn wiki!
 
 [[Developer-Resources]]
 
-[[How-to-write-docs]]
-
 People:
 
 [[Fabian Pedregosa]]
