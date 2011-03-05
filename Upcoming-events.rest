@@ -24,7 +24,7 @@ Possible Tasks
   * Random Forest
   * Matrix factorization
   * Fused Lasso
-  * Hierarchical Clustering
+  * Hierarchical Clustering (merge in the hcluster2 branch of agramfort and GaelVaroquaux)
   * Partial Least Squares
   * Group Lasso
   * MultiTask Lasso
