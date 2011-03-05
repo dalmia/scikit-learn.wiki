@@ -2,8 +2,8 @@
 Sprint planning
 ============
 
-Coding Sprint,  end of March 2011
-================================
+Coding Sprint,  1 April 2011
+============================
 
 Places
 --------
@@ -22,16 +22,18 @@ Possible Tasks
 --------------
 
   * Random Forest
-  * Matrix factorization
+  * Matrix factorization (Sparse PCA, NNMF)
   * Fused Lasso
   * Hierarchical Clustering (merge in the HCluster v2 pull request)
-  * Partial Least Squares
+  * Partial Least Squares (merge PLS pull request)
   * Group Lasso
   * MultiTask Lasso
   * KMeans with triangular inequality
   * Add transform to LDA + pipe LDA with covariance estimator
   * Manifold learning
   * Bayesian classification (e.g. RVM)
+  * Anything you can think of, like code you already have and would like to be included in the scikit
+  * Any issue in this list : https://github.com/scikit-learn/scikit-learn/issues
 
 _____
 
