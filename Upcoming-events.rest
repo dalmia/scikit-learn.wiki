@@ -15,25 +15,43 @@ Places
 Tasks
 -----
 
-  * Improve test coverage
-  * Logging
+In addition to the tasks listed below, it is useful to consider any issue in this list : https://github.com/scikit-learn/scikit-learn/issues
 
-Possible Tasks
---------------
+Easy
+......
+
+  * Improve test coverage
+
+Not requiring expertise in machine learning
+............................................
+
+  * Logging
+  * Prettify the PDF documentation - for instance modify the LaTeX stylesheet so that blocks are less ugly.
+
+Branch merging
+...............
+
+A lot of good work is waiting for small fixes in branches:
+
+  * Hierarchical Clustering (merge in the HCluster v2 pull request)
+
+
+Machine learning tasks
+..........................
+
+  * Matrix factorization (Sparse PCA, NNMF)
+  * Add transform to LDA + pipe LDA with covariance estimator
+
+More ambitious/long term tasks
+...............................
 
   * Random Forest
-  * Matrix factorization (Sparse PCA, NNMF)
   * Fused Lasso
-  * Hierarchical Clustering (merge in the HCluster v2 pull request)
-  * Partial Least Squares (merge PLS pull request)
   * Group Lasso
   * MultiTask Lasso
   * KMeans with triangular inequality
-  * Add transform to LDA + pipe LDA with covariance estimator
   * Manifold learning
   * Bayesian classification (e.g. RVM)
-  * Anything you can think of, like code you already have and would like to be included in the scikit
-  * Any issue in this list : https://github.com/scikit-learn/scikit-learn/issues
 
 _____
 
