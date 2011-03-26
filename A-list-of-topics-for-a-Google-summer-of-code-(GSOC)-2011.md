@@ -1,4 +1,6 @@
-# Online learning
+# A list of topics for a Google summer of code (GSOC) 2011
+
+## Online learning
 
  Mentor : O. Grisel
 
@@ -10,7 +12,7 @@
  - online clustering with sequential k-means
  - generalized linear model fitting with Stochastic Gradient Descent (both for regression and classification)
 
-# Dictionary Learning a.k.a. Sparse Coding
+## Dictionary Learning a.k.a. Sparse Coding
 
  Mentor : Gael Varoquaux, Alex Gramfort, Alex Passos
 
@@ -24,30 +26,30 @@
 
  Vlad candidate?
 
-# Boosting
+## Boosting
 
  Mentor : Satra
 
-# Manifold learning
+## Manifold learning
 
  Mentor : [[Fabian Pedregosa]]
 
-# Random forest
+## Random forest
 
  Mentor : Satra 
 
  (there is already a preliminary implementation in my fork) i would combine this with boosting/bagging
 
-# Locality Sensitive Hashing
+## Locality Sensitive Hashing
 
  Mentor : Mathieu Blondel?
 
  There is an LSH implementation in pybrain (pybrain/supervised/knn/lsh)
 
-# Command line interface
+## Command line interface
 
  Mentor : ?
 
-# Interaction with mldata.org
+## Interaction with mldata.org
 
  Mentor : ?
