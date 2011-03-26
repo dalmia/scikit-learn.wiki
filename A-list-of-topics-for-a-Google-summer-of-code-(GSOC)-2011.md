@@ -1,4 +1,4 @@
-**Online learning**
+# Online learning
 
  Mentor : O. Grisel
 
@@ -10,15 +10,7 @@
  - online clustering with sequential k-means
  - generalized linear model fitting with Stochastic Gradient Descent (both for regression and classification)
 
-**Boosting**
-
- Mentor : Satra
-
-**Manifold learning**
-
- Mentor : [[Fabian Pedregosa]]
-
-**Dictionary Learning a.k.a. Sparse Coding**
+# Dictionary Learning a.k.a. Sparse Coding
 
  Mentor : Gael Varoquaux, Alex Gramfort, Alex Passos
 
@@ -32,22 +24,30 @@
 
  Vlad candidate?
 
-**Random forest**
+# Boosting
+
+ Mentor : Satra
+
+# Manifold learning
+
+ Mentor : [[Fabian Pedregosa]]
+
+# Random forest
 
  Mentor : Satra 
 
  (there is already a preliminary implementation in my fork) i would combine this with boosting/bagging
 
-**Locality Sensitive Hashing**
+# Locality Sensitive Hashing
 
  Mentor : Mathieu Blondel?
 
  There is an LSH implementation in pybrain (pybrain/supervised/knn/lsh)
 
-**Command line interface**
+# Command line interface
 
  Mentor : ?
 
-**Interaction with mldata.org**
+# Interaction with mldata.org
 
  Mentor : ?
