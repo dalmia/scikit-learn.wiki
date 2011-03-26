@@ -12,7 +12,7 @@ Places
 People present
 ================
 
-Please add skills/interests or planned task, to facilitate the sprint organization and pairing of people on tasks.
+Please add skills/interests or planned task, to facilitate the sprint organization and pairing of people on tasks. To share knowledge as much as possible, it would be ideal to have pair-like programming of 2 people on a task, with different skills.
 
 * Gaël Varoquaux: task: code review, pair programming on specific task where needed.
 * Julien Miotte
