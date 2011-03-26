@@ -13,6 +13,8 @@ People present
 ================
 
 * Gaël Varoquaux: task: code review, pair programming on specific task where needed.
+* Julien Miotte
+* Feth Arezki
 
 Tasks
 ======
