@@ -33,6 +33,8 @@ Not requiring expertise in machine learning
 
   * **Logging**: create a logger (using the standard libary's 'logging' module) for the scikit learn and a couple of simple print functions to replace 'print calls' through out the scikit. Talk to **Gael Varoquaux** about this task.
   * **Prettify the PDF documentation** - for instance modify the LaTeX stylesheet so that blocks are less ugly. Talk to **Gael Varoquaux** about this task.
+  * **Multiple figures in documentation examples**: when generating the documentation, figures plotted via matplotlib are captured using the code in doc/sphinxext/gen_rst.py. However, currently only the first figure is captured. It would be nice to capture all the figures.
+ * **Restore the 'source' link on the documentation**: the html template does not give a 'source' link to the rst source of the file. This should be added back.
 
 Branch merging
 -----------------
