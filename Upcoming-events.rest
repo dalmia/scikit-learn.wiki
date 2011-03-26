@@ -10,7 +10,7 @@ Places
 
   * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_)
   * In Boston at MIT
-  * On IRC
+  * On IRC (#scikit-learn on irc.freenode.net)
 
 Tasks
 -----
