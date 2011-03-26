@@ -18,7 +18,7 @@ At Logilab, Paris:
 
 * Gaël Varoquaux: task: code review, pair programming on specific task where needed.
 * Julien Miotte
-* Feth Arezki
+* Feth Arezki: could help with coding (w/ the logger?), LaTeX. Interested in learning about scikit.
 * Nelle Varoquaux
 * Fabian Pedregosa
 * Vincent Michel
