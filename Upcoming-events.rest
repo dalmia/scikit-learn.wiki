@@ -8,7 +8,7 @@ Coding Sprint,  1 April 2011
 Places
 --------
 
-  * In Paris: at Logilab's (`104 boulevard blanqui, paris<http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_)
+  * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_)
   * In Boston at MIT
   * On IRC
 
