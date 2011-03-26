@@ -6,13 +6,15 @@ Places
 =========
 
   * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_)
-  * In Boston at MIT
+  * In Boston at MIT (36-537: 5th floor of `building 36 <http://whereis.mit.edu/?go=36>`_
   * On IRC (#scikit-learn on irc.freenode.net)
 
 People present
 ================
 
 Please add skills/interests or planned task, to facilitate the sprint organization and pairing of people on tasks. To share knowledge as much as possible, it would be ideal to have pair-like programming of 2 people on a task, with different skills.
+
+At Logilab, Paris:
 
 * Gaël Varoquaux: task: code review, pair programming on specific task where needed.
 * Julien Miotte
@@ -21,7 +23,7 @@ Please add skills/interests or planned task, to facilitate the sprint organizati
 * Fabian Pedregosa
 * Vincent Michel
 
-at MIT, Boston:
+At MIT, Boston:
 
 * Alexandre Gramfort: task: code review and pair programming
 * Demian Wassermann: task: Gaussian Processes with sparse data
