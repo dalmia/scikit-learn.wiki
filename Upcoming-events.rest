@@ -19,6 +19,15 @@ Please add skills/interests or planned task, to facilitate the sprint organizati
 * Feth Arezki
 * Nelle Varoquaux
 * Fabian Pedregosa
+* Vincent Michel
+
+at MIT, Boston:
+
+* Alexandre Gramfort: task: code review and pair programming
+* Demian Wassermann: task: Gaussian Processes with sparse data
+* Satra Ghosh: task: Ensemble Learning, random forests
+* Nico Pinto
+* Pietro Berkes
 
 Tasks
 ======
