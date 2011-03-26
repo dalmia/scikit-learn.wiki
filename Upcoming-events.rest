@@ -20,13 +20,13 @@ In addition to the tasks listed below, it is useful to consider any issue in thi
 Easy
 ......
 
-  * Improve test coverage
+  * Improve test coverage: run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
 
 Not requiring expertise in machine learning
 ............................................
 
-  * Logging
-  * Prettify the PDF documentation - for instance modify the LaTeX stylesheet so that blocks are less ugly.
+  * Logging: create a logger (using the standard libary's 'logging' module) for the scikit learn and a couple of simple print functions to replace 'print calls' through out the scikit. Talk to **Gael Varoquaux** about this task.
+  * Prettify the PDF documentation - for instance modify the LaTeX stylesheet so that blocks are less ugly. Talk to **Gael Varoquaux** about this task.
 
 Branch merging
 ...............
