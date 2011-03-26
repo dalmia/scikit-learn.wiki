@@ -18,6 +18,7 @@ Please add skills/interests or planned task, to facilitate the sprint organizati
 * Julien Miotte
 * Feth Arezki
 * Nelle Varoquaux
+* Fabian Pedregosa
 
 Tasks
 ======
@@ -29,6 +30,8 @@ Easy
 
   * **Improve test coverage**: Run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
 
+  * **Py3k support**: Almost everything is in the pull request Py3k, it just remains to check some failing tests in joblib and backport the latest joblib into the source tree (I'm not sure the status of this)
+
 Not requiring expertise in machine learning
 ----------------------------------------------
 
@@ -36,6 +39,7 @@ Not requiring expertise in machine learning
   * **Prettify the PDF documentation** - for instance modify the LaTeX stylesheet so that blocks are less ugly. Talk to **Gael Varoquaux** about this task.
   * **Multiple figures in documentation examples**: when generating the documentation, figures plotted via matplotlib are captured using the code in doc/sphinxext/gen_rst.py. However, currently only the first figure is captured. It would be nice to capture all the figures.
   * **Restore the 'source' link on the documentation**: the html template does not give a 'source' link to the rst source of the file. This should be added back.
+  * **Thumbnails for examples** : It would be cool to have thumbnails generated for the examples 'a la matplotlib'.
 
 Branch merging
 -----------------
