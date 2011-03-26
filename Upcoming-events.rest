@@ -12,7 +12,7 @@ Places
 People present
 ================
 
-* Gaël Varoquaux
+* Gaël Varoquaux: task: code review, pair programming on specific task where needed.
 
 Tasks
 ======
