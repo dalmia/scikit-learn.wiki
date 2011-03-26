@@ -36,6 +36,7 @@ Branch merging
 A lot of good work is waiting for small fixes in branches:
 
   * **merge Hierarchical Clustering** (merge in the HCluster v2 pull request)
+  * **merge LDA improvements**
 
 
 Machine learning tasks
