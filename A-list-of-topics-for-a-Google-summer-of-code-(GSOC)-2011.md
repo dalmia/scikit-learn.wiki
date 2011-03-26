@@ -14,7 +14,7 @@
 
 ## Dictionary Learning a.k.a. Sparse Coding
 
- Mentor : Gael Varoquaux, Alex Gramfort, Alex Passos
+ Mentor : Gael Varoquaux, Alex Gramfort
 
  Some useful ressources with compatible License:
 
