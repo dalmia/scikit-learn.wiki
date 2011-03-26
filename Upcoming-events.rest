@@ -41,6 +41,7 @@ A lot of good work is waiting for small fixes in branches:
 Machine learning tasks
 -------------------------
 
+  
   * Matrix factorization (Sparse PCA, NNMF)
   * Add transform to LDA + pipe LDA with covariance estimator
 
