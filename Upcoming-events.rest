@@ -17,6 +17,7 @@ Please add skills/interests or planned task, to facilitate the sprint organizati
 * Gaël Varoquaux: task: code review, pair programming on specific task where needed.
 * Julien Miotte
 * Feth Arezki
+* Nelle Varoquaux
 
 Tasks
 ======
