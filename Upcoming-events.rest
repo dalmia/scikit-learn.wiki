@@ -52,6 +52,7 @@ Not requiring expertise in machine learning
   * **Restore the 'source' link on the documentation**: the html template does not give a 'source' link to the rst source of the file. This should be added back.
   * **Thumbnails for examples** : It would be cool to have thumbnails generated for the examples 'a la matplotlib'.
   * **data downloading cleaning**: running the examples and building the docs can download a lot of data. We need to hunt down every data downloading step and rationalize it so that it does leave unnecessary files behind (such as zip files that have been expanded) or download files in different locations: the scikit tree is starting to take a lot of space on disk.
+  * **Rationalize images in documentation**: we have 56Mo of images generated in the documentation (doc/_build/html/_images). First we should save jpg instead of pngs: it shrinks this directory to 45Mo (not a huge gain, granted). Second there is many times the same file saved. I need to understand what is going on, and fix that.
 
 Branch merging
 -----------------
