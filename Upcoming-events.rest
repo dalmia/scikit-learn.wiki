@@ -51,6 +51,7 @@ Not requiring expertise in machine learning
   * **Multiple figures in documentation examples**: when generating the documentation, figures plotted via matplotlib are captured using the code in doc/sphinxext/gen_rst.py. However, currently only the first figure is captured. It would be nice to capture all the figures.
   * **Restore the 'source' link on the documentation**: the html template does not give a 'source' link to the rst source of the file. This should be added back.
   * **Thumbnails for examples** : It would be cool to have thumbnails generated for the examples 'a la matplotlib'.
+  * **data downloading cleaning**: running the examples and building the docs can download a lot of data. We need to hunt down every data downloading step and rationalize it so that it does leave unnecessary files behind (such as zip files that have been expanded) or download files in different locations: the scikit tree is starting to take a lot of space on disk.
 
 Branch merging
 -----------------
