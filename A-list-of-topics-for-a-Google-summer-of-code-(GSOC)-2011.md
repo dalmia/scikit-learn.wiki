@@ -16,6 +16,14 @@
 
  Mentor : Gael Varoquaux, Alex Gramfort
 
+The objective is to bring to the scikit some recent yet very popular
+methods known as Dictionary Learning or Sparse Coding. It involves
+heavy numerical computing and has many applications from general signal/image
+processing to very applied topics such as biomedical imaging. The
+project will start from existing code snippets (see below)
+and will require to make some design decision to keep
+the API simple yet powerful as the rest of the scikit.
+
  Some useful ressources with compatible License:
 
  - [Sparse PCA gist](https://gist.github.com/800069)
@@ -23,8 +31,6 @@
  - [Another gist by A. Passos](https://gist.github.com/799628)
 
  - NMF + Hoyer method in [milk](https://github.com/luispedro/milk)
-
- Vlad candidate?
 
 ## Boosting
 
