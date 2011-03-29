@@ -34,7 +34,7 @@ At MIT, Boston:
 
 At IRC (from around 9am Brasília time (GMT-3):
 
-* Alexandre Passos:
+* Alexandre Passos: task: dirichlet process mixture of gaussian models
 * Vlad Niculae: task: matrix factorization
 Tasks
 ======
