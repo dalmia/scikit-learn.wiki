@@ -58,4 +58,4 @@ the API simple yet powerful as the rest of the scikit.
 
 ## Interaction with mldata.org
 
- Mentor : ?
+ Mentor : Vincent Michel?
