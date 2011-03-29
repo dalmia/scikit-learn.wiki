@@ -73,6 +73,7 @@ Machine learning tasks
 -------------------------
 
   * **Improve the documentation**: You understand some aspects machine-learning. You can help making the scikit rock without writing a line of code: http://scikit-learn.sourceforge.net/developers/index.html#documentation
+  * **libsvm/liblinear internal CV**: liblinear and libsvm have internal cross-validation loop functions that are very efficient. They should be exposed in Python and corresponding 'CV' objects should be created.
   * **Mini-batch kmeans**: algorithm 1 of http://www.eecs.tufts.edu/~dsculley/papers/fastkmeans.pdf this should be of moderate difficulty and could give great speed improvements to the kmeans
   * Matrix factorization (Sparse PCA, NNMF)
   * Add transform to LDA + pipe LDA with covariance estimator
