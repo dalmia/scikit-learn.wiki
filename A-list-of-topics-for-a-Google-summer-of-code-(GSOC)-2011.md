@@ -52,6 +52,8 @@ the API simple yet powerful as the rest of the scikit.
 
  There is an LSH implementation in pybrain (pybrain/supervised/knn/lsh)
 
+ This should be combined with implementing hash kernels, to be able to use LSH for a larger purpose than nearest neighbors searches.
+
 ## Command line interface
 
  Mentor : ?
