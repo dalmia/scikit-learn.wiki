@@ -19,7 +19,7 @@ At Logilab, Paris (from 9H to 19H):
 * Gaël Varoquaux: task: code review, pair programming on specific task where needed.
 * Julien Miotte
 * Feth Arezki: could help with coding (w/ the logger?), LaTeX. Interested in learning about scikit.
-* Nelle Varoquaux
+* Nelle Varoquaux: task: minibatch k-means
 * Fabian Pedregosa
 * Vincent Michel: task: code review, pair programming. features: ward's clustering.
 * Luis Belmar-Letelier 
@@ -34,7 +34,7 @@ At MIT, Boston:
 
 At IRC (from around 9am Brasília time (GMT-3):
 
-* Alexandre Passos: task: minibatch k-means
+* Alexandre Passos:
 * Vlad Niculae: task: matrix factorization
 Tasks
 ======
