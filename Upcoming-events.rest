@@ -22,6 +22,7 @@ At Logilab, Paris (from 9H to 19H):
 * Nelle Varoquaux
 * Fabian Pedregosa
 * Vincent Michel: task: code review, pair programming. features: ward's clustering.
+* Luis Belmar-Letelier 
 
 At MIT, Boston:
 
