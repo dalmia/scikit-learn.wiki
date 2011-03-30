@@ -34,19 +34,24 @@ the API simple yet powerful as the rest of the scikit.
 
  - NMF + Hoyer method in [milk](https://github.com/luispedro/milk)
 
-## Boosting
+## Ensemble methods: Boosting, Bagging, Random Forests, Super Learners, ... 
 
- Mentor : Satra
+ Focus  : Boosting
+
+ Mentor : Satrajit Ghosh
+
+ Quote: [from ESL - Chapter 10]
+ > Boosting is one of the most powerful learning ideas introduced in the last twenty years. It was originally designed for classification problems, but as will be seen in this chapter, it can profitably be extended to regression as well. The motivation for boosting was a procedure that combines the outputs of many “weak” classifiers to produce a powerful “committee.” From this perspective boosting bears a resemblance to bagging and other committee-based approaches (Section 8.8). However we shall see that the connection is at best superficial and that boosting is fundamentally different.
+
+Objective: The goal would be to implement boosting algorithms, but with constantly keeping the general domain of ensemble learning in mind. The specific aims of the project are to implement: 
+
+ 1. loss functions for classification and regression that are not already there in the package
+ 2. general boosting algorithm that can use off-the shelf classifiers
+ 3. gradient boosting
 
 ## Manifold learning
 
  Mentor : [[Fabian Pedregosa]]
-
-## Random forest
-
- Mentor : Satra 
-
- (there is already a preliminary implementation in my fork) i would combine this with boosting/bagging
 
 ## Locality Sensitive Hashing
 
