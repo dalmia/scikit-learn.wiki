@@ -62,6 +62,7 @@ Not requiring expertise in machine learning
   * **Rationalize images in documentation**: we have 56Mo of images generated in the documentation (doc/_build/html/_images). First we should save jpg instead of pngs: it shrinks this directory to 45Mo (not a huge gain, granted). Second there is many times the same file saved. I need to understand what is going on, and fix that.
   * **BallTree wrapping in Cython**: redo the wrapping of the C++ ball tree code using Cython and make sure that the resulting class is pickleable.
   * **Affinity propagation using sparse matrices**: the affinity propagation algorithm (scikits.learn.cluster.affinity_propagation_) should be able to work on sparse input affinity matrices without converting them to dense. A good implementation should make this efficient on very large data.
+  * **OpenMP**'fied libsvm
 
 Branch merging
 -----------------
