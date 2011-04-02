@@ -19,5 +19,8 @@ https://lists.sourceforge.net/lists/listinfo/scikit-learn-general
 ____
 
 .. image:: http://farm6.static.flickr.com/5016/5583476068_95c101f793.jpg
+  :scale: 50
 .. image:: http://farm6.static.flickr.com/5265/5583474358_9b522420f3.jpg
+  :scale: 50
 .. image:: http://farm6.static.flickr.com/5304/5582885715_8257e7d478.jpg
+  :scale: 50
