@@ -16,6 +16,8 @@ Strong student applicants have:
 To apply, the first step is to join the scikit-learn mailing list, and introduce yourself: 
 https://lists.sourceforge.net/lists/listinfo/scikit-learn-general
 
+See [[A-list-of-topics-for-a-Google-summer-of-code-(GSOC)-2011]] for ideas of projects to work on.
+
 ____
 
 .. image:: http://farm6.static.flickr.com/5016/5583476068_95c101f793.jpg
