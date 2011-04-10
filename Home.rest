@@ -1,4 +1,5 @@
-Welcome to the scikit-learn wiki!
+Welcome to the scikit-learn wiki
+=====================================
 
 [[WriteDocs| How to write docs]]
 
