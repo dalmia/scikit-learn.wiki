@@ -15,3 +15,7 @@ GSOC:
 [[A list of topics for a Google summer of code (GSOC) 2011]]
 
 [[Diversity]]
+
+Working notes:
+
+[[neighbors Working Notes]]
