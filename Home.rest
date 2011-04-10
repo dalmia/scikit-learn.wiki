@@ -7,18 +7,18 @@ Welcome to the scikit-learn wiki!
 [[Developer-Resources]]
 
 People
-=========
+----------
 
 [[Fabian Pedregosa]]
 
 Google summer of code (GSOC)
-==================================
+-------------------------------
 
 [[A list of topics for a Google summer of code (GSOC) 2011]]
 
 [[Diversity]]
 
 Working notes on implementation issues
-==========================================
+-------------------------------------------
 
 [[neighbors Working Notes]]
