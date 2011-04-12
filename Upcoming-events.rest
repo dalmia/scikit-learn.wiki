@@ -35,8 +35,8 @@ At MIT, Boston:
 
 At IRC (from around 9am Brasília time (GMT-3):
 
-* Alexandre Passos: task: dirichlet process mixture of gaussian models
-* Vlad Niculae: task: matrix factorization
+* Alexandre Passos: task: dirichlet process mixture of gaussian models (In progress)
+* Vlad Niculae: task: matrix factorization (In progress)
 * Marcel Caraciolo: task: help in docs and bug fixes (beginner in the project).
 Tasks
 ======
@@ -53,14 +53,14 @@ Easy
 Not requiring expertise in machine learning
 ----------------------------------------------
 
-  * **Logging**: create a logger (using the standard libary's 'logging' module) for the scikit learn and a couple of simple print functions to replace 'print calls' through out the scikit. Talk to **Gael Varoquaux** about this task.
+  * **Logging**: create a logger (using the standard libary's 'logging' module) for the scikit learn and a couple of simple print functions to replace 'print calls' through out the scikit. Talk to **Gael Varoquaux** about this task. (In progress)
   * **Prettify the PDF documentation** - for instance modify the LaTeX stylesheet so that blocks are less ugly. Talk to **Gael Varoquaux** about this task.
-  * **Multiple figures in documentation examples**: when generating the documentation, figures plotted via matplotlib are captured using the code in doc/sphinxext/gen_rst.py. However, currently only the first figure is captured. It would be nice to capture all the figures.
-  * **Restore the 'source' link on the documentation**: the html template does not give a 'source' link to the rst source of the file. This should be added back.
+  * **Multiple figures in documentation examples**: when generating the documentation, figures plotted via matplotlib are captured using the code in doc/sphinxext/gen_rst.py. However, currently only the first figure is captured. It would be nice to capture all the figures. (Done)
+  * **Restore the 'source' link on the documentation**: the html template does not give a 'source' link to the rst source of the file. This should be added back. (Done)
   * **Thumbnails for examples** : It would be cool to have thumbnails generated for the examples 'a la matplotlib'.
   * **data downloading cleaning**: running the examples and building the docs can download a lot of data. We need to hunt down every data downloading step and rationalize it so that it does leave unnecessary files behind (such as zip files that have been expanded) or download files in different locations: the scikit tree is starting to take a lot of space on disk.
   * **Rationalize images in documentation**: we have 56Mo of images generated in the documentation (doc/_build/html/_images). First we should save jpg instead of pngs: it shrinks this directory to 45Mo (not a huge gain, granted). Second there is many times the same file saved. I need to understand what is going on, and fix that.
-  * **BallTree wrapping in Cython**: redo the wrapping of the C++ ball tree code using Cython and make sure that the resulting class is pickleable.
+  * **BallTree wrapping in Cython**: redo the wrapping of the C++ ball tree code using Cython and make sure that the resulting class is pickleable. (Done)
   * **Affinity propagation using sparse matrices**: the affinity propagation algorithm (scikits.learn.cluster.affinity_propagation_) should be able to work on sparse input affinity matrices without converting them to dense. A good implementation should make this efficient on very large data.
   * **OpenMP**'fied libsvm
 
@@ -69,28 +69,28 @@ Branch merging
 
 A lot of good work is waiting for small fixes in branches:
 
-  * **merge Hierarchical Clustering** (merge in the HCluster v2 pull request)
-  * **merge LDA improvements**
+  * **merge Hierarchical Clustering** (merge in the HCluster v2 pull request) (Done)
+  * **merge LDA improvements** (Done)
 
 
 Machine learning tasks
 -------------------------
 
   * **Improve the documentation**: You understand some aspects machine-learning. You can help making the scikit rock without writing a line of code: http://scikit-learn.sourceforge.net/developers/index.html#documentation
-  * **libsvm/liblinear internal CV**: liblinear and libsvm have internal cross-validation loop functions that are very efficient. They should be exposed in Python and corresponding 'CV' objects should be created.
-  * **Mini-batch kmeans**: algorithm 1 of http://www.eecs.tufts.edu/~dsculley/papers/fastkmeans.pdf this should be of moderate difficulty and could give great speed improvements to the kmeans
-  * Matrix factorization (Sparse PCA, NNMF)
+  * **libsvm/liblinear internal CV**: liblinear and libsvm have internal cross-validation loop functions that are very efficient. They should be exposed in Python and corresponding 'CV' objects should be created. (In progress)
+  * **Mini-batch kmeans**: algorithm 1 of http://www.eecs.tufts.edu/~dsculley/papers/fastkmeans.pdf this should be of moderate difficulty and could give great speed improvements to the kmeans (In progress)
+  * Matrix factorization (Sparse PCA, NNMF) (In progress)
   * Add transform to LDA + pipe LDA with covariance estimator
 
 More ambitious/long term tasks
 --------------------------------
 
-  * Random Forest
+  * Random Forest (In progress)
   * Fused Lasso
   * Group Lasso
   * MultiTask Lasso
   * KMeans with triangular inequality
-  * Manifold learning
+  * Manifold learning (In progress)
   * Bayesian classification (e.g. RVM)
 
 ____
