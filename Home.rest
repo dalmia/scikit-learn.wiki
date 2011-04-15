@@ -7,6 +7,8 @@ Welcome to the scikit-learn wiki
 
 [[Developer-Resources]]
 
+[[Consistency-Brigade]]
+
 People
 ----------
 
