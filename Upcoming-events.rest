@@ -5,6 +5,8 @@ Sprint planning
 23, 24 August 2011
 ==================
 
+We are organizing a coding sprint the days before `EuroScipy 2011 <http://www.euroscipy.org/conference/euroscipy2011>`_
+
 Place: Logilab (Paris)
 
 Work in progress, more info soon ...
