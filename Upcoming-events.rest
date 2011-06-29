@@ -2,15 +2,15 @@
 Sprint planning
 ================
 
-23, 24 August
-=============
+23, 24 August 2011
+==================
 
 Place: Logilab (Paris)
 
 Work in progress, more info soon ...
 
 
-1st April 2010
+1st April 2011
 ==============
 
 Places
