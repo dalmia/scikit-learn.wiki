@@ -7,7 +7,11 @@ Sprint planning
 
 We are organizing a coding sprint the days before `EuroScipy 2011 <http://www.euroscipy.org/conference/euroscipy2011>`_
 
-Place: Logilab (Paris)
+Places
+------
+
+  * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_) - Metro 6 - Glacière
+
 
 Work in progress, more info soon ...
 
