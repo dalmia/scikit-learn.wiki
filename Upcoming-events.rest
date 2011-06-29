@@ -1,16 +1,20 @@
-==============================
-Sprint planning: 1 April 2011
-==============================
+================
+Sprint planning
+================
+
+
+1st April 2010
+==============
 
 Places
-=========
+------
 
   * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_) - Metro 6 - Glacière
   * In Boston at MIT (36-537: 5th floor of `building 36 <http://whereis.mit.edu/?go=36>`_)
   * On IRC (#scikit-learn on irc.freenode.net)
 
 People present
-================
+--------------
 
 Please add skills/interests or planned task, to facilitate the sprint organization and pairing of people on tasks. To share knowledge as much as possible, it would be ideal to have pair-like programming of 2 people on a task, with different skills.
 
