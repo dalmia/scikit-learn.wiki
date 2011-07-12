@@ -44,7 +44,7 @@ At IRC (from around 9am Brasília time (GMT-3):
 
 
 Paris coding Sprint,  8-9 Sept. 2010
-==========================
+======================================
 
 Place:
 
@@ -72,7 +72,7 @@ Some ideas:
 
   * FastICA
 
- = Anything you can think of, such as:=
+ **Anything you can think of, such as:**
 
   * Spectral Clustering + manifold learning (MDS/PCA, Isomap, Diffusion maps, tSNE)
 
@@ -86,7 +86,7 @@ Some ideas:
 
 
 0.4 Coding Sprint,  16 & 17  June 2010
-=============================
+========================================
 
 Place:
 
@@ -116,7 +116,8 @@ Some ideas:
 
 ----
 
-= Documentation Week, 14-18 March 2010 = 
+Documentation Week, 14-18 March 2010
+=====================================
 
 Place:
 
@@ -137,11 +138,13 @@ Possible Tasks:
 
 -----
 
-= Code sprint in Paris, 3 March 2010 =
+Code sprint in Paris, 3 March 2010
+====================================
 
 Terminated, see http://fseoane.net/blog/2010/scikitslearn-coding-spring-in-paris/
 
-== Participants ==
+Participants
+-------------
 
  * Alexandre Gramfort
  * Olivier Grisel
@@ -150,11 +153,11 @@ Terminated, see http://fseoane.net/blog/2010/scikitslearn-coding-spring-in-paris
  * Bertrand Thirion
  * Gaël Varoquaux
 
-== Goals ==
+**Goals**
 
 Implement a few targeted functionalities for penalized regressions.
 
-== Target functionalities ==
+**Target functionalities**
 
  1. GLMnet
 
@@ -169,7 +172,7 @@ Extras, if time permits:
 
  4. LARS
 
-== Proposed workflow ==
+**Proposed workflow**
 
 Pair programming:
 
@@ -181,7 +184,7 @@ Pair programming:
 
  4. LARS: Whoever is finished first.
 
-== Place in the repository ==
+**Place in the repository**
 
  1. I think GLMNet goes well in scikits.learn.glm.
 
@@ -195,7 +198,7 @@ _____
 **Past sprints**
 
 Paris coding Sprint,  8-9 Sept. 2010
-==========================
+=======================================
 
 Place:
 
@@ -223,7 +226,7 @@ Some ideas:
 
   * FastICA
 
- = Anything you can think of, such as:=
+ **Anything you can think of, such as:**
 
   * Spectral Clustering + manifold learning (MDS/PCA, Isomap, Diffusion maps, tSNE)
 
@@ -237,7 +240,7 @@ Some ideas:
 
 
 0.4 Coding Sprint,  16 & 17  June 2010
-=============================
+=======================================
 
 Place:
 
@@ -267,7 +270,7 @@ Some ideas:
 
 ----
 
-= Documentation Week, 14-18 March 2010 = 
+**Documentation Week, 14-18 March 2010**
 
 Place:
 
@@ -288,11 +291,13 @@ Possible Tasks:
 
 -----
 
-= Code sprint in Paris, 3 March 2010 =
+Code sprint in Paris, 3 March 2010
+=====================================
 
 Terminated, see http://fseoane.net/blog/2010/scikitslearn-coding-spring-in-paris/
 
-== Participants ==
+Participants
+----------------
 
  * Alexandre Gramfort
  * Olivier Grisel
@@ -301,11 +306,13 @@ Terminated, see http://fseoane.net/blog/2010/scikitslearn-coding-spring-in-paris
  * Bertrand Thirion
  * Gaël Varoquaux
 
-== Goals ==
+Goals
+-------
 
 Implement a few targeted functionalities for penalized regressions.
 
-== Target functionalities ==
+Target functionalities
+-----------------------
 
  1. GLMnet
 
@@ -320,7 +327,8 @@ Extras, if time permits:
 
  4. LARS
 
-== Proposed workflow ==
+Proposed workflow
+-------------------
 
 Pair programming:
 
@@ -332,7 +340,8 @@ Pair programming:
 
  4. LARS: Whoever is finished first.
 
-== Place in the repository ==
+Place in the repository
+------------------------
 
  1. I think GLMNet goes well in scikits.learn.glm.
 
@@ -362,6 +371,3 @@ Maybe it is to early to decide the structure of the repository during your codin
 I think this organization should follow discussion we had we Fabian, Gael and Bertand.
 Next I tried to synthesize those discussions, however its just a proposition and many things are missing:
 
-
-
-If there's code that we want to share and it does not fit into any of these schemes, it's ok to put it into sandbox/ (it does not yet exist)
