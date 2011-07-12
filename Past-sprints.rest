@@ -2,6 +2,47 @@
 Past sprints
 ==================
 
+1st April 2011
+==============
+
+Places
+------
+
+  * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_) - Metro 6 - Glacière
+  * In Boston at MIT (36-537: 5th floor of `building 36 <http://whereis.mit.edu/?go=36>`_)
+  * On IRC (#scikit-learn on irc.freenode.net)
+
+People present
+--------------
+
+Please add skills/interests or planned task, to facilitate the sprint organization and pairing of people on tasks. To share knowledge as much as possible, it would be ideal to have pair-like programming of 2 people on a task, with different skills.
+
+At Logilab, Paris (from 9H to 19H):
+
+* Gaël Varoquaux: task: code review, pair programming on specific task where needed.
+* Julien Miotte
+* Feth Arezki: could help with coding (w/ the logger?), LaTeX. Interested in learning about scikit.
+* Nelle Varoquaux: task: minibatch k-means
+* Fabian Pedregosa
+* Vincent Michel: task: code review, pair programming. features: ward's clustering.
+* Luis Belmar-Letelier 
+* Thouis Jones: task: BallTree cython wrapper, documentation, whatever.
+
+At MIT, Boston:
+
+* Alexandre Gramfort: task: code review and pair programming
+* Demian Wassermann: task: Gaussian Processes with sparse data
+* Satra Ghosh: task: Ensemble Learning, random forests
+* Nico Pinto
+* Pietro Berkes
+
+At IRC (from around 9am Brasília time (GMT-3):
+
+* Alexandre Passos: task: dirichlet process mixture of gaussian models (In progress)
+* Vlad Niculae: task: matrix factorization (In progress)
+* Marcel Caraciolo: task: help in docs and bug fixes (beginner in the project).
+
+
 Paris coding Sprint,  8-9 Sept. 2010
 ==========================
 
