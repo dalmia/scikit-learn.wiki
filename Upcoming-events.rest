@@ -24,6 +24,7 @@ People and tasks
 ------------------
 
 * Gael Varoquaux: review code, merge
+* Marcel Caraciolo: review code, easyfix issues.
 
 **Be sure to read the `contributors instructions <http://scikit-learn.sourceforge.net/dev/developers/index.html>`_, in particular the `coding style <http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines>`_**
 
