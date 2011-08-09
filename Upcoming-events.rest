@@ -7,11 +7,17 @@ Sprint planning
 
 We are organizing a coding sprint the days before `EuroScipy 2011 <http://www.euroscipy.org/conference/euroscipy2011>`_
 
+People and tasks
+------------------
+
+* Olivier Grisel: review code (esp. related to Vlad's GSoC), doc improvements, maybe work on finalizing Power Iteration Clustering or the text feature extraction
+
 Places
 ------
 
   * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_) - Metro 6 - Glacière
 
+XXX (OG): is this really happening at Logilab? I thought this one was located in ENS Ulm. Can someone please confirm? 
 
 Work in progress, more info soon ...
 
