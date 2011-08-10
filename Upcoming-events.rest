@@ -12,12 +12,12 @@ People and tasks
 
 * Olivier Grisel: review code (esp. related to Vlad's GSoC), doc improvements, maybe work on finalizing Power Iteration Clustering or the text feature extraction
 
+* Gael Varoquaux: merging pull requests
+
 Places
 ------
 
-  * In Paris: at Logilab's (`104 boulevard blanqui, Paris <http://maps.google.fr/maps?q=104%20boulevard%20blanqui,%20paris>`_) - Metro 6 - Glacière
-
-XXX (OG): is this really happening at Logilab? I thought this one was located in ENS Ulm. Can someone please confirm? 
+  * In Paris: at ENS, in the physics department (24 rue Lhomond).
 
 Work in progress, more info soon ...
 
