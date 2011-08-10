@@ -21,7 +21,7 @@ Places
 
 Work in progress, more info soon ...
 
-**Be sure to read the contributors instructions http://scikit-learn.sourceforge.net/dev/developers/index.html , in particular the coding style http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines> .**
+**Be sure to read the contributors instructions http://scikit-learn.sourceforge.net/dev/developers/index.html , in particular the coding style http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines .**
 
 Tasks
 ======
