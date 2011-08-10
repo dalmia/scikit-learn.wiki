@@ -2,6 +2,18 @@
 Past sprints
 ==================
 
+Scipy 2011 sprinting: July 15-16
+=================================
+
+**Location** At the scipy conference (Austin)
+
+People and tasks
+------------------
+
+* Gael Varoquaux: review code, merge
+* Marcel Caraciolo: review code, easyfix issues.
+* David Warde-Farley: review
+
 1st April 2011
 ==============
 
