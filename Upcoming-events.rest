@@ -21,17 +21,6 @@ Places
 
 Work in progress, more info soon ...
 
-Scipy 2011 sprinting: July 15-16
-=================================
-
-**Location** At the scipy conference (Austin)
-
-People and tasks
-------------------
-
-* Gael Varoquaux: review code, merge
-* Marcel Caraciolo: review code, easyfix issues.
-
 **Be sure to read the `contributors instructions <http://scikit-learn.sourceforge.net/dev/developers/index.html>`_, in particular the `coding style <http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines>`_**
 
 Tasks
