@@ -14,6 +14,8 @@ People and tasks
 
 * Gael Varoquaux: merging pull requests
 
+* Vlad Niculae
+
 Places
 ------
 
