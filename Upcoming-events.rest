@@ -14,7 +14,7 @@ People and tasks
 
 * Gael Varoquaux: merging pull requests
 
-* Vlad Niculae
+* Vlad Niculae: merge remaining DictionaryLearning code, doc improvements, maybe work on SGD matrix fact. w/ someone?
 
 Places
 ------
