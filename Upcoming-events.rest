@@ -16,7 +16,7 @@ People and tasks
 
 * Vlad Niculae: merge remaining DictionaryLearning code, doc improvements, maybe work on SGD matrix fact. w/ someone?
 
-* Satra Ghosh: work on the tree pull request (only on the 24th)
+* Satra Ghosh: work on the ensemble/tree/random forest (only on the 24th)
 
 Places
 ------
