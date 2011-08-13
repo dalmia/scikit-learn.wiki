@@ -20,7 +20,10 @@ People and tasks
 
 * Brian Holt: tree and random forest code, improve test coverage, doc improvements
 
-* Bertrand Thirion: reviewing GMM and related stuff or manifold learning (probably 24th only). 
+* Bertrand Thirion: reviewing GMM and related stuff or manifold learning (probably 24th only).
+
+* Ralf Gommers: work on joblib (only 24th, from ~12.00)
+
 
 Places
 ------
