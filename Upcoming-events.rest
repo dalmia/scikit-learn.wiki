@@ -20,6 +20,8 @@ People and tasks
 
 * Brian Holt: tree and random forest code, improve test coverage, doc improvements
 
+* Bertrand Thirion: reviewing GMM and related stuff or manifold learning (probably 24th only). 
+
 Places
 ------
 
