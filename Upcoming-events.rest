@@ -18,7 +18,7 @@ People and tasks
 
 * Satra Ghosh: work on the ensemble/tree/random forest (only on the 24th)
 
-* Brian Holt: tree and random forest code, improve test coverage
+* Brian Holt: tree and random forest code, improve test coverage, doc improvements
 
 Places
 ------
