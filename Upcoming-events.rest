@@ -24,6 +24,8 @@ People and tasks
 
 * Ralf Gommers: work on joblib (only 24th, from ~12.00)
 
+* Vincent Michel: work on bi-clustering, doc improvements, code review.
+
 
 Places
 ------
