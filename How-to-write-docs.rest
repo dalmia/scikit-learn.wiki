@@ -64,9 +64,9 @@ The fit method should also be documented, at least a description (even if it see
             Target values (integers in classification, real numbers in
             regression)
         
-       Returns
-       --------
-       self
+        Returns
+        --------
+        self
         """
 ```
 
