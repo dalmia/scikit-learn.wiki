@@ -51,7 +51,7 @@ Easy
 
   * **Improve test coverage**: Run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
 
-  * **Py3k support**: Almost everything is in the pull request Py3k, it just remains to check some failing tests in joblib and backport the latest joblib into the source tree (I'm not sure the status of this)
+  * **Py3k support**: At some point we broke py3k support via 2to3. Bisect and fix.
 
 Branch merging
 -----------------
