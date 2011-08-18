@@ -26,6 +26,7 @@ People and tasks
 
 * Vincent Michel: work on bi-clustering, doc improvements, code review.
 
+* Mathieu Blondel: multi-class reductions (only 24th, GMT+9)
 
 Places
 ------
