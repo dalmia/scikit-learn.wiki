@@ -1,5 +1,6 @@
 Welcome to the scikit-learn wiki
 =====================================
+`Homepage <http://scikit-learn.sourceforge.net>`_
 
 [[WriteDocs| How to write docs]]
 
