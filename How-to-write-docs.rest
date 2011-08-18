@@ -12,8 +12,7 @@ The class should have a docstring with the fields Parameters, Attributes, Exampl
 ```python
 
  class Foo (BaseEstimator):
-    """
-    C-Support Vector Classification.
+    """C-Support Vector Classification.
 
     Parameters
     ----------
@@ -52,8 +51,10 @@ The fit method should also be documented, at least a description (even if it see
 ```python
 
     def fit(self, X, Y):
-        """
-        Fit the SVM model according to the given training data and parameters.
+        """Fit the SVM model to the given training data and parameters.
+
+        Give additional details on how the algorithm works (e.g. the objective
+        function) and some element to understand the space and time complexity.
 
         Parameters
         ----------
@@ -71,20 +72,21 @@ The fit method should also be documented, at least a description (even if it see
 ```
 
 The predict method
-==============
+==================
 
 The predict method should also be documented in a similar way:
 
 ```python
-    def predict(self, T):
-        """
+    def predict(self, X):
+        """Predict class membership index for each input sample.
+
         This function does classification on an array of
-        test vectors T.
+        test vectors X.
 
 
         Parameters
         ----------
-        T : array-like, shape = [n_samples, n_features]
+        X : array-like, shape = [n_samples, n_features]
 
 
         Returns
