@@ -28,6 +28,8 @@ People and tasks
 
 * Mathieu Blondel: multi-class reductions (only 24th, GMT+9)
 
+* Fabian Pedregosa : strong-rules for coordinate descent, grouped lasso or related stuff.
+
 Places
 ------
 
