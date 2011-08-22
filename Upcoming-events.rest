@@ -40,7 +40,7 @@ Work in progress, more info soon ...
 **Be sure to read the contributors instructions http://scikit-learn.sourceforge.net/dev/developers/index.html , in particular the coding style http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines .**
 
 Times
-=====
+-----
 
 Let us meet around 9h30 Paris-time for those in Paris.
 
