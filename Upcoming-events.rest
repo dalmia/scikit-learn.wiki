@@ -32,6 +32,8 @@ People and tasks
 
 * Alexandre Gramfort : reviewing commits and sending comments
 
+* Jean Kossaifi
+
 Places
 ------
 
