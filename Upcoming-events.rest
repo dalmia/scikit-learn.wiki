@@ -30,7 +30,7 @@ People and tasks
 
 * Fabian Pedregosa : strong-rules for coordinate descent, grouped lasso or related stuff, py3k support.
 
-* Alexandre Gramfort : reviewing commits and sending comments
+* Alexandre Gramfort : reviewing commits and sending negative comments to harass Fabian while he is away because he kind of likes that
 
 * Jean Kossaifi
 
