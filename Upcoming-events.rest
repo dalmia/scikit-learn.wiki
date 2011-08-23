@@ -34,6 +34,8 @@ People and tasks
 
 * Jean Kossaifi
 
+* Virgile Fritsch (only 24th): working on issues (pairwise distances, incompatibility with scipy 0.8, ...) and pull requests merging.
+
 Places
 ------
 
