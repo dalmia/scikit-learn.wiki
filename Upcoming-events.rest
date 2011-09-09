@@ -2,53 +2,28 @@
 Sprint planning
 ================
 
-23, 24 August 2011
-==================
+NIPS Conference: 19th-21th Sept 2011
+=======================================
 
-We are organizing a coding sprint the days before `EuroScipy 2011 <http://www.euroscipy.org/conference/euroscipy2011>`_
+We are organizing a coding sprint after the `NIPS 2011 <http://nips.cc/>`_ conference.
 
-People and tasks
-------------------
+People, tasks and funding
+--------------------------
 
-* Olivier Grisel: review code (esp. related to Vlad's GSoC), doc improvements, maybe work on finalizing Power Iteration Clustering or the text feature extraction
+For this sprint, we are trying to gather funding for contributors to fly in. Please list your name and who is funding your trip.
 
-* Gael Varoquaux: merging pull requests
+* Gael Varoquaux: Funding: INRIA
 
-* Vlad Niculae: merge remaining DictionaryLearning code, doc improvements, maybe work on SGD matrix fact. w/ someone?
-
-* Satra Ghosh: work on the ensemble/tree/random forest (only on the 24th)
-
-* Brian Holt: tree and random forest code, improve test coverage, doc improvements
-
-* Bertrand Thirion: reviewing GMM and related stuff or manifold learning (probably 24th only).
-
-* Ralf Gommers: work on joblib (only 24th, from ~12.00)
-
-* Vincent Michel: work on bi-clustering, doc improvements, code review.
-
-* Mathieu Blondel: multi-class reductions (only 24th, GMT+9)
-
-* Fabian Pedregosa : strong-rules for coordinate descent, grouped lasso or related stuff, py3k support.
-
-* Alexandre Gramfort : reviewing commits and sending negative comments to harass Fabian while he is away because he kind of likes that
-
-* Jean Kossaifi
-
-* Virgile Fritsch (only 24th): working on issues (pairwise distances, incompatibility with scipy 0.8, ...) and pull requests merging.
+* Bertrand Thirion: Funding: INRIA
 
 Places
 ------
 
-  * In Paris: at ENS, in the physics department (24 rue Lhomond), probably in some classrooms on the 3rd floor.
+  * In Grenada, at the university
 
 Work in progress, more info soon ...
 
 **Be sure to read the contributors instructions http://scikit-learn.sourceforge.net/dev/developers/index.html , in particular the coding style http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines .**
-
-Times
------
-
-Let us meet around 9h30 Paris-time for those in Paris.
 
 Tasks
 ======
