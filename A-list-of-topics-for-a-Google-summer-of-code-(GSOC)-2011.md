@@ -61,6 +61,8 @@ Objective: The goal would be to implement boosting algorithms, but with constant
 
  This should be combined with implementing hash kernels, to be able to use LSH for a larger purpose than nearest neighbors searches.
 
+Consider [this work](http://www.eecs.berkeley.edu/~kulis/klsh/klsh.htm) as a possible basis for a kernelised hashing implementation.
+
 ## Command line interface
 
  Mentor : ?
