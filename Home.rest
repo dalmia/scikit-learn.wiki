@@ -10,6 +10,8 @@ Welcome to the scikit-learn wiki
 
 [[Consistency-Brigade]]
 
+[[ReleaseHowto| How to make a release]]
+
 People
 ----------
 
