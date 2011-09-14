@@ -1,4 +1,5 @@
+  * Write the changelog (doc/whats_new.rst)
 
- * Write the changelog
+  * Fix Milestone issues
 
- * Fix Milestone issues
+  * Compile documentation, make sure all examples compile.
