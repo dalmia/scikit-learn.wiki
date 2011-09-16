@@ -6,8 +6,6 @@ Welcome to the scikit-learn wiki
 
 [[Sprint planning & Upcoming events | Upcoming events]]
 
-[[Developer-Resources]]
-
 [[Consistency-Brigade]]
 
 [[How to make a release]]
