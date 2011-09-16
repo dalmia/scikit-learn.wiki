@@ -2,15 +2,17 @@ Welcome to the scikit-learn wiki
 =====================================
 `Homepage <http://scikit-learn.sourceforge.net>`_
 
-[[WriteDocs| How to write docs]]
+[[How to write docs]]
 
-[[SprintPlanning | Upcoming events]]
+[[Sprint planning & Upcoming events | Upcoming events]]
 
 [[Developer-Resources]]
 
 [[Consistency-Brigade]]
 
-[[ReleaseHowto| How to make a release]]
+[[How to make a release]]
+
+[[Related projects]]
 
 People
 ----------
