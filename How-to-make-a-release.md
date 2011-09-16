@@ -2,6 +2,14 @@
 
   * Fix Milestone issues
 
-  * Compile documentation, make sure all examples compile.
+  * Compile documentation, make sure all examples compile. If sphinx refuses to work generate reference for functions, use sphinx 1.0.0 (which seems to work fine).
 
   * Change the version number hardcoded in web page: themes/scikit-learn/layout.html
+
+  * Change the version number in 
+
+    * doc/conf.py
+
+    * ``sklearn/__init__.py``
+
+    * setup.py
