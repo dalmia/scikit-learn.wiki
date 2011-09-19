@@ -2,7 +2,7 @@
 Sprint planning
 ================
 
-NIPS Conference: 19th-21th Sept 2011
+NIPS Conference: 19th-21th Dec 2011
 =======================================
 
 We are organizing a coding sprint after the `NIPS 2011 <http://nips.cc/>`_ conference.
