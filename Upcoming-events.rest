@@ -61,7 +61,9 @@ Machine learning tasks
 More ambitious/long term tasks
 --------------------------------
 
-  * Random Forest (In progress: work on the pull request)
+  * Decision Tree (In progress: work on the pull request)
+  * Ensemble classifiers (In progress: work on the pull request)
+  * Locality Sensitive Hashing, talk to Brian Holt
   * Fused Lasso
   * Group Lasso, talk to Alex Gramfort (by email)
   * KMeans with triangular inequality
