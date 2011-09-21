@@ -17,3 +17,7 @@
   * check on python 2.5, 2.6, 2.7
 
   * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
+
+  * untar and test it
+
+  * upload to PyPi with ``python setup.py sdist upload``
