@@ -13,3 +13,5 @@
     * ``sklearn/__init__.py``
 
     * setup.py
+
+  * check on python 2.5, 2.6, 2.7
