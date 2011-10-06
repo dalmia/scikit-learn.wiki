@@ -61,7 +61,7 @@ Machine learning tasks
 More ambitious/long term tasks
 --------------------------------
 
-  * Decision Tree (In progress: work on the pull request)
+  * Decision Tree (support boosted trees, loss matrix, multivariate regression or randomised trees)
   * Ensemble classifiers (In progress: work on the pull request)
   * Locality Sensitive Hashing, talk to Brian Holt
   * Fused Lasso
