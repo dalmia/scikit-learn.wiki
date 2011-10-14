@@ -16,8 +16,17 @@ LibOPF3 is a implementation of the Optimum-Path Forest general classifier, which
 speed and simplicity of params while keeping accuracy comparable to SVMs.
 It is licensed under the BSD license and presents both supervised and unsupervised version of the algorithm.
 
+OPF is a general classifier which:
+
+* supervised and unsupervised learning
+* naturally multi-class
+* fast fitting and predicting
+* good accuracy
+* few parameters
+* allows some superposition between clusters
+
 [Link to Documentation, API and Repository](http://parati.dca.fee.unicamp.br/adesso/wiki/toolboxOPF/MainPage/view/)
 
-scikit-learn compatibility status: If has fit and predict methods, but the classifier class can't be pickled yet.
+scikit-learn compatibility status: It implements a fit / predict interface and supports pickling (serialization)
 
 
