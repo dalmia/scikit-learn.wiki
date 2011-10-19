@@ -19,10 +19,10 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 Places
 ------
 
-  * Granada University, science department
+  * `Granada University, science department <http://fciencias.ugr.es/index.php?lang=en>`_
 
 
-Contributors might find useful http://scikit-learn.sourceforge.net/dev/developers/index.html , in particular the coding style http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines 
+Contributors might find useful the `coding guidelines <http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines>`_ .
 
 Tasks
 ======
