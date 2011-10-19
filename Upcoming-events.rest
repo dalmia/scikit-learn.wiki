@@ -16,6 +16,8 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * Bertrand Thirion: Funding: INRIA
 
+* Fabian Pedregosa: Funding: INRIA
+
 Places
 ------
 
