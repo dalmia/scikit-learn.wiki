@@ -24,7 +24,7 @@ Places
   * `Granada University, science department <http://fciencias.ugr.es/index.php?lang=en>`_
 
 
-Contributors might find useful the `coding guidelines <http://scikit-learn.sourceforge.net/dev/developers/index.html#coding-guidelines>`_ .
+Contributors might find useful the `coding guidelines <http://scikit-learn.org/dev/developers/index.html#coding-guidelines>`_ .
 
 Tasks
 ======
@@ -57,7 +57,7 @@ Not requiring expertise in machine learning
 
 Machine learning tasks
 -------------------------
-  * **Improve the documentation**: You understand some aspects machine-learning. You can help making the scikit rock without writing a line of code: http://scikit-learn.sourceforge.net/developers/index.html#documentation
+  * **Improve the documentation**: You understand some aspects machine-learning. You can help making the scikit rock without writing a line of code: http://scikit-learn.org/dev/developers/index.html#documentation
 
 More ambitious/long term tasks
 --------------------------------
