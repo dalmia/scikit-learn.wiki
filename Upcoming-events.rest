@@ -21,7 +21,7 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 Places
 ------
 
-  * `Granada University, science department <http://fciencias.ugr.es/index.php?lang=en>`_
+  * `Granada University, Instituto de la Paz y los Conflictos <http://www.ugr.es/~eirene/main.html>`_ `(map) <http://maps.google.com/maps/place?q=granada,+instituto+de+la+paz+y+los+conflictos&hl=en&cid=9774673672502768790>`_
 
 
 Contributors might find useful the `coding guidelines <http://scikit-learn.org/dev/developers/index.html#coding-guidelines>`_ .
