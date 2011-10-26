@@ -57,7 +57,7 @@ Not requiring expertise in machine learning
 
 Machine learning tasks
 -------------------------
-  * **Improve the documentation**: You understand some aspects machine-learning. You can help making the scikit rock without writing a line of code: http://scikit-learn.org/dev/developers/index.html#documentation
+  * **Improve the documentation**: You understand some aspects machine-learning. You can help making the scikit rock without writing a line of code: http://scikit-learn.org/dev/developers/index.html#documentation. See also Documentation-related issues in the issue tracker.
 
 More ambitious/long term tasks
 --------------------------------
