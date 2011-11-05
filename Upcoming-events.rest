@@ -22,11 +22,12 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * Olivier Grisel: Funding: Google_ + tinyclues_ sponsorship
 
-* (add your name)
+* David Warde-Farley: Funding: LISA_
 
 .. _Google: http://google.com
 .. _tinyclues: http://www.tinyclues.com
 .. _INRIA: http://inria.fr/en/
+.. _LISA: http://www.iro.umontreal.ca/~lisa
 
 Places
 ------
@@ -92,6 +93,8 @@ Some of us are planning to stay at a Guest House in Granada to reduce the Hotel 
 Name                       From               To
 ========================== ================== ===================
 Olivier Grisel             Dec. 11            Dec. 21
+-------------------------- ------------------ -------------------
+David Warde-Farley         Dec. 18            Dec. 21
 -------------------------- ------------------ -------------------
 (add your name here)
 ========================== ================== ===================
