@@ -12,19 +12,21 @@ People, tasks and funding
 
 For this sprint, we are trying to gather funding for contributors to fly in. Please list your name and who is funding your trip.
 
-* Gael Varoquaux: Funding: INRIA
+* Gael Varoquaux: Funding: INRIA_
 
-* Bertrand Thirion: Funding: INRIA
+* Bertrand Thirion: Funding: INRIA_
 
-* Fabian Pedregosa: Funding: INRIA
+* Fabian Pedregosa: Funding: INRIA_
 
-* Alex Gramfort: Funding: INRIA
+* Alex Gramfort: Funding: INRIA_
 
-* Olivier Grisel: Funding: Google + TinyClues_ sponsorship
+* Olivier Grisel: Funding: Google_ + tinyclues_ sponsorship
 
 * (add your name)
 
-.. _TinyClues: http://www.tinyclues.com
+.. _Google: http://google.com
+.. _tinyclues: http://www.tinyclues.com
+.. _INRIA: http://inria.fr
 
 Places
 ------
