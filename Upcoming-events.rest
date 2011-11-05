@@ -20,16 +20,19 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * Alex Gramfort: Funding: INRIA
 
+* Olivier Grisel: Funding: [Google](http://google.com) + [TinyClues](http://www.tinyclues.com) sponsorship
+
+* (add your name)
+
 Places
 ------
 
   * `Granada University, Instituto de la Paz y los Conflictos <http://www.ugr.es/~eirene/main.html>`_, aula Campoamor `(map) <http://maps.google.com/maps/place?q=granada,+instituto+de+la+paz+y+los+conflictos&hl=en&cid=9774673672502768790>`_
 
-
 Contributors might find useful the `coding guidelines <http://scikit-learn.org/dev/developers/index.html#coding-guidelines>`_ .
 
 Tasks
-======
+=====
 
 Top priorities are merging: pull requests, fixing easyfix issues and improving documentation consistency.
 
@@ -49,6 +52,8 @@ Improving and merging existing pull requests is the number one priority:
 https://github.com/scikit-learn/scikit-learn/pulls
 
 There is a lot of very good code lying there, it often just needs a small amount of polishing.
+
+  * Text feature extraction (refactoring / API simplification) + hashing vectorizer: Olivier Grisel
 
 Not requiring expertise in machine learning
 ----------------------------------------------
@@ -72,6 +77,19 @@ More ambitious/long term tasks
   * KMeans with triangular inequality
   * Manifold learning: MDS
   * Bayesian classification (e.g. RVM)
-____
+
+
+Accommodation
+-------------
+
+Some of us are planning to stay at a Guest House in Granada to reduce the Hotel costs. If you are interested add your name here and dates here:
+
+========================== ================== ===================
+Name                       From               To
+========================== ================== ===================
+Olivier Grisel             Dec. 11            Dec. 21
+-------------------------- ------------------ -------------------
+(add your name here)
+========================== ================== ===================
 
 [[Past sprints]]
