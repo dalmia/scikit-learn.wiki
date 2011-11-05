@@ -53,9 +53,7 @@ Branch merging
 Improving and merging existing pull requests is the number one priority: 
 https://github.com/scikit-learn/scikit-learn/pulls
 
-There is a lot of very good code lying there, it often just needs a small amount of polishing.
-
-  * Text feature extraction (refactoring / API simplification) + hashing vectorizer: Olivier Grisel
+There is a lot of very good code lying there, it often just needs a small amount of polishing
 
 Not requiring expertise in machine learning
 ----------------------------------------------
@@ -67,6 +65,8 @@ Not requiring expertise in machine learning
 Machine learning tasks
 -------------------------
   * **Improve the documentation**: You understand some aspects machine-learning. You can help making the scikit rock without writing a line of code: http://scikit-learn.org/dev/developers/index.html#documentation. See also Documentation-related issues in the issue tracker.
+
+  * **Text feature extraction** (refactoring / API simplification) + hashing vectorizer: Olivier Grisel
 
 More ambitious/long term tasks
 --------------------------------
