@@ -20,9 +20,11 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * Alex Gramfort: Funding: INRIA
 
-* Olivier Grisel: Funding: [Google](http://google.com) + [TinyClues](http://www.tinyclues.com) sponsorship
+* Olivier Grisel: Funding: Google + TinyClues_ sponsorship
 
 * (add your name)
+
+.. _TinyClues: http://www.tinyclues.com
 
 Places
 ------
