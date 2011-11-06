@@ -22,6 +22,8 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * Olivier Grisel: Funding: Google_ + tinyclues_ sponsorship
 
+* Jake Vanderplas: Funding: Google_ + tinyclues_
+
 * David Warde-Farley: Funding: LISA_
 
 .. _Google: http://google.com
@@ -97,6 +99,8 @@ Olivier Grisel             Dec. 11            Dec. 21
 David Warde-Farley         Dec. 18            Dec. 21
 -------------------------- ------------------ -------------------
 Alex Gramfort              Dec. 11            Dec. 21
+-------------------------- ------------------ -------------------
+Jake Vanderplas            Dec. 15            Dec. 22
 -------------------------- ------------------ -------------------
 (add your name here)
 ========================== ================== ===================
