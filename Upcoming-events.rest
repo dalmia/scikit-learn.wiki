@@ -73,6 +73,8 @@ Machine learning tasks
 
   * **Text feature extraction** (refactoring / API simplification) + hashing vectorizer: Olivier Grisel
 
+  * **Nearest Neighbors Classification/Regression** : allowing more flexible Bayesian priors (currently only a flat prior is used); implementing alternative distance metrics: Jake Vanderplas
+
 More ambitious/long term tasks
 --------------------------------
 
