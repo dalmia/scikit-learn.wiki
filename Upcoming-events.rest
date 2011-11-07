@@ -28,6 +28,8 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * Gilles Louppe: Funding: `University of Liège`_
 
+* Lars Buitinck
+
 .. _Google: http://google.com
 .. _tinyclues: http://www.tinyclues.com
 .. _INRIA: http://inria.fr/en/
@@ -112,6 +114,8 @@ Bertrand Thirion           Dec 12             Dec. 20
 Gilles Louppe              Dec 11             Dec. 21 
 -------------------------- ------------------ -------------------
 Mathieu Blondel            Dec 18             Dec. 22 
+-------------------------- ------------------ -------------------
+Lars Buitinck              Dec 18             Dec 21
 -------------------------- ------------------ -------------------
 (add your name here)
 ========================== ================== ===================
