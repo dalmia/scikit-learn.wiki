@@ -26,10 +26,13 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * David Warde-Farley: Funding: LISA_
 
+* Gilles Louppe: Funding: `University of Liège`_
+
 .. _Google: http://google.com
 .. _tinyclues: http://www.tinyclues.com
 .. _INRIA: http://inria.fr/en/
 .. _LISA: http://www.iro.umontreal.ca/~lisa
+.. _`University of Liège`: http://www.ulg.ac.be
 
 Places
 ------
@@ -105,6 +108,8 @@ Alex Gramfort              Dec. 11            Dec. 21
 Jake Vanderplas            Dec. 15            Dec. 22
 -------------------------- ------------------ -------------------
 Bertrand Thirion           Dec 12             Dec. 20  
+-------------------------- ------------------ -------------------
+Gilles Louppe              Dec 11             Dec. 21 
 -------------------------- ------------------ -------------------
 (add your name here)
 ========================== ================== ===================
