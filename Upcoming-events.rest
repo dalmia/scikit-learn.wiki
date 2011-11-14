@@ -93,6 +93,7 @@ More ambitious/long term tasks
   * KMeans with triangular inequality
   * Manifold learning: MDS
   * Bayesian classification (e.g. RVM)
+  * Patch liblinear to have warm restart + LogistcRegressionCV
 
 
 Accommodation
