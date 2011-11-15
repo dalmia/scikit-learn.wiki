@@ -70,7 +70,6 @@ There is a lot of very good code lying there, it often just needs a small amount
 Not requiring expertise in machine learning
 ----------------------------------------------
 
-  * **Thumbnails for examples** : It would be cool to have thumbnails generated for the examples 'a la matplotlib'.
   * **Rationalize images in documentation**: we have 56Mo of images generated in the documentation (doc/_build/html/_images). First we should save jpg instead of pngs: it shrinks this directory to 45Mo (not a huge gain, granted). Second there is many times the same file saved. I need to understand what is going on, and fix that.
   * **Affinity propagation using sparse matrices**: the affinity propagation algorithm (scikits.learn.cluster.affinity_propagation_) should be able to work on sparse input affinity matrices without converting them to dense. A good implementation should make this efficient on very large data.
 
