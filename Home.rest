@@ -12,6 +12,8 @@ Welcome to the scikit-learn wiki
 
 [[Related projects]]
 
+[[liblinear fork]]
+
 People
 ----------
 
