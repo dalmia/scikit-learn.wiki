@@ -55,9 +55,9 @@ In addition to the tasks listed below, it is useful to consider any issue in thi
 Easy
 ------
 
-  * **Improve test coverage**: Run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
+* **Improve test coverage**: Run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
 
-  * **Py3k support**: At some point we broke py3k support via 2to3. Bisect and fix.
+* **Py3k support**: Test on python 3. Fix joblib.
 
 Branch merging
 -----------------
