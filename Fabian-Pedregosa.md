@@ -4,6 +4,8 @@ Things I'm working on:
 
   - Implement active sets (KKT conditions) in coordinate descent implementations for Lasso and ElasticNet. The ultimate goal is to make Lasso and ElasticNet comparable in all cases with the equivalents in glmnet.
 
+  - Group Lasso
+
 
 Fugure work:
 
