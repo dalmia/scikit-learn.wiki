@@ -57,7 +57,7 @@ Easy
 
 * **Improve test coverage**: Run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
 
-* **Py3k support**: Test on python 3. Fix joblib.
+* **Py3k support**: First test joblib on Python3, then scikit-learn. Both generate sources that are python3 compatible, but these have not been tested.
 
 Branch merging
 -----------------
