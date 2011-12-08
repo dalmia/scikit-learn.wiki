@@ -85,6 +85,19 @@ Machine learning tasks
 
   * **Nearest Neighbors Classification/Regression** : allowing more flexible Bayesian priors (currently only a flat prior is used); implementing alternative distance metrics: Jake Vanderplas
 
+K-means improvements
+--------------------
+
+Participants: @mblondel
+
+- Code clean up
+- Speed improvements: don't reallocate clusters, track clusters that didn't change, triangular inequality
+- L1 distance: use L1 distance in e step and median (instead of mean) in m step
+- Fuzzy K-means: k-means with fuzzy cluster membership (not the same as GMM)
+- Move argmin and average operators to pairwise module (for L1/L2)
+- Support chunk size argument in argmin operator
+- Merge @ogrisel's branch
+
 More ambitious/long term tasks
 --------------------------------
 
@@ -95,7 +108,6 @@ More ambitious/long term tasks
 - Locality Sensitive Hashing, talk to Brian Holt
 - Fused Lasso
 - Group Lasso, talk to Alex Gramfort (by email)
-- KMeans with triangular inequality
 - Manifold learning: MDS
 - Bayesian classification (e.g. RVM)
 
