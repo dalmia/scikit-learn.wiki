@@ -98,6 +98,15 @@ Participants: @mblondel
 - Support chunk size argument in argmin operator
 - Merge @ogrisel's branch
 
+Random projections
+--------------------
+
+Participants: @mblondel
+
+- Merge random SVD PR
+- Merge sparse RP PR
+- Cython utils for fast and memory-efficient projection
+
 More ambitious/long term tasks
 --------------------------------
 
