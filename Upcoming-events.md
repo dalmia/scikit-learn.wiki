@@ -107,6 +107,14 @@ Participants: @mblondel
 - Merge sparse RP PR
 - Cython utils for fast and memory-efficient projection
 
+Kernel Approximation
+--------------------
+
+Participants: @amueller
+
+- Move to random projection module
+
+
 More ambitious/long term tasks
 --------------------------------
 
