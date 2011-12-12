@@ -97,6 +97,7 @@ Participants: @mblondel
 - Move argmin and average operators to pairwise module (for L1/L2)
 - Support chunk size argument in argmin operator
 - Merge @ogrisel's branch
+- Add a score function (opposite of the kmeans objective)
 
 Random projections
 --------------------
