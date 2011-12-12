@@ -129,7 +129,7 @@ More ambitious/long term tasks
 - Group Lasso, talk to Alex Gramfort (by email)
 - Manifold learning: MDS, t-SNE (talk to DWF)
 - Bayesian classification (e.g. RVM)
-
+- Sparse matrix support in dictionary learning module
 
 Accommodation
 -------------
