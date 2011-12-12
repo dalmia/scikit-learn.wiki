@@ -56,6 +56,8 @@ Top priorities are merging: pull requests, fixing easyfix issues and improving d
 
 In addition to the tasks listed below, it is useful to consider any issue in this list : https://github.com/scikit-learn/scikit-learn/issues
 
+* Merge in Randomized linear models (branch 'randomized_lasso' on GaelVaroquaux's github (Gael Varoquaux and Alex Gramfort working on this)
+
 Easy
 ------
 
