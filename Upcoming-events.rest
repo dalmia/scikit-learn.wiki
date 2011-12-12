@@ -3,7 +3,7 @@ Sprint planning
 ================
 
 Granada 19th-21th Dec 2011
-=======================================
+==========================
 
 We are organizing a coding sprint after the `NIPS 2011 <http://nips.cc/>`_ conference.
 
