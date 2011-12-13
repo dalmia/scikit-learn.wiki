@@ -100,6 +100,7 @@ Participants: @mblondel
 - Support chunk size argument in argmin operator
 - Merge @ogrisel's branch
 - Add a score function (opposite of the kmeans objective)
+- Sparse matrices
 
 Random projections
 --------------------
