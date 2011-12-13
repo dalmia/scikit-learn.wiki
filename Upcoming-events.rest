@@ -102,6 +102,7 @@ Participants: @mblondel
 - Add a score function (opposite of the kmeans objective)
 - Sparse matrices
 - fit_transform
+- more output options in transform (hard, soft, dense)
 
 Random projections
 --------------------
