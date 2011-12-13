@@ -36,6 +36,8 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 
 * Mathieu Blondel: Funding: Google_ + tinyclues_ + private
 
+* Nicolás Della Penna: private.
+
 .. _Google: http://google.com
 .. _tinyclues: http://www.tinyclues.com
 .. _INRIA: http://inria.fr/en/
@@ -165,6 +167,8 @@ Lars Buitinck              Dec 18             Dec 22
 Vlad Niculae               Dec 18             Dec 22
 -------------------------- ------------------ -------------------
 Andreas Mueller            Dec 11             Dec 22
+-------------------------- ------------------ -------------------
+Nicolás Della Penna        Dec 18             Dec 22
 -------------------------- ------------------ -------------------
 (add your name here)
 ========================== ================== ===================
