@@ -101,6 +101,7 @@ Participants: @mblondel
 - Merge @ogrisel's branch
 - Add a score function (opposite of the kmeans objective)
 - Sparse matrices
+- fit_transform
 
 Random projections
 --------------------
