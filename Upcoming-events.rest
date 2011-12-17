@@ -132,6 +132,13 @@ Participants: @vene
 - Merge KMeansCoder pull request
 - Begin work on supervised image classification
 
+Semisupervised learning
+-----------------------
+Participants: @larsmans
+
+- EM algorithm for Naive Bayes
+- Fix utility code to handle partially labeled data sets
+
 More ambitious/long term tasks
 --------------------------------
 
