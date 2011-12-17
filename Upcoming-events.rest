@@ -47,7 +47,7 @@ For this sprint, we are trying to gather funding for contributors to fly in. Ple
 Places
 ------
 
-  * `Granada University, Instituto de la Paz y los Conflictos <http://www.ugr.es/~eirene/main.html>`_, Centro de Documentación Científica de la Universidad de Granada, first floor Campoamor classroom `(map) <http://maps.google.com/maps/place?q=granada,+instituto+de+la+paz+y+los+conflictos&hl=en&cid=9774673672502768790>`_
+  * `Granada University, Instituto de la Paz y los Conflictos <http://www.ugr.es/~eirene/main.html>`_, Centro de Documentación Científica de la Universidad de Granada, first floor Campoamor classroom `(map) <http://maps.google.com/maps/place?q=granada,+instituto+de+la+paz+y+los+conflictos&hl=en&cid=9774673672502768790>`_ , from 10:00 until 18:00
 
 Contributors might find useful the `coding guidelines <http://scikit-learn.org/dev/developers/index.html#coding-guidelines>`_ .
 
