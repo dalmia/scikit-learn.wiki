@@ -122,6 +122,15 @@ Participants: @amueller
 
 - Move to random projection module
 
+Dictionary Learning
+-------------------
+
+Participants: @vene
+
+- Fix (document) alpha scaling
+- Merge SparseCoder pull request
+- Merge KMeansCoder pull request
+- Begin work on supervised image classification
 
 More ambitious/long term tasks
 --------------------------------
