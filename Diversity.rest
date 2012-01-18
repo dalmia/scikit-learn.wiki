@@ -1,4 +1,4 @@
-The `scikit-learn <http://scikit-learn.sourceforge.net/>`_ strives to be a friendly and welcoming community.
+The `scikit-learn <http://scikit-learn.org/stable/>`_ strives to be a friendly and welcoming community.
 
 For this purpose, we believe that a community formed by a balanced group of men and women is the best option. Unfortunately, women are unrepresented in our community.
 
