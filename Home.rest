@@ -24,6 +24,8 @@ Google summer of code (GSOC)
 
 [[A list of topics for a Google summer of code (GSOC) 2011]]
 
+[[A list of topics for a Google summer of code (GSOC) 2012]]
+
 [[Diversity]]
 
 Working notes on implementation issues
