@@ -7,6 +7,7 @@ Things that are not consistent and should be fixed
   - `chunk_size` parameters should be renamed to `batch_size` in all `MiniBatch*` models.
   - single letter parameter names:
       - p in affinity propagation clustering
+  - which is better: `n_train`, `train_fraction`, `train_size` (in cross validation module)?
 
 ## API
 
