@@ -3,7 +3,8 @@
 Things that are not consistent and should be fixed
 
   - SVC's parameter C should be lowercase (it's not a matrix)
-  - The labels are sometimes stored as attribute classes (SGD), others as labels_ (SVMs)
+  - The labels are sometimes stored as attribute classes (SGD), others as labels_ (SVMs), but should
+be stored as `classes_` as is usually the case.
   - `chunk_size` parameters should be renamed to `batch_size` in all `MiniBatch*` models.
   - Single letter parameter names:
       - p in affinity propagation clustering
@@ -20,6 +21,7 @@ One way to solve this ambiguity would be to introduce a dedicated `fit` method f
   - `fit_symmetric`
   - `fit_pairwise` (as we are fitting from a materialized pairwise relationship between the samples).
   - `fit_kernel` or `fit_from_kernel` (but not always a kernel that often has a special meaning).
+  - `fit_precomputed`
 
 `GridSearchCV`, `cross_val_score` and other tools should also be updated.
 
