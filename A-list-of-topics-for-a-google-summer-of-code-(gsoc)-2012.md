@@ -1,9 +1,25 @@
 # A list of topics for a Google summer of code (GSOC) 2012
 
-## XXX Project name
+## Online Low Rank Matrix Completion
 
- Mentor : ???
+Possible mentor: Olivier Grisel
 
-Possible candidate: ??
+Possible candidate: ?
 
- Goal : Lorem ipsum ...
+Goal: Online or Minibatch SGD or similar on a squared l2 reconstruction loss + low rank penalty (nuclear norm) on scipy.sparse matrix: the implicit components of the sparse input representation would be interpreted by the algorithms as missing values rather that zero values.
+
+Application: Build a scalable recommender system example, e.g. on the [movielens dataset](http://www.grouplens.org/node/73).
+
+TODO: find references in the literature.
+
+## Online Non Negative Matrix Factorization
+
+Possible mentor: Olivier Grisel
+
+Possible candidate: ?
+
+Goal: Online or Minibatch NMF using SGD + positive projections (or any other out-of-core algorithms) accepting both dense and sparse matrix as input (decomposition components can be dense array only).
+
+Application: Build a scalable topic model e.g. on million of Wikipedia abstracts for instance [using this script](https://github.com/ogrisel/dbpediakit).
+
+TODO: find references in the literature.
