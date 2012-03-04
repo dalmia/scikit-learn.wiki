@@ -5,7 +5,8 @@ Things that are not consistent and should be fixed
   - SVC's parameter C should be lowercase (it's not a matrix)
   - the labels are sometimes stored as attribute classes (SGD), others as labels_ (SVMs)
   - `chunk_size` parameters should be renamed to `batch_size` in all `MiniBatch*` models.
-
+  - single letter parameter names:
+      - p in affinity propagation clustering
 
 ## API
 
