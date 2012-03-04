@@ -23,3 +23,15 @@ Goal: Online or Minibatch NMF using SGD + positive projections (or any other out
 Application: Build a scalable topic model e.g. on million of Wikipedia abstracts for instance [using this script](https://github.com/ogrisel/dbpediakit).
 
 TODO: find references in the literature.
+
+## Robust PCA
+
+Algorithms for decomposing a design matrix into a low rank + sparse components.
+
+Possible mentor: ?
+
+Possible candidate: Kerui Min (Minibio: "I'm a graduate student at UIUC who is currently pursuing the research work related to low-rank matrices recovery & Robust PCA.")
+
+Applications: ?
+
+References: http://perception.csl.uiuc.edu/matrix-rank/home.html
