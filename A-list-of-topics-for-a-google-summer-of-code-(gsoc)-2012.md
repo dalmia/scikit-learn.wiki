@@ -4,7 +4,7 @@
 
 Possible mentor: Olivier Grisel
 
-Possible candidate: ?
+Possible candidate: Vlad Niculae, ?
 
 Goal: Online or Minibatch SGD or similar on a squared l2 reconstruction loss + low rank penalty (nuclear norm) on scipy.sparse matrix: the implicit components of the sparse input representation would be interpreted by the algorithms as missing values rather that zero values.
 
@@ -16,7 +16,7 @@ TODO: find references in the literature.
 
 Possible mentor: Olivier Grisel
 
-Possible candidate: ?
+Possible candidate: Vlad Niculae, ?
 
 Goal: Online or Minibatch NMF using SGD + positive projections (or any other out-of-core algorithms) accepting both dense and sparse matrix as input (decomposition components can be dense array only).
 
