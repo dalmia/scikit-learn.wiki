@@ -34,4 +34,6 @@ Possible candidate: Kerui Min (Minibio: "I'm a graduate student at UIUC who is c
 
 Applications: ?
 
-References: http://perception.csl.uiuc.edu/matrix-rank/home.html
+References:
+- http://perception.csl.uiuc.edu/matrix-rank/home.html
+- http://www.icml-2011.org/papers/41_icmlpaper.pdf (randomized algorithm supposedly scalable to larg-ish datasets)
