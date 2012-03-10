@@ -37,3 +37,13 @@ Applications: ?
 References:
 - http://perception.csl.uiuc.edu/matrix-rank/home.html
 - http://www.icml-2011.org/papers/41_icmlpaper.pdf (randomized algorithm supposedly scalable to larg-ish datasets)
+
+## Multilayer Perceptron / Neural Network
+
+Possible mentor: Andreas Mueller
+
+Goal: Implement a stochastic gradient descent algorithm to learn a multi-layer perceptron.
+
+References:
+- http://en.wikipedia.org/wiki/Multi-layer_perceptron
+- http://www.springerlink.com/content/4w0bab2v3qnqhwyr/
