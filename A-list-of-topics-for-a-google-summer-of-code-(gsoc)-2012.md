@@ -47,3 +47,12 @@ Goal: Implement a stochastic gradient descent algorithm to learn a multi-layer p
 References:
 - http://en.wikipedia.org/wiki/Multi-layer_perceptron
 - http://www.springerlink.com/content/4w0bab2v3qnqhwyr/
+
+## SVM with low rank kernel approximation
+
+Possible mentor: Andreas Mueller
+
+Goal: Implement a stochastic gradient descent SVM using a low-rank kernel approximation.
+
+References:
+- http://pages.cs.wisc.edu/~swright/papers/sncss_tpami.pdf
