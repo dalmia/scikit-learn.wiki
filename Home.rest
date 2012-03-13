@@ -14,6 +14,8 @@ Welcome to the scikit-learn wiki
 
 [[liblinear fork]]
 
+[[Building-.deb-packages-for-Debian,-Ubuntu,-etc.]]
+
 People
 ----------
 
