@@ -56,3 +56,14 @@ Goal: Implement a stochastic gradient descent SVM using a low-rank kernel approx
 
 References:
 - http://pages.cs.wisc.edu/~swright/papers/sncss_tpami.pdf
+
+## Generalized Additive Models 
+
+Possible mentor: ?
+
+Goal: Implement one of the state of art methods for Generalized Additive Models
+
+References:
+- http://en.wikipedia.org/wiki/Generalized_additive_model
+- http://arxiv.org/abs/0806.4115
+- http://www.stats.ox.ac.uk/~meinshau/liso.pdf
