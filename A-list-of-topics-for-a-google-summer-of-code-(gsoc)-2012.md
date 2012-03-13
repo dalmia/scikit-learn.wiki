@@ -35,6 +35,7 @@ Possible candidate: Kerui Min (Minibio: "I'm a graduate student at UIUC who is c
 Applications: ?
 
 References:
+
 - http://perception.csl.uiuc.edu/matrix-rank/home.html
 - http://www.icml-2011.org/papers/41_icmlpaper.pdf (randomized algorithm supposedly scalable to larg-ish datasets)
 
@@ -45,6 +46,7 @@ Possible mentor: Andreas Mueller
 Goal: Implement a stochastic gradient descent algorithm to learn a multi-layer perceptron.
 
 References:
+
 - http://en.wikipedia.org/wiki/Multi-layer_perceptron
 - http://www.springerlink.com/content/4w0bab2v3qnqhwyr/
 
@@ -55,6 +57,7 @@ Possible mentor: Andreas Mueller
 Goal: Implement a stochastic gradient descent SVM using a low-rank kernel approximation.
 
 References:
+
 - http://pages.cs.wisc.edu/~swright/papers/sncss_tpami.pdf
 
 ## Generalized Additive Models 
@@ -64,6 +67,7 @@ Possible mentor: ?
 Goal: Implement one of the state of art methods for Generalized Additive Models
 
 References:
+
 - http://en.wikipedia.org/wiki/Generalized_additive_model
 - http://arxiv.org/abs/0806.4115
 - http://www.stats.ox.ac.uk/~meinshau/liso.pdf
