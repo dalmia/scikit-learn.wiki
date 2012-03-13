@@ -62,7 +62,7 @@ References:
 
 ## Generalized Additive Models 
 
-Possible mentor: ?
+Possible mentor: Paolo Losi (others?)
 
 Goal: Implement one of the state of art methods for Generalized Additive Models
 
