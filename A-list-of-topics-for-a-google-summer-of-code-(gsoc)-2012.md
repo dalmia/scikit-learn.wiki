@@ -65,9 +65,11 @@ References:
 Possible mentor: Paolo Losi (others?)
 
 Goal: Implement one of the state of art methods for Generalized Additive Models
+Sparse Version of it is SpAM
 
 References:
-
+- arxiv.org/pdf/0711.4555
+- http://code.google.com/p/google-summer-of-code-2011-r/downloads/detail?name=Juemin_Yang.tar.gz&can=2&q=
 - http://en.wikipedia.org/wiki/Generalized_additive_model
 - http://arxiv.org/abs/0806.4115
 - http://www.stats.ox.ac.uk/~meinshau/liso.pdf
