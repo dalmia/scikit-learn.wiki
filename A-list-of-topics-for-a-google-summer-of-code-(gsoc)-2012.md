@@ -1,6 +1,6 @@
 # A list of topics for a Google summer of code (GSOC) 2012
 
-## C5.0 Decision Tree Algorithm
+## C5.0 Decision Tree Implementation
 
 Possible Mentor: Andreas Mueller?
 
