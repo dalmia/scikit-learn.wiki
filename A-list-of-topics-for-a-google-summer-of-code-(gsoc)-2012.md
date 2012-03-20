@@ -107,4 +107,4 @@ A second objective is to improve the Lasso coordinate descent using strong rules
 References:
 
 - http://www.jmlr.org/papers/volume11/yuan10c/yuan10c.pdf
-- www-stat.stanford.edu/~jbien/jrssb2011strong.pdf 
+- http://www-stat.stanford.edu/~jbien/jrssb2011strong.pdf 
