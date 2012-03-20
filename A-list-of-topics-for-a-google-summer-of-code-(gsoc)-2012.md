@@ -1,5 +1,7 @@
 # A list of topics for a Google summer of code (GSOC) 2012
 
+**Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
+
 ## C5.0 Decision Tree Implementation
 
 Possible Mentor: Andreas Mueller?
