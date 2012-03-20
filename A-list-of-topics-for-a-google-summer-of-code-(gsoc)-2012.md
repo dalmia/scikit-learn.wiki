@@ -26,7 +26,7 @@ Possible mentor: Olivier Grisel
 
 Possible candidate: Vlad Niculae, ?
 
-Goal: Online or Minibatch SGD or similar on a squared l2 reconstruction loss + low rank penalty (nuclear norm) on scipy.sparse matrix: the implicit components of the sparse input representation would be interpreted by the algorithms as missing values rather that zero values.
+Goal: Online or Minibatch SGD or similar on a squared l2 reconstruction loss + low rank penalty (nuclear norm) on scipy.sparse matrix: the implicit components of the sparse input representation would be interpreted by the algorithms as missing values rather than zero values.
 
 Application: Build a scalable recommender system example, e.g. on the [movielens dataset](http://www.grouplens.org/node/73).
 
