@@ -80,7 +80,7 @@ References:
 
 ## Generalized Additive Models 
 
-Possible mentor: Paolo Losi (others?)
+Possible mentor: Paolo Losi, Alex Gramfort, (others?)
 
 Goal: Implement one of the state of art methods for Generalized Additive Models
 Sparse Version of it is SpAM
@@ -92,3 +92,19 @@ References:
 - http://en.wikipedia.org/wiki/Generalized_additive_model
 - http://arxiv.org/abs/0806.4115
 - http://www.stats.ox.ac.uk/~meinshau/liso.pdf
+
+## Coordinated descent in linear models beyond squared loss (eg Logistic)
+
+Possible mentors: Alex Gramfort, Gael Varoquaux
+
+Goal: Implement state of art methods for optimizing sparse linear models using coordinate descent.
+
+One objective to avoid the dependency on LibLinear for the LogisticRegression model
+in order to allow warm restart and Elastic-Net regularization (L1 + L2)
+
+A second objective is to improve the Lasso coordinate descent using strong rules to automatically discard features.
+
+References:
+
+- http://www.jmlr.org/papers/volume11/yuan10c/yuan10c.pdf
+- www-stat.stanford.edu/~jbien/jrssb2011strong.pdf 
