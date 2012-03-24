@@ -62,6 +62,8 @@ References:
 
 Possible mentor: Andreas Mueller
 
+Possible candidate: David Marek
+
 Goal: Implement a stochastic gradient descent algorithm to learn a multi-layer perceptron,
 starting from https://gist.github.com/2061456.
 
