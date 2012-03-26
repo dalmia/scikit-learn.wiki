@@ -100,7 +100,7 @@ References:
 
 ## Multilayer Perceptron / Neural Network
 
-Possible mentor: Andreas Mueller
+Possible mentor: Andreas Mueller, David Warde-Farley
 
 Possible candidate: David Marek
 
