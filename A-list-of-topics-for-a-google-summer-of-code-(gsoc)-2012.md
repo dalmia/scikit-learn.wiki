@@ -73,6 +73,8 @@ TODO: find references in the literature.
 
 ## Online Non Negative Matrix Factorization
 
+Possible mentor: Olivier Grisel
+
 Possible candidate: Vlad Niculae, Immanuel Bayer, ?
 
 Goal: Online or Minibatch NMF using SGD + positive projections (or any other out-of-core algorithms) accepting both dense and sparse matrix as input (decomposition components can be dense array only).
@@ -82,6 +84,8 @@ Application: Build a scalable topic model e.g. on million of Wikipedia abstracts
 References:
 
 - http://research.microsoft.com/apps/pubs/default.aspx?id=143211
+
+**Note**: it is possible that we will combine the two Online Non Negative Matrix Factorization + Matrix Completion ideas in a single project. Please prospective students feel free to redact proposals on one or the other or both ideas at the same time.
 
 ## Robust PCA
 
