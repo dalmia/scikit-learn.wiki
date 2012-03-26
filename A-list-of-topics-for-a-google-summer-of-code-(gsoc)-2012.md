@@ -2,7 +2,8 @@
 
 **Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
-**Also important**:
+**Also important**: A letter from Gaël
+
 Hi folks,
 
 The deadline for applications is nearing (April 6th). I'd like to stress
