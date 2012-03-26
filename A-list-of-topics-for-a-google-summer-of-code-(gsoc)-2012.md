@@ -110,7 +110,7 @@ starting from https://gist.github.com/2061456.
 References:
 
 - http://en.wikipedia.org/wiki/Multi-layer_perceptron
-- http://www.springerlink.com/content/4w0bab2v3qnqhwyr/
+- http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf
 
 ## SVM with low rank kernel approximation
 
