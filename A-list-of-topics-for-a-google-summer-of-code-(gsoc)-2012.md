@@ -85,7 +85,7 @@ References:
 
 - http://research.microsoft.com/apps/pubs/default.aspx?id=143211
 
-**Note**: it is possible that we will combine the two Online Non Negative Matrix Factorization + Matrix Completion ideas in a single project. Please prospective students feel free to redact proposals on one or the other or both ideas at the same time.
+**Note**: it is possible that we will combine the two Online Non Negative Matrix Factorization + Matrix Completion ideas in a single project. Please prospective students feel free to write proposals on one or the other or both ideas at the same time.
 
 ## Robust PCA
 
