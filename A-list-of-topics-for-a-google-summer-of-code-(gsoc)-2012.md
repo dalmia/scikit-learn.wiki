@@ -44,7 +44,7 @@ Gaël
 
 ## Improvements and extensions to the Decision Tree Implementation
 
-Possible Mentor: Andreas Mueller?
+Possible Mentor: Andreas Mueller?, Peter Prettenhofer (backup)
 
 Possible Candidate: Vikram Kamath
 
@@ -61,7 +61,7 @@ References:
 
 ## Online Low Rank Matrix Completion
 
-Possible mentor: Olivier Grisel
+Possible mentor: Olivier Grisel, Peter Prettenhofer (backup)
 
 Possible candidate: Vlad Niculae, ?
 
