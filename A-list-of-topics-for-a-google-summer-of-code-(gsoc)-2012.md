@@ -75,7 +75,7 @@ TODO: find references in the literature.
 
 Possible mentor: Olivier Grisel
 
-Possible candidate: Vlad Niculae, Immanuel Bayer, ?
+Possible candidate: Vlad Niculae, ?
 
 Goal: Online or Minibatch NMF using SGD + positive projections (or any other out-of-core algorithms) accepting both dense and sparse matrix as input (decomposition components can be dense array only).
 
@@ -144,6 +144,7 @@ References:
 ## Coordinated descent in linear models beyond squared loss (eg Logistic)
 
 Possible mentors: Alex Gramfort, Gael Varoquaux
+Possible candidate: Immanuel Bayer
 
 Goal: Implement state of art methods for optimizing sparse linear models using coordinate descent.
 
