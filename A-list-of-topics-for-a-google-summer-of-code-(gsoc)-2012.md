@@ -144,6 +144,7 @@ References:
 ## Coordinated descent in linear models beyond squared loss (eg Logistic)
 
 Possible mentors: Alex Gramfort, Gael Varoquaux
+
 Possible candidate: Immanuel Bayer
 
 Goal: Implement state of art methods for optimizing sparse linear models using coordinate descent.
