@@ -27,6 +27,12 @@ the quality of your application, here are a few advice:
   I'd add the the patch should be somewhat substantial, not just fixing
   typos.
 
+  To contribute patch, please have a look at the [contribution guide]
+  (http://scikit-learn.org/dev/developers/index.html#contributing-code)
+  and the [EasyFix issues](
+  https://github.com/scikit-learn/scikit-learn/issues?labels=EasyFix)
+  in the tracker.
+
 3. In parallel with 2, start a online document (google doc, for instance)
   to elaborate your final proposal, and if you manage to convince
   mentors, you can get feedback on it.
