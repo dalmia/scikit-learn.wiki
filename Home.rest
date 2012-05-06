@@ -30,6 +30,8 @@ Google summer of code (GSOC)
 
 [[A list of topics for a Google summer of code (GSOC) 2012]]
 
+[[Need for speed project discussion, summer 2012]]
+
 [[Diversity]]
 
 Working notes on implementation issues
