@@ -22,6 +22,8 @@
 
   * untar and test it
 
+  * upload packet and website to sourceforge (see doc/README)
+
   * upload to PyPi with ``python setup.py sdist upload``
 
   * Update the mloss page: https://mloss.org/software/view/240/ (right now, I (Fabian) am the only one that can do that).
