@@ -1,4 +1,7 @@
   * Write the changelog (doc/whats_new.rst)
+       commit counts can be generated using
+       ``git log <last_release> | git shortlog -s -n``
+
 
   * Fix Milestone issues
 
