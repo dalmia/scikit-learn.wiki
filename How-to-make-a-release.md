@@ -22,7 +22,7 @@
 
   * untar and test it
 
-  * upload packet and website to sourceforge (see doc/README)
+  * upload packet and website to sourceforge (see doc/README). Set the default download to the new release.
 
   * upload to PyPi with ``python setup.py sdist upload``
 
