@@ -32,6 +32,8 @@ Google summer of code (GSOC)
 
 [[Need for speed project discussion, summer 2012]]
 
+[[Coordinated descent in linear models project discussion, summer 2012]]
+
 [[Diversity]]
 
 Working notes on implementation issues
