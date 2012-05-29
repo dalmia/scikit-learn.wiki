@@ -1,4 +1,4 @@
-h2. data sets
+h2. 1 data sets
 
 binary:
 
@@ -40,7 +40,7 @@ Q: Other regression type data sets?
 
 agramfort : I would as much as possible use mldata and the mldata loader we ship with sklearn (fetch_mldata)
 
-2 problems to benchmark
+h2. 2 problems to benchmark
 
     l2 loss*
     log loss*
@@ -52,7 +52,7 @@ Q: Settings to use in benchmarking (penalty value etc. ) ?
 
 agramfort : I would start with 2 extreme cases (high lambda or low lambda) for each n_samples >> n_features or n_samples << n_features
 
-2.1 external reference implementations
+h2. 2.1 external reference implementations
 
     glmnet
         glmnet-python ( version? )
@@ -65,7 +65,9 @@ Q: Which glmnet interface should be used?
 
 agramfort : I would start with rpy2 even you pay the price of a copy which is not really fair.
 
-3 scikit-learn implementations speed development tracking
+h2. 3 code performance monitoring 
+
+scikit-learn implementations speed development tracking
 tracking of execution times for the scikit-learn implementations of (2) on data sets (1) over time
 
 vbench
