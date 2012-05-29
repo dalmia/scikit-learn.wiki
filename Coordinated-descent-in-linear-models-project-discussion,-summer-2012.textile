@@ -27,10 +27,10 @@ regression:
 |Prostate Cancer Data	|	|97	|9	|dense	|[3]	|RData|
 
 [1] Friedman, J., T. Hastie, and R. Tibshirani. “Regularization Paths for Generalized Linear Models via Coordinate Descent.” Journal of Statistical Software 33, no. 1 (2010): 1.
-p.20 download data
+p.20 "download data":http://www.google.com/url?q=http%3A%2F%2Fwww.stanford.edu%2F~hastie%2Fglmnet%2FglmnetData%2F&sa=D&sntz=1&usg=AFQjCNFZUXCPW-hfD9FraYiKd8FlZ61nfw
 
 [2] Tibshirani, R., J. Bien, J. Friedman, T. Hastie, N. Simon, J. Taylor, and R.J. Tibshirani. “Strong Rules for Discarding Predictors in Lasso-type Problems.” Journal of the Royal Statistical Society: Series B (Statistical Methodology) (2011).
-p.3214 download data
+p.3214 "download data":http://www.google.com/url?q=http%3A%2F%2Fwww.csie.ntu.edu.tw%2F~cjlin%2Flibsvmtools%2Fdatasets%2F&sa=D&sntz=1&usg=AFQjCNHrypnbzY4VT6vbeA39Y22siTpdwA
 
 [3] Tibshirani, R. “Regression Shrinkage and Selection via the Lasso.” Journal of the Royal Statistical Society. Series B (Methodological) (1996): 267–288.
 
