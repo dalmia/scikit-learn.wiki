@@ -14,24 +14,17 @@ binary:
 
 multiclass:
 
-name	size	#class	N(train/test)	p	#nz	used in 	format
-news20	3.6M/0.9M	20	15,935 /
-3,993	1,355,191	
-
-9,097,916 (0,03%)
-	[2]	libsvm
-Cancer	22M	14	144	16,063	dense	[1]	RData
+|_.name	|_.size	|_.#class	|_.N(train/test)	|_.p	|_.#nz	|_.used in 	|_.format|
+|news20	|3.6M/0.9M	|20	|15,935 /3,993	|1,355,191 |9,097,916 (0,03%) |[2]	|libsvm|
+|Cancer	|22M	|14	|144	|16,063	|dense	|[1]	|RData|
 
 
 
 
 regression:
 
-name	size	N	p	#nz	used in 	format
-Prostate Cancer Data		97	9	dense	[3]	RData
-
-
-ref:
+|_.name	|_.size	|_.N	|_.p	|_.#nz	|_.used in 	|_.format|
+|Prostate Cancer Data	|	|97	|9	|dense	|[3]	|RData|
 
 [1] Friedman, J., T. Hastie, and R. Tibshirani. “Regularization Paths for Generalized Linear Models via Coordinate Descent.” Journal of Statistical Software 33, no. 1 (2010): 1.
 p.20 download data
