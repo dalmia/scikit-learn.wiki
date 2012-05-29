@@ -1,6 +1,6 @@
 h2. 1 data sets
 
-binary:
+*binary:*
 
 |_.name|_.size|_.N (train/test) |_.p|_.#nz (train) |_.used in|_.format|
 |Leukemia|	1.9M|	72|	3571|	dense|	[1]|	RData|
@@ -12,7 +12,7 @@ binary:
 
 
 
-multiclass:
+*multiclass:*
 
 |_.name	|_.size	|_.#class	|_.N(train/test)	|_.p	|_.#nz	|_.used in 	|_.format|
 |news20	|3.6M/0.9M	|20	|15,935 /3,993	|1,355,191 |9,097,916 (0,03%) |[2]	|libsvm|
@@ -21,7 +21,7 @@ multiclass:
 
 
 
-regression:
+*regression:*
 
 |_.name	|_.size	|_.N	|_.p	|_.#nz	|_.used in 	|_.format|
 |Prostate Cancer Data	|	|97	|9	|dense	|[3]	|RData|
@@ -34,34 +34,37 @@ p.3214 "download data":http://www.google.com/url?q=http%3A%2F%2Fwww.csie.ntu.edu
 
 [3] Tibshirani, R. “Regression Shrinkage and Selection via the Lasso.” Journal of the Royal Statistical Society. Series B (Methodological) (1996): 267–288.
 
-Q: Which data sets should be used?
-Q: Format to store them?
-Q: Other regression type data sets?
+*Questions:*
+# Which data sets should be used?
+# Format to store them?
+# Other regression type data sets?
 
 agramfort : I would as much as possible use mldata and the mldata loader we ship with sklearn (fetch_mldata)
 
 h2. 2 problems to benchmark
 
-    l2 loss*
-    log loss*
-    multi-logit*
+*    l2 loss*
+*    log loss*
+*    multi-logit*
 
-with l1 and l1 & l2 penalty
+_with l1 and l1 & l2 penalty_
 
-Q: Settings to use in benchmarking (penalty value etc. ) ?
+*Questions:*
+# Settings to use in benchmarking (penalty value etc. ) ?
 
 agramfort : I would start with 2 extreme cases (high lambda or low lambda) for each n_samples >> n_features or n_samples << n_features
 
 h2. 2.1 external reference implementations
 
-    glmnet
-        glmnet-python ( version? )
-        R glmnet package + rpy2 (latest version)
-    liblinear
-        liblinear + python interface (latest version)
+*    glmnet
+**       glmnet-python ( version? )
+**        R glmnet package + rpy2 (latest version)
+*    liblinear
+**        liblinear + python interface (latest version)
 
-Q: How to time execution to achieve a fair comparison ?
-Q: Which glmnet interface should be used?
+*Questions:*
+# How to time execution to achieve a fair comparison ?
+# Which glmnet interface should be used?
 
 agramfort : I would start with rpy2 even you pay the price of a copy which is not really fair.
 
@@ -72,5 +75,6 @@ tracking of execution times for the scikit-learn implementations of (2) on data 
 
 vbench
 
-Q: Already some example code available for scikit-learn ?
+*Questions:*
+# Already some example code available for scikit-learn ?
 
