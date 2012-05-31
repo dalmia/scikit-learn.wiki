@@ -1,5 +1,3 @@
-timeline
-
 # [[refactoring of ElasticNet and Lasso classes]]
 # [[setting up tests to benchmark current and future code ]]
 # cd speed up
