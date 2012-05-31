@@ -74,6 +74,8 @@ scikit-learn implementations speed development tracking
 tracking of execution times for the scikit-learn implementations of (2) on data sets (1) over time
 
 vbench
+[[https://github.com/vene/scikit-learn-speed]]
+[[http://code.google.com/p/unladen-swallow/]]
 
 *Questions:*
 # Already some example code available for scikit-learn ?
