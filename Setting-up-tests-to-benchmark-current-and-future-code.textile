@@ -2,13 +2,13 @@ h2. 1 data sets
 
 *binary:*
 
-|_.name|_.size|_.N (train/test) |_.p|_.#nz (train) |_.used in|_.format|
-|Leukemia|	1.9M|	72|	3571|	dense|	[1]|	RData|
-|Newsgroup|	9.4M|	11,314|	777,811|	0.05%|	[1]|	RData|
-|Internet-Ad|	49K|	2359|	1430|	1.2%|	[1]|	RData|
-|a9a|	2.3M/1.1M|	32,561 / 16,281| 	123|	451,592 (11%)|	[2]|	libsvm|
-|real-sim|	33.6M|	72,309|	20,958|	3,709,083 (0.2%)|	[2]|	libsvm|
-|rcv1|	13.1M/432M|	20,242 / 677,399|	47,236|	49,556,258 (0.15%)|	[2]|	libsvm|
+|_.name|_.size|_.N (train/test) |_.p|_.#nz (train) |_.used in|_.format|_.download|
+|Leukemia|	1.9M|	72|	3571|	dense|	[1]|	RData| mldata |
+|Newsgroup|	9.4M|	11,314|	777,811|	0.05%|	[1]|	RData| |
+|Internet-Ad|	49K|	2359|	1430|	1.2%|	[1]|	RData| |
+|a9a|	2.3M/1.1M|	32,561 / 16,281| 	123|	451,592 (11%)|	[2]|	libsvm| mldata|
+|real-sim|	33.6M|	72,309|	20,958|	3,709,083 (0.2%)|	[2]|	libsvm| |
+|rcv1|	13.1M/432M|	20,242 / 677,399|	47,236|	49,556,258 (0.15%)|	[2]|	libsvm| |
 
 
 
