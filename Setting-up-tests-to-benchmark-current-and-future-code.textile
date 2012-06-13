@@ -14,9 +14,9 @@ h2. 1 data sets
 
 *multiclass:*
 
-|_.name	|_.size	|_.#class	|_.N(train/test)	|_.p	|_.#nz	|_.used in 	|_.format|
-|news20	|3.6M/0.9M	|20	|15,935 /3,993	|1,355,191 |9,097,916 (0,03%) |[2]	|libsvm|
-|Cancer	|22M	|14	|144	|16,063	|dense	|[1]	|RData|
+|_.name	|_.size	|_.#class	|_.N(train/test)	|_.p	|_.#nz	|_.used in 	|_.format|_.mldata|
+|news20	|3.6M/0.9M	|20	|15,935 /3,993	|1,355,191 |9,097,916 (0,03%) |[2]	|libsvm| yes|
+|Cancer	|22M	|14	|144	|16,063	|dense	|[1]	|RData| no|
 
 
 
