@@ -1,6 +1,7 @@
 # [[refactoring of ElasticNet and Lasso classes]]
 # [[setting up tests to benchmark current and future code ]]
-# cd speed up
+# cd speed up#
+## [[important equations]]
 ## general strategy
 ## l2 loss
 ## log loss
