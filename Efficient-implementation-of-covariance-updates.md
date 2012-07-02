@@ -12,11 +12,17 @@ end
 ```
 background:
 
-w starts out dense but gets sparser as i -> n_iterations
+* w starts out dense but gets sparser as i -> n_iterations
 
-if w[j]==0 it will stay zero
+* if w[j]==0 it will stay zero
 
-\[(\tilde{X}[:,j],{\tilde w) \] gets recalculated for each iteration of the outer loop, but it can't be cached from the beginning since
 
-p x p is to large fit in memory.
+* \[(\tilde{X}[:,j],{\tilde w) \] gets recalculated for each iteration of the outer loop, but it can't be cached from the beginning since
+
+* p x p is to large fit in memory.
+
+* implementation will be in Cython
+
+* ``cblas ddot`` could be used for the scalar product  
+
 
