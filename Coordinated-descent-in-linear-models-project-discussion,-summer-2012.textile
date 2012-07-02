@@ -2,7 +2,7 @@
 # [[setting up tests to benchmark current and future code ]]
 # cd speed up#
 ## [[important equations]]
-## general strategy
+## [[efficient implementation of covariance updates]]
 ## l2 loss
 ## log loss
 ## multi-logit loss
