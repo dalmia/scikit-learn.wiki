@@ -23,6 +23,6 @@ background:
 
 * ``cblas ddot`` could be used for the scalar product  
 
-* current implementation [current implementation](https://github.com/ibayer/scikit-learn/blob/covariance_updates/sklearn/linear_model/cd_fast.pyx#L173) (indexing of cached values is buggy)
+* [current implementation](https://github.com/ibayer/scikit-learn/blob/covariance_updates/sklearn/linear_model/cd_fast.pyx#L173) (indexing of cached values is buggy)
 
 
