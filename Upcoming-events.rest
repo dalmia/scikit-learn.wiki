@@ -17,6 +17,8 @@ People & tasks
 
 * Alexandre Gramfort
 
+* Bertrand Thirion 
+
 Places
 ------
 
