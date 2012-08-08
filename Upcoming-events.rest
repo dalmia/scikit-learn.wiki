@@ -1,6 +1,15 @@
 ================
 Sprint planning
 ================
+Euroscipy - Bruxelles, Mon Aug 27 - Tue Aug 28, 2012
+========================================================
+
+People & tasks
+--------------
+
+Places
+------
+
 
 PyconFR - Paris 13th-14th Sep 2012
 ==================================
@@ -13,11 +22,13 @@ People & tasks
 
 * Nelle Varoquaux
 
-* Olivier Grisel
+* Olivier Grisel (working with Gaël Varoquaux on joblib parallelism)
 
 * Alexandre Gramfort
 
 * Bertrand Thirion 
+
+* Gaël Varoquaux (working with Olivier Grisel on joblib parallelism)
 
 Places
 ------
