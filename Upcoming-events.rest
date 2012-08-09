@@ -7,9 +7,13 @@ Euroscipy - Bruxelles, Mon Aug 27 - Tue Aug 28, 2012
 People & tasks
 --------------
 
+* Jaques Grobler
+* Fabian Pedregosa
+
 Places
 ------
 
+* Université libre de Bruxelles
 
 PyconFR - Paris 13th-14th Sep 2012
 ==================================
