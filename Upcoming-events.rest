@@ -8,7 +8,7 @@ People & tasks
 --------------
 
 * Jaques Grobler
-* Fabian Pedregosa
+* Fabian Pedregosa.
 
 Places
 ------
@@ -28,6 +28,7 @@ Easy
 ------
 
 * **Improve test coverage**: Run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
+
 
 Branch merging
 -----------------
@@ -49,6 +50,8 @@ Machine learning tasks
   * **Text feature extraction** (refactoring / API simplification) + hashing vectorizer: Olivier Grisel
 
   * **Nearest Neighbors Classification/Regression** : allowing more flexible Bayesian priors (currently only a flat prior is used); implementing alternative distance metrics: Jake Vanderplas
+
+  * **Group Lasso**: Continue with pull request https://github.com/scikit-learn/scikit-learn/pull/947. Participants: @fabianp
 
 K-means improvements
 --------------------
