@@ -8,7 +8,7 @@ People & tasks
 --------------
 
 * Jaques Grobler
-* Fabian Pedregosa.
+* Fabian Pedregosa. I'll be working on improving test coverage and implementing Group Lasso. Also, I can introduce newcomers into the scikit-learn workflow.
 
 Places
 ------
