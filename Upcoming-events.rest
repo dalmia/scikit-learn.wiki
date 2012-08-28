@@ -11,7 +11,7 @@ conference.
 People & tasks
 --------------
 
-* Nelle Varoquaux
+* Nelle Varoquaux - Isotonic regression
 
 * Olivier Grisel (working with Gaël Varoquaux on joblib parallelism)
 
