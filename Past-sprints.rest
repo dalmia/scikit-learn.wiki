@@ -2,6 +2,22 @@
 Past sprints
 ==================
 
+Euroscipy - Bruxelles, Mon Aug 27 - Tue Aug 28, 2012
+========================================================
+
+People & tasks
+--------------
+
+* Jaques Grobler
+* Fabian Pedregosa. I'll be working on improving test coverage and implementing Group Lasso. Also, I can introduce newcomers into the scikit-learn workflow.
+
+Places
+------
+
+* Université libre de Bruxelles
+
+Contributors might find useful the `coding guidelines <http://scikit-learn.org/dev/developers/index.html#coding-guidelines>`_ .
+
 Granada 19th-21th Dec 2011
 ==========================
 
