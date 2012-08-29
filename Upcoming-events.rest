@@ -42,6 +42,7 @@ Easy
 
 * **Improve test coverage**: Run 'make test-coverage' after installing the coverage module, find low hanging fruits to improve coverage, and add tests. Try to test the logic, and not simple aim for augmenting the number of lines covered.
 
+* Finish estimator summary PR: https://github.com/scikit-learn/scikit-learn/pull/804
 
 Branch merging
 -----------------
