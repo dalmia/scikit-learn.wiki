@@ -6,6 +6,10 @@
 
   * Compile documentation, make sure all examples compile. If sphinx refuses to work generate reference for functions, use sphinx 1.0.0 (which seems to work fine).
 
+  * Tag master with X.X-branching
+
+  * Create a new branch X.X. Next step for both branches separately (once with -git, once without)
+
   * Change the version number hardcoded in web page: themes/scikit-learn/layout.html
 
   * Change the version number in 
