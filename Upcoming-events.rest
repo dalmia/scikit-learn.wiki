@@ -23,6 +23,8 @@ People & tasks
 
 * Alexandre Abraham
 
+* Virgile Fritsch
+
 Places
 ------
 
