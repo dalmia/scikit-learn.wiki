@@ -10,7 +10,7 @@
 
   * Create a new branch X.X. Next step for both branches separately (once with -git, once without)
 
-  * Change the version number hardcoded in web page: themes/scikit-learn/layout.html
+  * Change the version number hardcoded in web page: doc/themes/scikit-learn/layout.html
 
   * Change the version number in 
 
