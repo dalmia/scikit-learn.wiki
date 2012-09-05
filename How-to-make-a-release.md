@@ -20,6 +20,8 @@
 
   * check on python 2.6, 2.7, 3k
 
+  * Tag X.X branch as X.X.
+
   * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
 
   * untar and test it
