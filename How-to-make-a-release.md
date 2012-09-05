@@ -27,5 +27,7 @@
   * upload packet and website to sourceforge (see doc/README). Set the default download to the new release.
 
   * upload to PyPi with ``python setup.py sdist upload``
+  
+  * hide the old version on the PyPi website
 
   * Update the mloss page: https://mloss.org/software/view/240/ (right now, I (Fabian) am the only one that can do that).
