@@ -25,6 +25,8 @@ People & tasks
 
 * Virgile Fritsch
 
+* Nicolas Le Roux (providing machine learning expertise for RBM and DBN coding)
+
 Places
 ------
 
