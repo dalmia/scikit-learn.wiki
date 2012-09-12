@@ -17,7 +17,7 @@ People & tasks
 
 * Alexandre Gramfort
 
-* Fabian Pedregosa
+* Fabian Pedregosa (Things I could work on: Implement ranking algorithms (RankSVM, IntervalRank), help with the isotonic regression and group lasso pull request)
 
 * Bertrand Thirion 
 
