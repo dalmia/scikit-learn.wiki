@@ -17,6 +17,8 @@ People & tasks
 
 * Alexandre Gramfort
 
+* Fabian Pedregosa
+
 * Bertrand Thirion 
 
 * Gaël Varoquaux (working with Olivier Grisel on joblib parallelism)
