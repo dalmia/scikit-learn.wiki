@@ -29,11 +29,10 @@ People & tasks
 
 * Nicolas Le Roux (providing machine learning expertise for RBM and DBN coding)
 
-Places
-------
+Location
+---------
 
-  * `La Villette, Paris <http://www.villette.com/fr/>`_, the 13th & 14th of
-  September, from 10:00 until 18:00
+`La Villette, Paris <http://www.villette.com/fr/>`_, the 13th & 14th of September, from 10:00 until 18:00. The sprint will take place in the 'Carrefour Numerique', floor -1 of the 'cité des sciences': http://www.pycon.fr/2012/venue/
 
 
 Tasks
