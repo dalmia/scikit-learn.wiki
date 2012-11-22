@@ -4,6 +4,8 @@ Welcome to the scikit-learn wiki
 
 [[How to write docs]]
 
+[[git and github tipps]]
+
 [[Sprint planning & Upcoming events | Upcoming events]]
 
 [[Consistency-Brigade]]
