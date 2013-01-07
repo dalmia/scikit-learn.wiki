@@ -21,3 +21,4 @@ to get a feel of the work to do.
 
 [1] http://packages.python.org/six/
 
+Also: maybe the ROPE refactoring tool could help http://rope.sourceforge.net/
