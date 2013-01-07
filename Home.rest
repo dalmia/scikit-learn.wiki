@@ -2,6 +2,8 @@ Welcome to the scikit-learn wiki
 =====================================
 `Homepage <http://scikit-learn.sourceforge.net>`_
 
+[[py3k]]
+
 [[How to write docs]]
 
 [[git and github tips]]
