@@ -6,6 +6,8 @@
 
   * Compile documentation, make sure all examples compile. If sphinx refuses to work generate reference for functions, use sphinx 1.0.0 (which seems to work fine).
 
+  * Run the tests from the last release to see that all deprecations have been taken care of.
+
   * Tag master with X.X-branching
 
   * Create a new branch X.X. Next step for both branches separately (once with -git, once without)
