@@ -34,7 +34,7 @@
   
   * hide the old version on the PyPi website
 
-  * Update the mloss page: https://mloss.org/software/view/240/ (right now, I (Fabian) am the only one that can do that).
+  * Update the mloss page: https://mloss.org/software/view/240/ (right now, Fabian and Andy are the only ones that can do that).
 
  * remove all deprecated features from dev that are to be removed in the next version.
 
