@@ -34,7 +34,7 @@
 
   * Set the default download to the new release.
 
-  * upload to PyPi with ``python setup.py sdist upload``
+  * upload to PyPi with ``python setup.py sdist upload`` (you might need to ``python setup.py register`` first)
   
   * hide the old version on the PyPi website
 
