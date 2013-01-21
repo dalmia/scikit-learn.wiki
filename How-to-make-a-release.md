@@ -28,7 +28,11 @@
 
   * untar and test it
 
-  * upload packet and website to sourceforge (see doc/README). Set the default download to the new release.
+  * upload packet and website to sourceforge (see doc/README).
+
+  * using sftp make 'stable' link to the new release.
+
+  * Set the default download to the new release.
 
   * upload to PyPi with ``python setup.py sdist upload``
   
