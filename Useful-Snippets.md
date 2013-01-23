@@ -7,3 +7,4 @@ to scikit-learn but that might not be suitable for inclusion (yet):
 * [Non-Negative Garotte](https://gist.github.com/2351057) (should be added to linear_model)
 * [Kernel SGD](https://gist.github.com/2573392)
 * [Fuzzy K-means and K-medians](https://gist.github.com/1451300)
+* [Fast svmlight / libsvm file loader](https://github.com/mblondel/svmlight-loader)
