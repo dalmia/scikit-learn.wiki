@@ -2,10 +2,12 @@
 Sprint planning
 ================
 
-Sprint Paris - April
-=====================
+Sprint Paris - 22nd-28th of July
+=================================
 
 People & Funding
 ----------------
+Nelle Varoquaux (no funding needed, no accommodation needed)
+Gaël Varoquaux (no funding needed, no accommodation needed)
 
 [[Past sprints]]
