@@ -10,5 +10,6 @@ People & Funding
 
 - Nelle Varoquaux (no funding needed, no accommodation needed)
 - Gaël Varoquaux (no funding needed, no accommodation needed)
+- Andreas Mueller (probably nothing needed, I take whisky donations and a couch, though)
 
 [[Past sprints]]
