@@ -4,7 +4,7 @@
 
   * Fix Milestone issues
 
-  * Compile documentation, make sure all examples compile. If sphinx refuses to work generate reference for functions, use sphinx 1.0.0 (which seems to work fine).
+  * Compile documentation, make sure all examples compile.
 
   * Run the tests from the last release to see that all deprecations have been taken care of.
 
