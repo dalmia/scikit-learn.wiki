@@ -76,6 +76,7 @@ Goal: Online or Minibatch SGD or similar on a squared l2 reconstruction loss + l
 Application: Build a scalable recommender system example, e.g. on the [movielens dataset](http://www.grouplens.org/node/73).
 
 TODO: find references in the literature.
+[Matrix Factorization Jungle](https://sites.google.com/site/igorcarron2/matrixfactorizations)
 
 ## Online Non Negative Matrix Factorization
 
