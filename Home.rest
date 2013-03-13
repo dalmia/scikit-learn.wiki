@@ -20,7 +20,7 @@ Welcome to the scikit-learn wiki
 
 [[liblinear fork]]
 
-[[Building-.deb-packages-for-Debian,-Ubuntu,-etc.]]
+[[Quick packaging for Debian/Ubuntu]]
 
 People
 ----------
