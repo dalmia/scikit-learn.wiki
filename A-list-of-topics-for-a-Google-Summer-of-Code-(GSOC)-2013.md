@@ -2,7 +2,7 @@
 
 **Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
-**Also important**: A letter from Gaël
+**Also important**: A letter from Gaël to last year's applicants. His suggestions are just as relevant this year.
 
 Hi folks,
 
@@ -52,7 +52,7 @@ Gaël
 
 Possible Mentor: Andreas Mueller?, Peter Prettenhofer (backup)
 
-Possible Candidate:
+Possible candidate:
 
 Goal: The C5.0 is an algorithm used to construct m-ary decision trees. It is a successor to the C4.5 algorithm (which in turn is an extension of the ID3 algorithm), all of which were developed by Ross Quinlan. The C5.0 source (implemented in C) has been released under the GNU General Public License (GPL). The aim is to port it and hence make it a feature of sklearn. 
      Additionally, documentation/examples can be created (I have learned from my interaction with Ross Quinlan that the documentation of the C5.0 has not been released under the GPL and is in fact, proprietary).
@@ -67,7 +67,7 @@ References:
 
 ## Online Low Rank Matrix Completion
 
-Possible mentor: Olivier Grisel, Peter Prettenhofer (backup)
+Possible mentor: Olivier Grisel, Vlad Niculae, Peter Prettenhofer (backup)
 
 Possible candidate:
 
@@ -80,7 +80,7 @@ TODO: find references in the literature.
 
 ## Online Non Negative Matrix Factorization
 
-Possible mentor: Olivier Grisel
+Possible mentor: Olivier Grisel, Vlad Niculae
 
 Possible candidate:
 
@@ -111,7 +111,7 @@ References:
 
 ## Multilayer Perceptron / Neural Network
 
-Possible mentor: Andreas Mueller, David Warde-Farley
+Possible mentor: Andreas Mueller, David Warde-Farley, Vlad Niculae
 
 Possible candidate:
 
@@ -152,7 +152,7 @@ References:
 
 Possible mentors: Alex Gramfort, Gael Varoquaux
 
-Possible candidate:  Immanuel Bayer
+Possible candidate:
 
 Goal: Implement state of art methods for optimizing sparse linear models using coordinate descent.
 
@@ -169,7 +169,7 @@ References:
 Improve GMM
 =============
 
-Possible mentors: Gael Varoquaux
+Possible mentors: Gael Varoquaux, Vlad Niculae
 
 * Refurbish the current GMM code to put it to the scikit's standards
 * Implement a core-set strategy for GMM
