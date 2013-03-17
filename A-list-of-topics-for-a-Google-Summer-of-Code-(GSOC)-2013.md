@@ -123,15 +123,6 @@ References:
 - http://en.wikipedia.org/wiki/Multi-layer_perceptron
 - http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf
 
-## SVM with low rank kernel approximation
-
-Possible mentor: Andreas Mueller
-
-Goal: Implement a stochastic gradient descent SVM using a low-rank kernel approximation.
-
-References:
-
-- http://pages.cs.wisc.edu/~swright/papers/sncss_tpami.pdf
 
 ## Generalized Additive Models 
 
