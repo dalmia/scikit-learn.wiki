@@ -1,5 +1,7 @@
 # A list of topics for a Google summer of code (GSOC) 2013
 
+**Disclaimer**: This list of topics is currently being updated from last year's, and some information (like the names of possible mentors) is not definitive. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) with any questions.
+
 **Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
 **Also important**: A letter from Gaël to last year's applicants. His suggestions are just as relevant this year.
