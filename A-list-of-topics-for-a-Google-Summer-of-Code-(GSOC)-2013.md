@@ -1,4 +1,4 @@
-# A list of topics for a Google summer of code (GSOC) 2012
+# A list of topics for a Google summer of code (GSOC) 2013
 
 **Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
