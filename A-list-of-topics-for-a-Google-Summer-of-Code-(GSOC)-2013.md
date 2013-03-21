@@ -50,22 +50,14 @@ scikit is a big friendly and enthousiastic community,
 
 Gaël
 
-## Improvements and extensions to the Decision Tree Implementation
+## Add scipy.sparse matrix input support to the Decision Tree Implementation
 
-Possible Mentor: ~~Andreas Mueller~~, Peter Prettenhofer (backup)
+Possible Mentor: ~~Andreas Mueller~~
 
 Possible candidate:
 
-Goal: The C5.0 is an algorithm used to construct m-ary decision trees. It is a successor to the C4.5 algorithm (which in turn is an extension of the ID3 algorithm), all of which were developed by Ross Quinlan. The C5.0 source (implemented in C) has been released under the GNU General Public License (GPL). The aim is to port it and hence make it a feature of sklearn. 
-     Additionally, documentation/examples can be created (I have learned from my interaction with Ross Quinlan that the documentation of the C5.0 has not been released under the GPL and is in fact, proprietary).
+Goal: make it possible to fit decision trees and randomized ensembles of trees on a scipy.sparse CSC data matrix.
 
-References:
-
-- 1. http://www.rulequest.com/see5-info.html
-- 2. http://www.rulequest.com/see5-unix.html
-- 3. http://rulequest.com/see5-comparison.html.
-- 4. http://www2.cs.uregina.ca/~dbd/cs831/notes/ml/dtrees/c4.5/tutorial.html
-- 5. ai.stanford.edu/~ronnyk/treesHB.pdf
 
 ## Online Low Rank Matrix Completion
 
