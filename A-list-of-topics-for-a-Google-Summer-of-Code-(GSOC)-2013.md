@@ -52,7 +52,7 @@ Gaël
 
 ## Improvements and extensions to the Decision Tree Implementation
 
-Possible Mentor: Andreas Mueller?, Peter Prettenhofer (backup)
+Possible Mentor: ~~Andreas Mueller~~, Peter Prettenhofer (backup)
 
 Possible candidate:
 
@@ -113,7 +113,7 @@ References:
 
 ## Multilayer Perceptron / Neural Network
 
-Possible mentor: Andreas Mueller, David Warde-Farley, Vlad Niculae
+Possible mentor: ~~Andreas Mueller~~, David Warde-Farley, Vlad Niculae
 
 Possible candidate:
 
