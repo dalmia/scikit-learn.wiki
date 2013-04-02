@@ -103,19 +103,6 @@ References:
 - http://perception.csl.uiuc.edu/matrix-rank/home.html
 - http://www.icml-2011.org/papers/41_icmlpaper.pdf (randomized algorithm supposedly scalable to larg-ish datasets)
 
-## Multilayer Perceptron / Neural Network
-
-Possible mentor: ~~Andreas Mueller~~, David Warde-Farley, Vlad Niculae
-
-Possible candidate:
-
-Goal: Implement a stochastic gradient descent algorithm to learn a multi-layer perceptron,
-starting from https://gist.github.com/2061456.
-
-References:
-
-- http://en.wikipedia.org/wiki/Multi-layer_perceptron
-- http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf
 
 
 ## Generalized Additive Models 
