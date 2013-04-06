@@ -8,3 +8,5 @@ to scikit-learn but that might not be suitable for inclusion (yet):
 * [Kernel SGD](https://gist.github.com/2573392)
 * [Fuzzy K-means and K-medians](https://gist.github.com/1451300)
 * [Fast svmlight / libsvm file loader](https://github.com/mblondel/svmlight-loader)
+
+If you think that some of these snippets are very useful, we encourage you to work on them so that they can be included in scikit-learn. This entails writing tests, documentation, checking for low hanging performance optimization, and making sure that they follow well the scikit-learn API. See the [contributing guide](https://github.com/scikit-learn/scikit-learn/blob/master/CONTRIBUTING.md).
