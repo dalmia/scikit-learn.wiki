@@ -5,6 +5,8 @@ Sprint planning
 Sprint Paris - 22nd-28th of July
 =================================
 
+For this sprint, we will try to find money to pay for people's trip. We thus need people to register on this page and tell us if they need funding, and what for (accommodation, travel, and from where).
+
 People & Funding
 ----------------
 
