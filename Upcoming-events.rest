@@ -18,5 +18,6 @@ People & Funding
 - Gaël Varoquaux (no funding needed, no accommodation needed)
 - Andreas Mueller (probably nothing needed, I take whisky donations and a couch, though -- Edit by Gael: Andy has found a bed and whisky)
 - Olivier Grisel (no funding needed, no accommodation needed)
+- Alex Gramfort (no funding needed, no accommodation needed)
 
 [[Past sprints]]
