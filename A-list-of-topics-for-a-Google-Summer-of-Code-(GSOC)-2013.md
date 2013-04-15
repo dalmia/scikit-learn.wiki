@@ -138,8 +138,7 @@ References:
 - http://www.jmlr.org/papers/volume11/yuan10c/yuan10c.pdf
 - http://www-stat.stanford.edu/~jbien/jrssb2011strong.pdf
 
-Improve GMM
-=============
+## Improve GMM
 
 Possible mentors: Gael Varoquaux, Vlad Niculae
 
