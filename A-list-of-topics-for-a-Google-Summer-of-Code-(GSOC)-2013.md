@@ -143,6 +143,8 @@ Improve GMM
 
 Possible mentors: Gael Varoquaux, Vlad Niculae
 
+Possible candidate: Jim Holmström (Minibio: "Machine learning postgraduate student at KTH, Sweden with a bachelor in Engineering physics.")
+
 * Refurbish the current GMM code to put it to the scikit's standards
 * Implement a core-set strategy for GMM
 
