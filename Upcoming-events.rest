@@ -23,5 +23,6 @@ People & Funding
 - Fabian Pedregosa (nothing needed, I can offer a couch for somebody to sleep)
 - Li Wei (funding and accomodation needed)
 - Gilles Louppe (no funding needed (hopefully), but accomodation needed)
+- Vincent Michel (no funding needed, no accomodation needed)
 
 [[Past sprints]]
