@@ -20,5 +20,6 @@ People & Funding
 - Olivier Grisel (no funding needed, no accommodation needed)
 - Alex Gramfort (no funding needed, no accommodation needed)
 - Vlad Niculae (travelling from Bucharest, RO)
+- Fabian Pedregosa (nothing needed, I can offer a couch for somebody to sleep)
 
 [[Past sprints]]
