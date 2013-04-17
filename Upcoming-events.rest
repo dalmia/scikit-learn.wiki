@@ -22,6 +22,6 @@ People & Funding
 - Vlad Niculae (travelling from Bucharest, RO)
 - Fabian Pedregosa (nothing needed, I can offer a couch for somebody to sleep)
 - Li Wei (funding and accomodation needed)
-- Gilles Louppe
+- Gilles Louppe (no funding needed (hopefully), but accomodation needed)
 
 [[Past sprints]]
