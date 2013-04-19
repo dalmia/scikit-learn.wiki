@@ -25,5 +25,6 @@ People & Funding
 - Gilles Louppe (no funding needed (hopefully), but accomodation needed)
 - Vincent Michel (no funding needed, no accomodation needed)
 - Arnaud Joly (funding and accomodation needed)
+- Peter Prettenhofer (nothing needed - thankfully accepting funding and accommodation)
 
 [[Past sprints]]
