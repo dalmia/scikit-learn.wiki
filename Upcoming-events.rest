@@ -24,5 +24,6 @@ People & Funding
 - Wei Li (funding and accomodation needed)
 - Gilles Louppe (no funding needed (hopefully), but accomodation needed)
 - Vincent Michel (no funding needed, no accomodation needed)
+- Arnaud Joly (funding and accomodation needed)
 
 [[Past sprints]]
