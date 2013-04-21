@@ -20,7 +20,7 @@ People & Funding
 - Olivier Grisel (no funding needed, no accommodation needed)
 - Alex Gramfort (no funding needed, no accommodation needed)
 - Vlad Niculae (travelling from Bucharest, RO)
-- Fabian Pedregosa (nothing needed, I can offer a couch for somebody to sleep)
+- Fabian Pedregosa (nothing needed, ~~I can offer a couch for somebody to sleep~~ I'll be hosting Vlad)
 - Wei Li (funding and accomodation needed)
 - Gilles Louppe (no funding needed (hopefully), but accomodation needed)
 - Vincent Michel (no funding needed, no accomodation needed)
