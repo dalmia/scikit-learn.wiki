@@ -27,5 +27,6 @@ People & Funding
 - Arnaud Joly (funding and accomodation needed)
 - Peter Prettenhofer (nothing needed - thankfully accepting funding and accommodation)
 - Joel Nothman (funding and accomodation needed)
+- Lars Buitinck (funding and accomodation needed)
 
 [[Past sprints]]
