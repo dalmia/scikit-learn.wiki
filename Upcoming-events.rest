@@ -21,12 +21,19 @@ People & Funding
 - Alex Gramfort (no funding needed, no accommodation needed)
 - Vlad Niculae (**travelling from Bucharest**, RO, no accommodation needed thanks to Fabian)
 - Fabian Pedregosa (nothing needed, I'll be hosting Vlad)
-- Wei Li (**funding and accomodation needed**)
-- Gilles Louppe (no funding needed (hopefully), but **accomodation needed**)
-- Vincent Michel (no funding needed, no accomodation needed)
-- Arnaud Joly (**funding and accomodation needed**)
+- Wei Li (**funding and accommodation needed**)
+- Gilles Louppe (no funding needed (hopefully), but **accommodation needed**)
+- Vincent Michel (no funding needed, no accommodation needed)
+- Arnaud Joly (**funding and accommodation needed**)
 - Peter Prettenhofer (nothing needed - thankfully accepting **funding and accommodation**)
-- Joel Nothman (**funding and accomodation needed**)
-- Lars Buitinck (**funding and accomodation needed**)
+- Joel Nothman (**funding and accommodation needed**)
+- Lars Buitinck (**funding and accommodation needed**)
+
+Topics
+=======
+
+- Finish py3k port
+- Isotonic regression with l1 norm
+- Hierarchical clustering that returns a hierarchy of clusters
 
 [[Past sprints]]
