@@ -30,7 +30,7 @@ People & Funding
 - Lars Buitinck (**funding and accommodation needed**)
 
 Topics
-=======
+-------
 
 - Finish py3k port
 - Isotonic regression with l1 norm
