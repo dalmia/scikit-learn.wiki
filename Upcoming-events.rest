@@ -35,5 +35,6 @@ Topics
 - Finish py3k port
 - Isotonic regression with l1 norm
 - Hierarchical clustering that returns a hierarchy of clusters
+- Parallel processing with shared memory and joblib and / or IPython.parallel: application to bagged ensembles of trees
 
 [[Past sprints]]
