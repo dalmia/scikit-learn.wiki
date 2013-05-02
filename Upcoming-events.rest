@@ -36,5 +36,7 @@ Topics
 - Isotonic regression with l1 norm
 - Hierarchical clustering that returns a hierarchy of clusters
 - Parallel processing with shared memory and joblib and / or IPython.parallel: application to bagged ensembles of trees
+- Faster decision tree implementation
+- Merge gradient boosting PRs (#1689, #1806)
 
 [[Past sprints]]
