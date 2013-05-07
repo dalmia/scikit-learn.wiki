@@ -40,6 +40,6 @@ Topics
 - Parallel processing with shared memory and joblib and / or IPython.parallel: application to bagged ensembles of trees
 - Faster decision tree implementation
 - Merge gradient boosting PRs (#1689, #1806)
-- Probability Calibration by Isotonic Regression and Platt's method.
+- Probability Calibration by Isotonic Regression (see PR by @agramfort) and Platt's method (see branch by Paolo Losi).
 
 [[Past sprints]]
