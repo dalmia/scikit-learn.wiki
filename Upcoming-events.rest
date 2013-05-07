@@ -29,6 +29,7 @@ People & Funding
 - Joel Nothman (**funding and accommodation needed**)
 - Lars Buitinck (**funding and accommodation needed**)
 - Gabriel Synnaeve (no funding needed, no accommodation needed)
+- Philippe Gervais (no funding needed, no accomodation needed)
 
 Topics
 -------
