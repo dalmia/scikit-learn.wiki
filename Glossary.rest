@@ -5,10 +5,10 @@ The following is a table of terms used in the scikit-learn API and documentation
 =================== ============
 scikit-learn term   alternatives
 =================== ============
-coefficient         weight
+coefficient         weight, parameter
 estimator           learner
 feature             attribute, independent variable, input variable, predictor, regressor
-intercept           bias
+intercept           bias, offset
 logistic regression logit regression, maximum entropy classifier
 one-vs.-rest        binary relevance, one-vs.-all
 sample              instance, point, event
