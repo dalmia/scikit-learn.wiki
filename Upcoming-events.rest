@@ -24,7 +24,7 @@ People & Funding
 - Wei Li (**funding and accommodation needed**)
 - Gilles Louppe (no funding needed (hopefully), but **accommodation needed**)
 - Vincent Michel (no funding needed, no accommodation needed)
-- Arnaud Joly (**funding and accommodation needed**)
+- Arnaud Joly (**accommodation needed**)
 - Peter Prettenhofer (nothing needed - thankfully accepting **funding and accommodation**)
 - Joel Nothman (**funding and accommodation needed**)
 - Lars Buitinck (**funding and accommodation needed**)
