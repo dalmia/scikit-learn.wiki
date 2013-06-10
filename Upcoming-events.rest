@@ -26,7 +26,6 @@ People & Funding
 - Vincent Michel (no funding needed, no accommodation needed)
 - Arnaud Joly (**accommodation needed**)
 - Peter Prettenhofer (nothing needed - thankfully accepting **funding and accommodation**)
-- Joel Nothman (**funding and accommodation needed**)
 - Lars Buitinck (**funding and accommodation needed**)
 - Gabriel Synnaeve (no funding needed, no accommodation needed)
 - Philippe Gervais (no funding needed, no accomodation needed)
