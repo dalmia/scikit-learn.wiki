@@ -29,6 +29,8 @@ People & Funding
 - Lars Buitinck (**funding and accommodation needed**)
 - Gabriel Synnaeve (no funding needed, no accommodation needed)
 - Philippe Gervais (no funding needed, no accomodation needed)
+- Kemal Eren
+- Nicolas Tréségnie
 
 Topics
 -------
