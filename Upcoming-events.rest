@@ -31,6 +31,7 @@ People & Funding
 - Philippe Gervais (no funding needed, no accomodation needed)
 - Kemal Eren
 - Nicolas Tréségnie
+- Denis Engemann (funding optional, accomodation settled thanks to Alexandre Gramfort)
 
 Topics
 -------
@@ -48,5 +49,6 @@ Topics
 - model persistence documentation issue #1332
 - ridge path issue #582
 - ridge bias term in sparse case issue #1389
+
 
 [[Past sprints]]
