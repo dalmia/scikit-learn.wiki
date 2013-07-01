@@ -47,5 +47,6 @@ Topics
 - OrthogonalMatchingPursuitCV issue #930
 - model persistence documentation issue #1332
 - ridge path issue #582
+- ridge bias term in sparse case issue #1389
 
 [[Past sprints]]
