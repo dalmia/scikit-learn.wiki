@@ -31,7 +31,7 @@ People & Funding
 - Philippe Gervais (no funding needed, no accomodation needed)
 - Kemal Eren
 - Nicolas Tréségnie
-- Denis Engemann (funding optional, accomodation settled thanks to Alexandre Gramfort)
+- Denis Engemann (**funding needed**, accommodation settled thanks to Alex Gramfort)
 
 Topics
 -------
