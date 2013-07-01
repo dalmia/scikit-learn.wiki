@@ -44,5 +44,6 @@ Topics
 - Probability Calibration by Isotonic Regression (see PR #1176) and Platt's method (see branch by Paolo Losi)
 - Ranking/Ordinal regression models (SVM Rank with SGD, Proportional odds)
 - Finish #2113 on ICA issues.
+- OrthogonalMatchingPursuitCV issue #930
 
 [[Past sprints]]
