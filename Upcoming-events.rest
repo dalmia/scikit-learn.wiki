@@ -45,5 +45,6 @@ Topics
 - Ranking/Ordinal regression models (SVM Rank with SGD, Proportional odds)
 - Finish #2113 on ICA issues.
 - OrthogonalMatchingPursuitCV issue #930
+- model persistence documentation issue #1332
 
 [[Past sprints]]
