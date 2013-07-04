@@ -50,6 +50,6 @@ Topics
 - model persistence documentation issue #1332
 - ridge path issue #582
 - ridge bias term in sparse case issue #1389
-
+- ridge sample_weight issue #1190
 
 [[Past sprints]]
