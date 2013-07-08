@@ -33,6 +33,8 @@ People & Funding
 - Nicolas Tréségnie
 - Denis Engemann (**funding needed**, accommodation settled thanks to Alex)
 - Jaques Grobler (no funding needed, no accommodation needed)
+- Vincent Michel (no funding needed, no accommodation needed)
+
 
 Topics
 -------
