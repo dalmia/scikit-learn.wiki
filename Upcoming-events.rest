@@ -5,6 +5,15 @@ Sprint planning
 Sprint Paris - 22nd-28th of July
 =================================
 
+This will be a week-long sprint. It will be a great moment of fun and productivity as we are going to try to gather all the core developers (non core developers with a high motivation are more than welcome) in the fantastic city of Paris.
+
+For this sprint, we will try to find money to pay for people's trip. We thus need people to register on this page and tell us if they need funding, and what for (accommodation, travel, and from where).
+
+**If you are interested in sponsoring the sprint, please contact Nelle Varoquaux (firstname.lastname@gmail.com)**
+
+Location
+--------
+
 The sprint will take place at Telecom ParisTech http://www.telecom-paristech.fr
 located::
 
@@ -13,12 +22,6 @@ located::
 Google Maps link : http://goo.gl/maps/k6QPL
 
 We'll be in room B312 from 9am to 6pm everyday.
-
-This will be a week-long sprint. It will be a great moment of fun and productivity as we are going to try to gather all the core developers (non core developers with a high motivation are more than welcome) in the fantastic city of Paris.
-
-For this sprint, we will try to find money to pay for people's trip. We thus need people to register on this page and tell us if they need funding, and what for (accommodation, travel, and from where).
-
-**If you are interested in sponsoring the sprint, please contact Nelle Varoquaux (firstname.lastname@gmail.com)**
 
 People & Funding
 ----------------
