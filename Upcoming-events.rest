@@ -31,7 +31,7 @@ People & Funding
 - Andreas Mueller (probably nothing needed, I take whisky donations and a couch, though -- Edit by Gael: Andy has found a bed and whisky)
 - Olivier Grisel (no funding needed, no accommodation needed)
 - Alex Gramfort (no funding needed, no accommodation needed)
-- Vlad Niculae (funding settled, RO, no accommodation needed thanks to Fabian)
+- Vlad Niculae (funding settled, accom. settled thanks to Fabian) topics: PR review (especially gsoc), bugfixes, maintenance,  #930, #543
 - Fabian Pedregosa (nothing needed, I'll be hosting Vlad)
 - Gilles Louppe (funding and accomodation settled)
 - Vincent Michel (no funding needed, no accommodation needed)
