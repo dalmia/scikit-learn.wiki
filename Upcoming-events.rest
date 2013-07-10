@@ -33,7 +33,7 @@ People & Funding
 - Alex Gramfort (no funding needed, no accommodation needed)
 - Vlad Niculae (funding settled, RO, no accommodation needed thanks to Fabian)
 - Fabian Pedregosa (nothing needed, I'll be hosting Vlad)
-- Gilles Louppe (no funding needed (hopefully), but **accommodation needed**)
+- Gilles Louppe (funding and accomodation settled)
 - Vincent Michel (no funding needed, no accommodation needed)
 - Arnaud Joly (accomodation settled)
 - Peter Prettenhofer (funding and accomodation settled)
