@@ -68,5 +68,6 @@ Topics
 - ridge bias term in sparse case issue #1389
 - ridge sample_weight issue #1190
 - pairwise_distances_argmin issue #325
+- Finish simpler scorer API, #2123
 
 [[Past sprints]]
