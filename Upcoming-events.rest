@@ -54,6 +54,7 @@ Won't make it
 
 Topics
 -------
+Summary: https://etherpad.mozilla.org/sklearn-sprint
 
 - Finish py3k port
 - Isotonic regression with l1 norm
