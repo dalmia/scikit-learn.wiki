@@ -22,7 +22,7 @@
 
   * check on python 2.6, 2.7, 3k
 
-  * Tag X.X branch as X.X.
+  * Tag X.X branch as X.X. (use 'git tag -a' to annotate the tag, it make downstream packager's life easier)
 
   * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
 
