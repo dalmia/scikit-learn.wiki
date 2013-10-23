@@ -10,7 +10,15 @@ There are various types of C integers, the main ones being for our purposes:
 
 Now to confound matters:
 
-* BLAS uses `int` for all its integers, except (in ATLAS) the return value from certain functions, which is `size_t`. It follows that when you call BLAS, you shouldn't expect to be able to handle array dimensions ≥2³¹, aka `INT_MAX` (from `<limits.h>`). If this doesn't sound like much of a problem, consider the fast way to compute the Frobenius norm of a matrix: `np.dot(X.ravel(), X.ravel())`. The ravel'd array has only one dimension, which may be ≥2³¹. This is no problem for NumPy's array data structure, but `dot` may call `cblas_ddot` which cannot handle the large array. Most likely, it'll process only part of the array, but this depends on the implementation.
+* BLAS uses `int` for all its integers, except (in ATLAS) the return value from certain functions, which is `size_t`. It follows that when you call BLAS, you shouldn't expect to be able to handle array dimensions ≥2³¹, aka `INT_MAX` (from `<limits.h>`). If this doesn't sound like much of a problem, consider the fast ways to compute the Frobenius norm of a matrix:
+
+    ```
+    scipy.linalg.norm(X)
+    # or
+    sqrt(np.dot(X.ravel(), X.ravel()))
+    ```
+
+ The ravel'd array, implicit in the call to ``norm``, has only one dimension, which may be ≥2³¹. This is no problem for NumPy's array data structure, but `dot` may call `cblas_ddot`, `norm` may call `cblas_nrm2`, and neither of those cannot handle the array size correctly. Most likely, they'll process only part of the array, but this depends on the implementation.
 * `scipy.sparse` uses index *arrays* of type `int` to represent matrices in COO, CSC and CSR formats, so it has much the same limitation as BLAS. `n_samples`, `n_features` and the number of non-zero entries are all three limited to 2³¹-1. There's a PR to fix this and make sparse matrices switch to a larger index type when needed, but that's not been merged yet and when it is, we'll probably need to use fused types in all the sparse matrix-handling Cython code.
 * Since `npy_intp` is an alias at the C level, NumPy has no way of showing that a variable is of this type in Python. Instead, it shows the actual type, so on x86-64 (but not on i386, and probably not on ARM), you'll get results like
 
