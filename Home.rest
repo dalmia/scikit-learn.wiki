@@ -46,3 +46,5 @@ Working notes on implementation issues
 [[neighbors Working Notes]]
 
 [[Manifold Working Notes]]
+
+[[C integer types: the missing manual]]
