@@ -18,7 +18,7 @@ Now to confound matters:
     >>> type(np.intp(1))   # corresponds to npy_intp
     <type 'numpy.int64'>
     >>> type(np.intc(1))   # corresponds to a C "int"
-    <type 'numpy.int64'>
+    <type 'numpy.int32'>
     >>> np.where([True])[0].dtype
     dtype('int64')         # actually an npy_intp
     ```
