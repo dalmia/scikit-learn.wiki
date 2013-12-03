@@ -9,3 +9,9 @@ This page is to collate issues related to Pipelines and other meta-estimator API
 ### `Pipeline.get_feature_names()` (#2007)
 ### Efficiently reusing partial models/transformations during grid search (#2086)
 ### Inconsistency between `get_params` and `set_params` treatment of sub-estimators (#1769, #1800)
+### Minor functionality and syntax issues:
+* constructor verbosity (#2589)
+* alternating or disabling components through `set_params()` (#1769)
+* retrieving a final model in input feature space (#2561, #2568)
+* heterogeneous input in `FeatureUnion` (#2034)
+* partitioning the `FeatureUnion` output space by transformer (#1952)
