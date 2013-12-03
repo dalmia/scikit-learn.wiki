@@ -5,7 +5,7 @@ This page is to collate issues related to Pipelines and other meta-estimator API
 
 `hasattr` may be used to check an estimator supports a particular functionality (e.g. `fit_transform`, `predict_proba`). In meta-estimators this is conditioned on the presence of that method on a sub-estimator. This behaviour can be ensured using magic methods (`__getattr__` or `__getattribute__`) or using descriptors (e.g. `property`): when these raise `AttributeError`, `hasattr` returns false.
 
-PR [#2019](https://github.com/scikit-learn/scikit-learn/issues/2019) supports common methods using `property`, sacrificing some readability. The question of which common methods need to be supported is a further issue.
+PR [#2019](https://github.com/scikit-learn/scikit-learn/issues/2019) supports common methods using `property`, sacrificing some readability; it also tests for their conditional availability. The question of which common methods need to be supported is a further issue.
 
 A further concern is that in traditional estimators, `hasattr` will work before or after fitting. If something like `GridSearchCV` delegates `hasattr` to its `best_estimator_`, this will only have effect _after_ fitting.
 
