@@ -35,13 +35,16 @@ Feature extractors provide `get_feature_names()` to identify the extraced featur
 
 @kmike's suggestion is to extend the `get_feature_names()` API to take an optional list of input feature names, allowing them to be transformed and output.
 
-[Aside: It's possible that scikit-learn's handling of feature names needs reconsideration. For example, building a feature selector by name is best implemented as a meta-estimator:
+[Aside: It's possible that scikit-learn's handling of feature names needs reconsideration. For example, building a feature selector by name is best implemented as a feature-extracting meta-estimator:
 ```python
 class SelectByName(FeatureSelectorMixin, BaseEstimator):
     def __init__(self, extractor, selected_names): ...
     def fit(self, X, y):
         names = {name: i for i, name in enuemrate(self.extractor.get_feature_names())}
         self.indices_ = [names[name] for name in self.selected_names]
+        self.extractor.fit(X, y)
+    def transform(self, X):
+        return self.extractor.transform(X, y)[:, self.indices_]
 ```
 ]
 
