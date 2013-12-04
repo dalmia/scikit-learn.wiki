@@ -31,12 +31,14 @@ For sklearners here are some resources to learn about PySpark:
 
 - Video presentation of PySpark by Josh Rosen: http://www.youtube.com/watch?v=xc7Lc8RA8wE
 - PySpark - programming guide: http://spark.incubator.apache.org/docs/latest/python-programming-guide.html
+- Wiki page on PySpark internals: https://cwiki.apache.org/confluence/display/SPARK/PySpark+Internals
 
 **List of people planning to attend the coding sprint**
 
 - Olivier Grisel @ogrisel (scikit-learn contributor, I played a bit with Spark and PySpark in local mode)
 - Horia Margarit @margarit (data scientist, I'm combining scikit-learn and PySpark into my work pipeline)
 - Sandy Ryza (Hadoop committer now working on Spark, experience with scikit-learn and playing with PySpark)
+- Josh Rosen (Spark committer, original author of PySpark)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
