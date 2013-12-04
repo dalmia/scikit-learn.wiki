@@ -11,7 +11,7 @@ Cloudera offered to host a coding sprint at their SF offices right after `Strata
 
 The goal is to prototype some PySpark + scikit-learn integration layer as a new project on github in the spirit of this `example gist <https://gist.github.com/MLnick/4707012>`_ by @MLnick.
 
-We plan to limit the attendance to ~10 people to make sure that we stay focused during on that goal and not turn that day into a generic workshop.
+We plan to limit the attendance to ~10 people to make sure that we stay focused on that scope.
 
 **Prerequisites**
 
