@@ -5,7 +5,7 @@ Sprint planning
 scikit-learn / PySpark integration sprint - Friday 14 February 2014
 ===================================================================
 
-Cloudera offers to host a coding sprint at their SF offices right after `Strataconf 2014 <http://strataconf.com/strata2014/>`_.
+Cloudera offered to host a coding sprint at their SF offices right after `Strataconf 2014 <http://strataconf.com/strata2014/>`_.
 
 **Objectives**
 
