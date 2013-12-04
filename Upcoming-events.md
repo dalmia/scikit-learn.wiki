@@ -35,6 +35,7 @@ For sklearners here are some resources to learn about PySpark:
 **List of people planning to attend the coding sprint**
 
 - Olivier Grisel @ogrisel (scikit-learn contributor, I played a bit with Spark and PySpark in local mode)
+- Horia Margarit @margarit (data scientist, I'm combining scikit-learn and PySpark into my work pipeline)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
