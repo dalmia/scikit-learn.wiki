@@ -13,7 +13,7 @@ We plan to limit the attendance to ~10 people to make sure that we stay focused 
 
 Prerequisites:
 
-- strong coding experience with `Apache Spark <http://spark.incubator.apache.org/>` & PySpark and operating knowledge of NumPy, scikit-learn or familiarity with ML concepts (feature extraction, model fitting, parameter tuning via cross-validation, building ensembles...)
+- strong coding experience with `Apache Spark <http://spark.incubator.apache.org/>`_ & PySpark and operating knowledge of NumPy, scikit-learn or familiarity with ML concepts (feature extraction, model fitting, parameter tuning via cross-validation, building ensembles...)
 
 or:
 
