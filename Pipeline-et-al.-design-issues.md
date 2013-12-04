@@ -23,8 +23,36 @@ It should be possible to pass more than `X` and `y` to a pipeline's `fit`, `scor
 `sample_weight` cannot be passed to all estimators of a pipeline; some will not have support. Implicitly detecting support is not future-proof (i.e. a transformer may introduce support for `sample_weight`, affecting earlier code). @jcrudy has suggested specifying the forwarding paths for kwargs in the `Pipeline` constructor: `Pipeline([('t1', t1), ('t2', t2), ('c', c)], forward_kwargs={'sample_weight': ['t1', 'c']})`. Note that this would be presumed to apply for any `Pipeline` method to which `sample_weight` is passed (e.g. `fit`, `score`).
 
 ### `Pipeline.get_feature_names()` ([#2007](https://github.com/scikit-learn/scikit-learn/issues/2007))
-### Efficiently reusing partial models/transformations during grid search ([#2086](https://github.com/scikit-learn/scikit-learn/issues/2086))
+Feature extractors provide `get_feature_names()` to identify the extraced features and their ordering. `FeatureUnion.get_feature_names` concatenates the output of this function on each of its transformers. It would be similarly to get the feature names _produced_ by a transformation `Pipeline`. This faces the following problems:
+* not all transformers support `get_feature_names()`, and the main extractor may not be the first Pipeline step.
+* many transformers alter the set of features, and `get_feature_names()` must apply corresponding feature selection masks (this is just `selector.transform(names)`).
+* some transformers produce features that cannot be named (e.g. PCA, random projection)
+* where the features are already extracted to array form (i.e. the pipeline does not contain a feature extractor), it would also be useful to get the transformed feature names given a set of input feature names
+
+@kmike's suggestion is to extend the `get_feature_names()` API to take an optional list of input feature names, allowing them to be transformed and output.
+
+[Aside: It's possible that scikit-learn's handling of feature names needs reconsideration. For example, building a feature selector by name is best implemented as a meta-estimator:
+```python
+class SelectByName(FeatureSelectorMixin, BaseEstimator):
+    def __init__(self, extractor, selected_names): ...
+    def fit(self, X, y):
+        names = {name: i for i, name in enuemrate(self.extractor.get_feature_names())}
+        self.indices_ = [names[name] for name in self.selected_names]
+```
+]
+
 ### Inconsistency between `get_params` and `set_params` treatment of sub-estimators ([#1769](https://github.com/scikit-learn/scikit-learn/issues/1769), [#1800](https://github.com/scikit-learn/scikit-learn/issues/1800))
+
+In order to support the `__` meta-estimator parameter notation, `get_params` needs to return a mapping to sub-estimators from their parameter prefixes (e.g. 'clf' in 'clf__C'). In `Pipeline` and `FeatureUnion`, unlike other meta-estimators, these prefixes do not correspond to attributes. Hence using `set_params` with one of these prefixes is broken (and may overwrite an existing attribute!) but raises no error.
+
+Solutions include:
+* Make it possible to set steps using `set_params` (or, indeed, as attributes).
+* Do not use `get_params` to map parameter name prefixes, and introduce `get_sub_estimators` to return this mapping.
+
+### Efficiently reusing partial models/transformations during grid search ([#2086](https://github.com/scikit-learn/scikit-learn/issues/2086))
+
+Pipelines and FeatureUnions in grid search may perform a lot of redundant work in fitting and transforming the same data for sub-pipelines. Caching these partial results may provide great efficiency gains; the simplest solution is to allow individual estimators to be cached, without special handling at the `Pipeline` level.
+
 ### Minor functionality and syntax issues:
 * constructor verbosity ([#2589](https://github.com/scikit-learn/scikit-learn/issues/2589))
 * alternating or disabling components through `set_params()` ([#1769](https://github.com/scikit-learn/scikit-learn/issues/1769))
