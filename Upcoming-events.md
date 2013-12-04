@@ -5,17 +5,21 @@ Sprint planning
 scikit-learn / PySpark integration sprint - Friday 14 February 2014
 ===================================================================
 
-Cloudera offered to host a coding sprint at their SF offices right after `Strataconf 2014 <http://strataconf.com/strata2014/>`_.
+Cloudera offered to host a coding sprint at their SF offices right after Strataconf 2014: 
+
+http://strataconf.com/strata2014/
 
 **Objectives**
 
-The goal is to prototype some PySpark + scikit-learn integration layer as a new project on github in the spirit of this `example gist <https://gist.github.com/MLnick/4707012>`_ by @MLnick.
+The goal is to prototype some PySpark + scikit-learn integration layer as a new project on github in the spirit of this example gis by @MLnick:
+
+https://gist.github.com/MLnick/4707012
 
 We plan to limit the attendance to ~10 people to make sure that we stay focused on that scope.
 
 **Prerequisites**
 
-- strong coding experience with `Apache Spark <http://spark.incubator.apache.org/>`_ & PySpark and prior experience with NumPy, scikit-learn or familiarity with ML concepts (feature extraction, model fitting, parameter tuning via cross-validation, building ensembles...)
+- strong coding experience with Apache Spark & PySpark and prior experience with NumPy, scikit-learn or familiarity with ML concepts (feature extraction, model fitting, parameter tuning via cross-validation, building ensembles...)
 
 or:
 
