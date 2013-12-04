@@ -5,7 +5,7 @@ Sprint planning
 scikit-learn / PySpark integration sprint - Friday 14 February 2014
 ===================================================================
 
-Cloudera offers to host a coding sprint in their offices in SF right after `Strataconf 2014<http://strataconf.com/strata2014/>`_.
+Cloudera offers to host a coding sprint in their offices in SF right after `Strataconf 2014 <http://strataconf.com/strata2014/>`_.
 
 The goal is to prototype some PySpark + scikit-learn integration layer as a new project on github in the spirit of this `example gist <https://gist.github.com/MLnick/4707012>`_ by @MLnick.
 
