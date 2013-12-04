@@ -9,7 +9,7 @@ PR [#2019](https://github.com/scikit-learn/scikit-learn/issues/2019) supports co
 
 A further concern is that in traditional estimators, `hasattr` will work before or after fitting. If something like `GridSearchCV` delegates `hasattr` to its `best_estimator_`, this will only have effect _after_ fitting.
 
-### Accessing fitted attributes (cf. [#2561](https://github.com/scikit-learn/scikit-learn/issues/2561), [#2568](https://github.com/scikit-learn/scikit-learn/issues/2568), [#2630](https://github.com/scikit-learn/scikit-learn/issues/2630) in the context of Pipeline)
+### Accessing fitted attributes (cf. [#2561](https://github.com/scikit-learn/scikit-learn/issues/2561), [#2568](https://github.com/scikit-learn/scikit-learn/issues/2568), [#2630](https://github.com/scikit-learn/scikit-learn/issues/2630) wrt `Pipeline`)
 
 It can be cumbersome to access a fitted attribute of an estimator (e.g. in a `Pipeline` within `GridSearchCV`, this may involve `gs.best_estimator_.steps[-1][1].coef_`). To be interpreted with respect to the input space, this may require further transformation (e.g. `Pipeline(gs.best_estimator_.steps[:-1]).inverse_transform(gs.best_estimator_.steps[-1][1].coef_)`).
 
