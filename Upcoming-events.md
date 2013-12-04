@@ -36,7 +36,7 @@ For sklearners here are some resources to learn about PySpark:
 
 - Olivier Grisel @ogrisel (scikit-learn contributor, I played a bit with Spark and PySpark in local mode)
 - Horia Margarit @margarit (data scientist, I'm combining scikit-learn and PySpark into my work pipeline)
-- Sandy Ryza (engineer at Cloudera, Hadoop committer working on Spark and playing with PySpark and scikit-learn)
+- Sandy Ryza (Hadoop committer now working on Spark, experience with scikit-learn and playing with PySpark)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
