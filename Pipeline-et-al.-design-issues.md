@@ -40,9 +40,8 @@ Feature extractors provide `get_feature_names()` to identify the extraced featur
 class SelectByName(FeatureSelectorMixin, BaseEstimator):
     def __init__(self, extractor, selected_names): ...
     def fit(self, X, y):
-        names = {name: i for i, name in enuemrate(self.extractor.get_feature_names())}
+        names = {name: i for i, name in enuemrate(self.extractor.fit(X, y).get_feature_names())}
         self.indices_ = [names[name] for name in self.selected_names]
-        self.extractor.fit(X, y)
     def transform(self, X):
         return self.extractor.transform(X, y)[:, self.indices_]
 ```
