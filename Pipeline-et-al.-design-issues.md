@@ -58,7 +58,7 @@ Solutions include:
 Pipelines and FeatureUnions in grid search may perform a lot of redundant work in fitting and transforming the same data for sub-pipelines. Caching these partial results may provide great efficiency gains; the simplest solution is to allow individual estimators to be cached, without special handling at the `Pipeline` level.
 
 ### Minor functionality and syntax issues:
-* constructor verbosity ([#2589](https://github.com/scikit-learn/scikit-learn/issues/2589))
+* constructor verbosity due to naming ([#2589](https://github.com/scikit-learn/scikit-learn/issues/2589))
 * alternating or disabling components through `set_params()` ([#1769](https://github.com/scikit-learn/scikit-learn/issues/1769))
 * retrieving a final model in input feature space ([#2561](https://github.com/scikit-learn/scikit-learn/issues/2561), [#2568](https://github.com/scikit-learn/scikit-learn/issues/2568))
 * heterogeneous input in `FeatureUnion` ([#2034](https://github.com/scikit-learn/scikit-learn/issues/2034))
