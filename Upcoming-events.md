@@ -11,7 +11,7 @@ http://strataconf.com/strata2014/
 
 **Objectives**
 
-The goal is to prototype some PySpark + scikit-learn integration layer as a new project on github in the spirit of this example gis by @MLnick:
+The goal is to prototype some PySpark + scikit-learn integration layer as a new project on github in the spirit of this example gist by @MLnick:
 
 https://gist.github.com/MLnick/4707012
 
