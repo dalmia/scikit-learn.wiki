@@ -40,6 +40,7 @@ For sklearners here are some resources to learn about PySpark:
 - Sandy Ryza (Hadoop committer now working on Spark, experience with scikit-learn and playing with PySpark)
 - Josh Rosen (Spark committer, original author of PySpark)
 - Jey Kottalam @jey (PySpark contributor, quasi-ML guy, currently at UC Berkeley AMPLab)
+- Nick Pentreath @MLnick - attending remotely at this stage (Spark committer, experience with scikit-learn and machine learning)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
