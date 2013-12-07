@@ -20,11 +20,6 @@ Welcome to the scikit-learn wiki
 
 [[Quick packaging for Debian/Ubuntu]]
 
-People
-----------
-
-[[Fabian Pedregosa]]
-
 Google summer of code (GSOC)
 -------------------------------
 
