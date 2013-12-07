@@ -48,3 +48,5 @@ Working notes on implementation issues
 [[Manifold Working Notes]]
 
 [[C integer types: the missing manual]]
+
+[[Pipeline et al. design issues]]
