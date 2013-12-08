@@ -42,6 +42,7 @@ For sklearners here are some resources to learn about PySpark:
 - Jey Kottalam @jey (PySpark contributor, quasi-ML guy, currently at UC Berkeley AMPLab)
 - Nick Pentreath @MLnick - attending remotely at this stage (Spark committer, experience with scikit-learn and machine learning)
 - Fred Mailhot @fmailhot (ML/NLP, sklearn experience, playing w/ PySpark, integrating Spark/Sklearn at work)
+- Stoney Vintson @castillonis (ML, NLP scikit-learn, NLTK, some PySpark )
 - [Please add your name here - github account required]
 
 [[Past sprints]]
