@@ -11,9 +11,9 @@ http://strataconf.com/strata2014/
 
 **Location**
 
-Cloudera
-433 California Street
-San Francisco, CA
+    Cloudera
+    433 California Street
+    San Francisco, CA
 
 We can start at 9am.
 
