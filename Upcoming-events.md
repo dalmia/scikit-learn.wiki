@@ -9,6 +9,14 @@ Cloudera offered to host a coding sprint at their SF offices right after Stratac
 
 http://strataconf.com/strata2014/
 
+**Location**
+
+Cloudera
+433 California Street
+San Francisco, CA
+
+We can start at 9am.
+
 **Objectives**
 
 The goal is to prototype some PySpark + scikit-learn integration layer as a new project on github in the spirit of this example gist by @MLnick:
