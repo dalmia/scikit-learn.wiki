@@ -59,6 +59,7 @@ For sklearners here are some resources to learn about PySpark:
 - Nick Pentreath @MLnick - attending remotely at this stage (Spark committer, experience with scikit-learn and machine learning)
 - Fred Mailhot @fmailhot (ML/NLP, sklearn experience, playing w/ PySpark, integrating Spark/Sklearn at work)
 - Stoney Vintson @castillonis (ML, NLP scikit-learn, NLTK, PySpark )
+- Uri Laserson @laserson (experience with scikit-learn, playing with PySpark)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
