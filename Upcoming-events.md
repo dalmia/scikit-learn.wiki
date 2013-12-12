@@ -15,7 +15,7 @@ http://strataconf.com/strata2014/
     433 California Street
     San Francisco, CA
 
-We can start at 9am.
+We can start at 9.30am, the sprint room is on the 6th floor.
 
 **Objectives**
 
