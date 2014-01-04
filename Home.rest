@@ -2,23 +2,35 @@ Welcome to the scikit-learn wiki
 =====================================
 `Homepage <http://scikit-learn.org>`_
 
+[[Sprint planning & Upcoming events | Upcoming events]]
+
+[[Third-party projects and code snippets]]
+
+Developer documentation
+-----------------------
+
 [[How to write docs]]
 
 [[git and github tips]]
 
-[[Sprint planning & Upcoming events | Upcoming events]]
-
-[[Consistency-Brigade]]
-
 [[How to make a release]]
 
-[[Related projects]]
+[[Quick packaging for Debian/Ubuntu]]
 
-[[Third-party projects and code snippets]]
+[[C integer types: the missing manual]]
+
+Working notes on implementation issues
+-------------------------------------------
+
+[[neighbors Working Notes]]
+
+[[Manifold Working Notes]]
 
 [[liblinear fork]]
 
-[[Quick packaging for Debian/Ubuntu]]
+[[Pipeline et al. design issues]]
+
+[[Consistency-Brigade]] (things that need to be fixed for consistency)
 
 Google summer of code (GSOC)
 -------------------------------
@@ -34,14 +46,3 @@ Google summer of code (GSOC)
 [[Coordinated descent in linear models project discussion, summer 2012]]
 
 [[Diversity]]
-
-Working notes on implementation issues
--------------------------------------------
-
-[[neighbors Working Notes]]
-
-[[Manifold Working Notes]]
-
-[[C integer types: the missing manual]]
-
-[[Pipeline et al. design issues]]
