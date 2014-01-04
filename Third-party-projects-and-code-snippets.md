@@ -3,11 +3,11 @@ This page references projects and code snippets (gists) which are compatible wit
 ### Projects
 
 * [lightning](https://github.com/mblondel/lightning) Large-scale sparse linear classification and regression in Python/Cython
+* [libOPF](https://github.com/LibOPF/LibOPF) Optimal path forest classifier
 
 ### Gists
 
 * [Multi-Layer-Perceptron](https://gist.github.com/2061456) neural network classifier trained by SGD
-* [Adaptive Lasso](https://gist.github.com/1610922) (no class provided)
 * [Non-Negative Garotte](https://gist.github.com/2351057)
 * [Kernel SGD](https://gist.github.com/2573392)
 * [Fuzzy K-means and K-medians](https://gist.github.com/1451300)
@@ -17,5 +17,8 @@ This page references projects and code snippets (gists) which are compatible wit
 
 ### Other
 
+Code snippets that do not follow the fit / predict / transform API.
+
+* [Adaptive Lasso](https://gist.github.com/1610922) (no class provided)
 * Generating data with [non-parametric Gaussian mixture models](https://gist.github.com/2011426). Useful if you need "random" data that should have non-trivial structure.
 
