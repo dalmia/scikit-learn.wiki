@@ -14,7 +14,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [Fast svmlight / libsvm file loader](https://github.com/mblondel/svmlight-loader)
 * [Kernel k-means](https://gist.github.com/mblondel/6230787)
 * [Non-negative Least-Squares](https://gist.github.com/mblondel/4421380)
-* [Sparse Filtering](https://github.com/jmetzen/sparse-filtering)
+* [Sparse Filtering](https://github.com/jmetzen/sparse-filtering) Unsupervised feature learning based on sparse-filtering
 
 ### Other
 
