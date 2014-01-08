@@ -60,6 +60,7 @@ For sklearners here are some resources to learn about PySpark:
 - Fred Mailhot @fmailhot (ML/NLP, sklearn experience, playing w/ PySpark, integrating Spark/Sklearn at work)
 - Stoney Vintson @castillonis (ML, NLP scikit-learn, NLTK, PySpark )
 - Uri Laserson @laserson (experience with scikit-learn, playing with PySpark)
+- Jeremy Freeman @thefreemanlab (computational neuroscientist, developing ML-style analysis [library](http://github.com/freeman-lab/thunder) in PySpark)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
