@@ -2,7 +2,7 @@ This page references projects and code snippets (gists) which are compatible wit
 
 ### Projects
 
-* [lightning](https://github.com/mblondel/lightning) Large-scale sparse linear classification and regression in Python/Cython
+* [lightning](https://github.com/mblondel/lightning) Large-scale linear classification and regression in Python/Cython
 * [libOPF](https://github.com/LibOPF/LibOPF) Optimal path forest classifier
 
 ### Gists
