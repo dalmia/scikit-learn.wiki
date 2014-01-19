@@ -35,11 +35,13 @@ Working notes on implementation issues
 Google summer of code (GSOC)
 -------------------------------
 
-[[A list of topics for a Google summer of code (GSOC) 2011]]
+[[Google summer of code (GSOC) 2014]]
+
+[[A list of topics for a Google summer of code (GSOC) 2013]]
 
 [[A list of topics for a Google summer of code (GSOC) 2012]]
 
-[[A list of topics for a Google summer of code (GSOC) 2013]]
+[[A list of topics for a Google summer of code (GSOC) 2011]]
 
 [[Need for speed project discussion, summer 2012]]
 
