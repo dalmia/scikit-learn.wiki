@@ -60,6 +60,11 @@ Possible candidate:
 
 Goal: make it possible to fit decision trees and randomized ensembles of trees on a scipy.sparse CSC data matrix.
 
+## Locality sensitive Hashing
+
+http://en.wikipedia.org/wiki/Locality-sensitive_hashing
+
+Goal: Add standard LSH algorithms for approximate neighbor search. Interested students should discuss it on the ML for finding a suitable mentor.
 
 ## Online Low Rank Matrix Completion
 
@@ -73,22 +78,6 @@ Application: Build a scalable recommender system example, e.g. on the [movielens
 
 TODO: find references in the literature.
 [Matrix Factorization Jungle](https://sites.google.com/site/igorcarron2/matrixfactorizations)
-
-## Online Non Negative Matrix Factorization
-
-Possible mentor: Olivier Grisel, Vlad Niculae
-
-Possible candidate:
-
-Goal: Online or Minibatch NMF using SGD + positive projections (or any other out-of-core algorithms) accepting both dense and sparse matrix as input (decomposition components can be dense array only).
-
-Application: Build a scalable topic model e.g. on million of Wikipedia abstracts for instance [using this script](https://github.com/ogrisel/dbpediakit).
-
-References:
-
-- http://research.microsoft.com/apps/pubs/default.aspx?id=143211
-
-**Note**: it is possible that we will combine the two Online Non Negative Matrix Factorization + Matrix Completion ideas in a single project. Please prospective students feel free to write proposals on one or the other or both ideas at the same time.
 
 ## Robust PCA
 
