@@ -16,6 +16,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [Kernel k-means](https://gist.github.com/mblondel/6230787)
 * [Non-negative Least-Squares](https://gist.github.com/mblondel/4421380)
 * [Sparse Filtering](https://github.com/jmetzen/sparse-filtering) Unsupervised feature learning based on sparse-filtering
+* [Non-negative Matrix Factorization for I-divergence](https://gist.github.com/omangin/8801846)
 
 ### Other
 
