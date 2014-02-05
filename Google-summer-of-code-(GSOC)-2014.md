@@ -115,7 +115,7 @@ References:
 
 Possible mentors: Alex Gramfort, Gael Varoquaux
 
-Possible candidate:
+Possible candidate: Manoj Kumar
 
 Goal: Implement state of art methods for optimizing sparse linear models using coordinate descent.
 
