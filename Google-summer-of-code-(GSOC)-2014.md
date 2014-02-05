@@ -52,19 +52,20 @@ Gaël
 
 **Disclaimer**: This list of topics is currently being updated from last year's, and some information (like the names of possible mentors) is not definitive. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) with any questions.
 
-## Add scipy.sparse matrix input support to the Decision Tree Implementation
+## Add scipy.sparse matrix support to the Decision Tree Implementation
 
-Possible Mentor: ~~Andreas Mueller~~
+Possible Mentor: Arnaud Joly
 
 Possible candidate:
 
-Goal: make it possible to fit decision trees and randomized ensembles of trees on a scipy.sparse CSC data matrix.
+Goal: make it possible to fit decision trees and randomized ensembles of trees on sparse scipy data matrix.
+
 
 ## Locality sensitive Hashing
 
 http://en.wikipedia.org/wiki/Locality-sensitive_hashing
 
-Goal: Add standard LSH algorithms for approximate neighbor search. Interested students should discuss it on the ML for finding a suitable mentor.
+Goal: Add standard LSH algorithms for approximate neighbor search. Interested students should discuss it on the ML for finding a suitable mentor. 
 
 ## Online Low Rank Matrix Completion
 
