@@ -62,7 +62,7 @@ For sklearners here are some resources to learn about PySpark:
 - Uri Laserson @laserson (experience with scikit-learn, playing with PySpark)
 - Jeremy Freeman @thefreemanlab (computational neuroscientist, developing ML-style analysis [library](http://github.com/freeman-lab/thunder) in PySpark)
 - Mohitdeep Singh ( Experience with scikit-learn, ramping up on spark/pyspark, currently Research Scientist - Intel Labs)
-- Matei Zaharia @mateiz (Databricks)
+- Matei Zaharia @mateiz (Databricks; can only come late afternoon)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
