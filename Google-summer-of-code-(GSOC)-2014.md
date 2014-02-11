@@ -58,7 +58,7 @@ Possible Mentor: Arnaud Joly
 
 Possible candidate:
 
-Goal: make it possible to fit decision trees and randomized ensembles of trees on sparse scipy data matrix.
+Goal: make it possible to fit decision trees and randomized ensembles of trees on sparse input and output using scipy data matrix.
 
 
 ## Locality sensitive Hashing
