@@ -64,6 +64,7 @@ For sklearners here are some resources to learn about PySpark:
 - Mohitdeep Singh ( Experience with scikit-learn, ramping up on spark/pyspark, currently Research Scientist - Intel Labs)
 - Matei Zaharia @mateiz (Databricks; can only come late afternoon)
 - Ahir Reddy @ahirreddy (Databricks)
+- Diana Hu @sdhu (scikit-learn experience, and tested spark and pyspark, currently Data Scientist - Intel Media)
 - [Please add your name here - github account required]
 
 [[Past sprints]]
