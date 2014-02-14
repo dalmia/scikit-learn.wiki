@@ -1,3 +1,10 @@
+Things that need to be achieved.
+
+1. Random / Cyclic co-ordinate descent
+2. Strong rules
+3. Finishing Gael's Logistic Regression CV PR
+4. Finishing Larsman's Multinomial Regression PR
+
 Some points.
 
 1. Fitting a better grid for LassoCV using "strong rules".
