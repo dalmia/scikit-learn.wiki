@@ -81,7 +81,7 @@ For sklearners here are some resources to learn about PySpark:
 - Flesh out the linear models PoC above into something more production-ready
 - Distributed cross-validation (e.g. a version of cross-validation for online learning that trains all models in parallel with the same data)
 - Integrating scikit-learn pipelines into Spark
-- Training models in parallel for boosting / ensembles (e.g. for decision trees: [this blog post](http://cornercases.wordpress.com/2013/10/23/example-python-machine-learning-algorithm-on-spark/) and [this gist](https://gist.github.com/wpm/6454814) 
+- Training models in parallel for bagging ensembles (e.g. for decision trees: [this blog post](http://cornercases.wordpress.com/2013/10/23/example-python-machine-learning-algorithm-on-spark/) and [this gist](https://gist.github.com/wpm/6454814) 
 
 **List of people planning to attend the coding sprint**
 
