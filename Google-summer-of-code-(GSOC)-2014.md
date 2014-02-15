@@ -8,7 +8,7 @@ Scikit-learn is taking part of the GSoC trough the Python Software Foundation: h
 
 **Difficulty** Scikit-learn is a technical project. Contributing via a GSoC requires a number of expertise in Python coding as well as numerical and machine learning algorithms.
 
-**Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
+**Important**: Read: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
 **Also important**: A letter from Gaël to last year's applicants. His suggestions are just as relevant this year.
 
