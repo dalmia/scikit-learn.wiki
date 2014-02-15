@@ -48,7 +48,7 @@ scikit is a big friendly and enthousiastic community,
 
 Gaël
 
-# A list of topics for a Google summer of code (GSOC) 2013
+# A list of topics for a Google summer of code (GSOC) 2014
 
 **Disclaimer**: This list of topics is currently being updated from last year's, and some information (like the names of possible mentors) is not definitive. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) with any questions.
 
