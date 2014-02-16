@@ -149,3 +149,10 @@ Possible candidate: Jim Holmström (Minibio: "Machine learning postgraduate stud
 
 http://las.ethz.ch/files/feldman11scalable-long.pdf
 http://videolectures.net/nips2011_faulkner_coresets/
+
+Possible mentors
+=====================
+
+Here are people that have said that they might be available for mentoring:
+
+Gaël Varoquaux, Vlad Niculae, Olivier Grisel, Jason Rudy, Robert Layton, Alexandre Gramfort, Arnaud Joly
