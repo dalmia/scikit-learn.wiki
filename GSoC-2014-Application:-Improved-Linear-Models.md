@@ -96,7 +96,7 @@ Contribute as many patches as possible, to get more and more familiarized with t
 
 **Goal**: Community Bonding
 
-For organisations like scikit-learn and sympy I believe students who are part of GSoC are already a part of the community since they would have already contributed quite a few patches. Anyway I have my exams from 5 May to 17 May, so I cannot do much, but discuss more on the algorithms that I'm going to implement.
+For organisations like scikit-learn and sympy I believe students who are part of GSoC are already a part of the community since they would have already contributed quite a few patches. In this part I would discuss more on the algorithms that I'm going to implement.
 
 **Week 1 (May 19 - May 25)**
 
