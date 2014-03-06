@@ -108,16 +108,22 @@ For organisations like scikit-learn and sympy I believe students who are part of
 
 **Week 4, 5, 6 (June 9 - June 29)**
 
-**Goal** Finish MultinomialLR and MultinomialLRCV
+**Goal**: Finish MultinomialLR and MultinomialLRCV
 
 **Note** - Pass midterm evaluation on June 27
 
 **Week 7, 8, 9 (June 30 - July 20)**
 
-**Goal** Finish MultinomialLR and MultinomialLRCV
+**Goal**: Finish MultinomialLR and MultinomialLRCV
 
 **Week 10, 11, 12 (July 21- August 11)**
 
-**Goal** L1 + L2 Logistic Regression
+**Goal**: L1 + L2 Logistic Regression
 
 **Week 13** - Improve documentation and tests
+
+### Notes
+* The timeline is tentative. From my experience things can change in a very small period of time. A good example is when I was playing with the code of Larsmans' PR, I came across a bug in compute_class_weight which had to be fixed before anything more could be done.
+* I have no exams, during this period which means I am free to work for a minimum of 40 hours per week. I also have no planned vacations except for a trip to Paris (around July) where Alexandre Gramfort has given me the opportunity to work full time on sklearn for 6 months.
+
+## References
