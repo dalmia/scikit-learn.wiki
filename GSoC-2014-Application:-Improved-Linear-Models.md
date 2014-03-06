@@ -25,6 +25,7 @@ I have written a few key algorithms in Machine Learning that can be seen here, h
 6. https://github.com/scikit-learn/scikit-learn/pull/2788 - (merged) - Proper fitting of alpha_grid for sparse matrices.
 7. https://github.com/scikit-learn/scikit-learn/pull/2866 - (merged) - Testing fix_intercept = True for RidgeCV using Newtons Method/
 8. https://github.com/scikit-learn/scikit-learn/pull/2876 - (merged) - Fixing compute_class_weight for condition="auto"
+
 Things that need to be achieved.
 
 1. Random / Cyclic co-ordinate descent
