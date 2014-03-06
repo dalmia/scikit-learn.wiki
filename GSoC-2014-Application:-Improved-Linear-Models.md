@@ -25,17 +25,19 @@ I have coded a few key algorithms in Machine Learning that can be seen here, htt
 7. https://github.com/scikit-learn/scikit-learn/pull/2866 - (merged) - Testing fix_intercept = True for RidgeCV using Newtons Method/
 8. https://github.com/scikit-learn/scikit-learn/pull/2876 - (merged) - Fixing compute_class_weight for condition="auto"
 
-# Motivation
+# Project Idea
+## Motivation
 I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexander Gramfort in a number of pull requests. After proposing a few ideas I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
 [Mailing list discussion](http://sourceforge.net/p/scikit-learn/mailman/scikit-learn-general/thread/CAFQAd-khss-5LHx-5AJM5KAw2kHmRVkXeb3Yhu7FK2A32rqyzw%40mail.gmail.com/#msg31860906)
 
-
+## Abstract
+The linear models in sklearn have scope for improvement. A lot of code can be played with, cleaned up and merged. These are my goals for the summer.
 1. Random / Cyclic co-ordinate descent
-2. Strong rules
-3. Finishing Gael's Logistic Regression CV PR
-4. Finishing Larsman's Multinomial Regression PR
+2. Finishing Gael's Logistic Regression CV PR
+3. Finishing Larsman's Multiomial Regression PR + MultinomialRegressionCV
+4. Strong Rules for ElasticNet + Lasso / ElasticNetCV + LassoCV
+5. L1 regression using CDN/glmnet + L1 + L2 regression using CDN
 
-Some points.
 
 1. Fitting a better grid for LassoCV using "strong rules".
 Basically the hope is to fit a better path for Lasso according this gist, https://gist.github.com/fabianp/3097107 and http://arxiv.org/pdf/1011.2234 . 
