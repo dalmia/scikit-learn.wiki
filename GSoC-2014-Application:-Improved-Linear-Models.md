@@ -87,9 +87,37 @@ If there is time left, glmnet which is more advanced and complex than coordinate
 
 ## Timeline
 **Pre- GSoC (Today-April 21)**
+
 **Goal**: Increase familiarity
+
 Contribute as many patches as possible, to get more and more familiarized with the code-base.
 
+**Community Bonding Period (April 22 - May 18)**
 
+**Goal**: Community Bonding
 
+For organisations like scikit-learn and sympy I believe students who are part of GSoC are already a part of the community since they would have already contributed quite a few patches. Anyway I have my exams from 5 May to 17 May, so I cannot do much, but discuss more on the algorithms that I'm going to implement.
 
+**Week 1 (May 19 - May 25)**
+
+**Goal**: Randomised Coordinate/ Cyclic coordinate descent
+
+**Week 2, 3, (May 26 - June 8)**
+
+**Goal**: Finish Logistic Regression CV PR
+
+**Week 4, 5, 6 (June 9 - June 29)**
+
+**Goal** Finish MultinomialLR and MultinomialLRCV
+
+**Note** - Pass midterm evaluation on June 27
+
+**Week 7, 8, 9 (June 30 - July 20)**
+
+**Goal** Finish MultinomialLR and MultinomialLRCV
+
+**Week 10, 11, 12 (July 21- August 11)**
+
+**Goal** L1 + L2 Logistic Regression
+
+**Week 13** - Improve documentation and tests
