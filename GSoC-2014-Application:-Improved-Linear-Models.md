@@ -38,7 +38,7 @@ The linear models in sklearn have scope for improvement. A lot of code can be pl
 2. Finishing Gael's Logistic Regression CV PR
 3. Finishing Larsman's Multiomial Regression PR + MultinomialRegressionCV
 4. Strong Rules for ElasticNet + Lasso / ElasticNetCV + LassoCV
-5. L1 regression using CDN/glmnet + L1 + L2 regression using CDN
+5. (L1 + L2) regression using CDN
 
 ## Thoery and Implementation
 
@@ -68,13 +68,11 @@ a] There is scope for adding more tests and improving test coverage.
 
 b] Fixing tests, especially those related to ones in X and y are weighted.
 
-c] Do extensive code profiling to see where the slowdown happens. Fix the unravelling of the parameters and examine the L-BFGS code to see if the computing loss and gradient separately actually helps.
+c] Do extensive profiling to see where the slowdown happens. Fix the unravelling of the parameters and examine the L-BFGS code to see if the computing loss and gradient separately actually helps.
 
 d] Add MultinomialLogisticRegressionCV to fit a regularization path similar to LogisticRegressionCV.
 
-
-## L1 + L2 Logistic Regression using co-ordinate descent. 
-1. Fitting a better grid for LassoCV using "strong rules".
+### Strong rules for ElasticNet and Lasso
 Basically the hope is to fit a better path for Lasso according this gist, https://gist.github.com/fabianp/3097107 and http://arxiv.org/pdf/1011.2234 . 
 
 The algorithm can be described as follows.
@@ -101,3 +99,9 @@ If not add the indices to the active_set and find coefficients again, if they ar
 Comments:
 
 1. As far as I have researched, strong rules for Lasso only exist, we will have to change the existing lasso_path (it just passes l1_ratio = 1 currently to enet_path) and it might need to have a separate coordinate_descent since we have to provide the active set vector, as an argument to the shrinkage function as an argument (I shall think a bit about this)
+
+
+### L1 + L2 Logistic Regression using co-ordinate descent. 
+L1 regression isn't quite straightforward due to the non-differentiabilty of the L1 norm. This paper[1] (Algorithm 2) describes the method to find the Newton direction `d` and the term 'lambda' used for line search. This has been implemented in Mathieu Blondel's Lightning. Using this as a base and Appendix B in the paper[1] (which describes how to get the Newton direction) this method can be extended to L1 + L2 regularization.
+
+If there is time left, glmnet which is more advanced than coordinate descent (which is described in the same paper) can be ported from LibLinear.
