@@ -73,35 +73,15 @@ c] Do extensive profiling to see where the slowdown happens. Fix the unravelling
 d] Add MultinomialLogisticRegressionCV to fit a regularization path similar to LogisticRegressionCV.
 
 ### Strong rules for ElasticNet and Lasso
-Basically the hope is to fit a better path for Lasso according this gist, https://gist.github.com/fabianp/3097107 and http://arxiv.org/pdf/1011.2234 . 
+The strong rules are described in this paper 2 http://arxiv.org/pdf/1011.2234
+The idea is to skip co-ordinates that cannot be active. 
 
-The algorithm can be described as follows.
-
-1. The path would return a array of size (n_alphas, n_features). There are a set of rules to disregard certain predictors.
-
-2. Scale alphas according to the n_samples.
-
-3. Loop through alphas and determine a strong active set index (feature) vector for each alpha according to the following criteria.
-
-    a]. y (actual value) - (X * (coef_corresponding to previous alpha)) --> Residual
-
-    b] Absolute value (X.T * Residual --> This gives a 1D vector of size n_features 
-
-    c] Check for indices where this is greater than 2 * alphas_scaled[k] - alphas_scaled[k - 1]
-
-4. Initialize an active_set, This is used to determine the coefficients.
-
-5. Loop through the strong_active set, and check if KKT conditions are satisfied
-If not add the indices to the active_set and find coefficients again, if they are, your new active set is where the coefficients are non zero. 
-
-6. After doing this loop through the range(n_features) and repeat the same procedure.
-
-Comments:
-
-1. As far as I have researched, strong rules for Lasso only exist, we will have to change the existing lasso_path (it just passes l1_ratio = 1 currently to enet_path) and it might need to have a separate coordinate_descent since we have to provide the active set vector, as an argument to the shrinkage function as an argument (I shall think a bit about this)
-
+The pseudo-code for the algorithm can be seen here, https://gist.github.com/fabianp/3097107.
+A slighly (maybe better) alternative for the algorithm can be seen in this Pull Request discussion,
+[Pull Request Discussion](https://github.com/scikit-learn/scikit-learn/pull/2788#issuecomment-34406905)
+A good challenge would be to integrate it with the existent enet_path and lasso_path but it would be simpler than before due to the improvements done in this Pull Request https://github.com/scikit-learn/scikit-learn/pull/2598.
 
 ### L1 + L2 Logistic Regression using co-ordinate descent. 
-L1 regression isn't quite straightforward due to the non-differentiabilty of the L1 norm. This paper[1] (Algorithm 2) describes the method to find the Newton direction `d` and the term 'lambda' used for line search. This has been implemented in Mathieu Blondel's Lightning. Using this as a base and Appendix B in the paper[1] (which describes how to get the Newton direction) this method can be extended to L1 + L2 regularization.
+L1 regression isn't quite straightforward due to the non-differentiabilty of the L1 norm. This paper 1 (Algorithm 2) describes the method to find the Newton direction `d` and the term 'lambda' used for line search. This has been implemented in Mathieu Blondel's Lightning. Using this as a base and Appendix B in the paper 1 (which describes how to get the Newton direction) this method can be extended to L1 + L2 regularization.
 
 If there is time left, glmnet which is more advanced than coordinate descent (which is described in the same paper) can be ported from LibLinear.
