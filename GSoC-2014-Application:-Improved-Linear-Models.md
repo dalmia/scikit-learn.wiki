@@ -15,7 +15,7 @@ I am Manoj, a Mechanical junior enrolled in Birla Institute of Technology and Sc
 
 
 # Machine Learning and Scikit Learn Experience
-I have written a few key algorithms in Machine Learning that can be seen here, https://github.com/Manoj-Kumar-S/Machine_Learning that are based on Andrew Ng's lectures and a few research papers, I have been quite an active contributor from December. Here a list of my Pull Requests, sorted by date (at the time of writing)
+I have coded a few key algorithms in Machine Learning that can be seen here, https://github.com/Manoj-Kumar-S/Machine_Learning that are based on Andrew Ng's lectures and a few research papers, I have been quite an active contributor from December. Here a list of my Pull Requests, sorted by date (at the time of writing)
 
 1. https://github.com/scikit-learn/scikit-learn/pull/2493 - (not merged) - First Pull Request. Could not be merged since we could not come to a conclusion as to what is right, macro or micro averaging
 2. https://github.com/scikit-learn/scikit-learn/pull/2566 - (merged) - Constant Output Dummy Classifier which provides constant output regardless of the input.
@@ -26,7 +26,9 @@ I have written a few key algorithms in Machine Learning that can be seen here, h
 7. https://github.com/scikit-learn/scikit-learn/pull/2866 - (merged) - Testing fix_intercept = True for RidgeCV using Newtons Method/
 8. https://github.com/scikit-learn/scikit-learn/pull/2876 - (merged) - Fixing compute_class_weight for condition="auto"
 
-Things that need to be achieved.
+# Motivation
+I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexander Gramfort in a number of pull requests. After proposing a few ideas I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
+
 
 1. Random / Cyclic co-ordinate descent
 2. Strong rules
