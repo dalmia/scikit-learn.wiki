@@ -46,6 +46,7 @@ The linear models in sklearn have scope for improvement. A lot of code can be pl
 There is a pretty good possibility that random coordinate descent would converge faster than doing updating all co-ordinates over every iteration. This can be done in two ways.
 
 a] Picking random features to update across every iteration.
+
 b] Permuting the order of the features outside every iteration, which is similar to randomised descent but without replacement as suggested by Mathieu.
 Care should be taken that the speed actually improves and tests aren't broken.
 
@@ -53,16 +54,26 @@ Care should be taken that the speed actually improves and tests aren't broken.
 The second aim would be to complete the Logistic Regression CV as started by Gael and Fabian. The aim would be to complete the TODO's mentioned in this PR. https://github.com/scikit-learn/scikit-learn/pull/2862 .
 
 a] Fix the existing test failures and add more tests.
+
 b] Refactor the helper functions to avoid duplicate code.
+
 c] Sparse matrix support for Logistic Regression CV. It seems logistic_regression_path works well for sparse matrices but is broken for LogisticRegressionCV
+
 d] Document tolerance and stopping criterion.
 
-### Completing MultinomialRegression and adding a regularization path.
+### Completing MultinomialLogisticRegression and adding a regularization path.
 The third aim would be to complete Larsmans's work. 
 
-a] Add more tests.
+a] There is scope for adding more tests and improving test coverage.
+
+b] Fixing tests, especially those related to ones in X and y are weighted.
+
+c] Do extensive code profiling to see where the slowdown happens. Fix the unravelling of the parameters and examine the L-BFGS code to see if the computing loss and gradient separately actually helps.
+
+d] Add MultinomialLogisticRegressionCV to fit a regularization path similar to LogisticRegressionCV.
 
 
+## L1 + L2 Logistic Regression using co-ordinate descent. 
 1. Fitting a better grid for LassoCV using "strong rules".
 Basically the hope is to fit a better path for Lasso according this gist, https://gist.github.com/fabianp/3097107 and http://arxiv.org/pdf/1011.2234 . 
 
