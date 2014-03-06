@@ -73,7 +73,7 @@ c] Do extensive profiling to see where the slowdown happens. Fix the unravelling
 d] Add MultinomialLogisticRegressionCV to fit a regularization path similar to LogisticRegressionCV.
 
 ### Strong rules for ElasticNet and Lasso
-The strong rules are described in this paper 2 http://arxiv.org/pdf/1011.2234 .The idea is to skip co-ordinates that cannot be active.
+The strong rules are described in this paper [2] http://arxiv.org/pdf/1011.2234 .The idea is to skip co-ordinates that cannot be active.
 
 The pseudo-code for the algorithm can be seen here, https://gist.github.com/fabianp/3097107.
 A slighly (maybe better) alternative for the algorithm can be seen in this Pull Request discussion,
@@ -81,7 +81,7 @@ A slighly (maybe better) alternative for the algorithm can be seen in this Pull 
 A good challenge would be to integrate it with the existent enet_path and lasso_path but it would be simpler than before due to the improvements done in this Pull Request https://github.com/scikit-learn/scikit-learn/pull/2598.
 
 ### L1 + L2 Logistic Regression using co-ordinate descent. 
-L1 regression isn't quite straightforward due to the non-differentiabilty of the L1 norm. This paper 1 (Algorithm 2) describes the method to find the Newton direction `d` and the term 'lambda' used for line search. This has been implemented in Mathieu Blondel's Lightning. Using this as a base and Appendix B in the paper 1 (which describes how to get the Newton direction) this method can be extended to L1 + L2 regularization.
+L1 regression isn't quite straightforward due to the non-differentiabilty of the L1 norm. This paper [1] (Algorithm 2) describes the method to find the Newton direction `d` and the term 'lambda' used for line search. This has been implemented in Mathieu Blondel's Lightning. Using this as a base and Appendix B in the paper [1] (which describes how to get the Newton direction) this method can be extended to L1 + L2 regularization.
 
 If there is time left, glmnet which is more advanced and complex than coordinate descent (which is described in the same paper) can be ported from LibLinear.
 
@@ -127,3 +127,10 @@ For organisations like scikit-learn and sympy I believe students who are part of
 * I have no exams, during this period which means I am free to work for a minimum of 40 hours per week. I also have no planned vacations except for a trip to Paris (around July) where Alexandre Gramfort has given me the opportunity to work full time on sklearn for 6 months.
 
 ## References
+1. http://jmlr.org/papers/v13/yuan12a.html
+2. http://www-stat.stanford.edu/~jbien/jrssb2011strong.pdf
+3. https://gist.github.com/fabianp/3097107
+Discussion in these Pull Requests.
+4. https://github.com/scikit-learn/scikit-learn/pull/2788
+5. https://github.com/scikit-learn/scikit-learn/pull/2862
+6. https://github.com/scikit-learn/scikit-learn/pull/2814 
