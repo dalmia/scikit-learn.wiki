@@ -4,7 +4,7 @@
 
 **Email** : manojkumarsivaraj334@gmail.com
 
-**IRC** : ManojKumar
+**IRC** : ekOreoshake
 
 **Github** : Manoj-Kumar-S
 
