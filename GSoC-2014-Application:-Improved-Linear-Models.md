@@ -73,9 +73,9 @@ c] Do extensive profiling to see where the slowdown happens. Fix the unravelling
 d] Add MultinomialLogisticRegressionCV to fit a regularization path similar to LogisticRegressionCV.
 
 ### Strong rules for ElasticNet and Lasso
-The strong rules are described in this paper [2] http://arxiv.org/pdf/1011.2234 .The idea is to skip co-ordinates that cannot be active.
+The strong rules are described in this paper [2].The idea is to skip co-ordinates that cannot be active.
 
-The pseudo-code for the algorithm can be seen here, https://gist.github.com/fabianp/3097107.
+The pseudo-code for the algorithm can be seen here, [3].
 A slighly (maybe better) alternative for the algorithm can be seen in this Pull Request discussion,
 [Pull Request Discussion](https://github.com/scikit-learn/scikit-learn/pull/2788#issuecomment-34406905)
 A good challenge would be to integrate it with the existent enet_path and lasso_path but it would be simpler than before due to the improvements done in this Pull Request https://github.com/scikit-learn/scikit-learn/pull/2598.
