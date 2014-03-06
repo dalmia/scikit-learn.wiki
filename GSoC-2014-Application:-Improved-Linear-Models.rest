@@ -1,3 +1,7 @@
+
+
+
+
 Things that need to be achieved.
 
 1. Random / Cyclic co-ordinate descent
