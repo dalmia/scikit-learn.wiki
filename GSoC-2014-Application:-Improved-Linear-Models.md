@@ -86,8 +86,8 @@ L1 regression isn't quite straightforward due to the non-differentiabilty of the
 If there is time left, glmnet which is more advanced and complex than coordinate descent (which is described in the same paper) can be ported from LibLinear.
 
 ## Timeline
-### Pre- GSoC (Today-April 21)
-Goal: Increase familiarity
+**Pre- GSoC (Today-April 21)**
+**Goal**: Increase familiarity
 Contribute as many patches as possible, to get more and more familiarized with the code-base.
 
 
