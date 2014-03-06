@@ -1,5 +1,3 @@
-# Some Basic Information
-
 **Name**: Manoj Kumar
 
 **Email** : manojkumarsivaraj334@gmail.com
