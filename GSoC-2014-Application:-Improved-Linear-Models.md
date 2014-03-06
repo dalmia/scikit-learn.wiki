@@ -1,0 +1,59 @@
+# Some Basic Information
+
+**Name**: Manoj Kumar
+
+**Email** : manojkumarsivaraj334@gmail.com
+
+**IRC** : ManojKumar
+
+**Github** : Manoj-Kumar-S
+
+**Blog** : http://manojbits.wordpress.com/
+
+# Programming Skills and Projects done
+I am Manoj, a Mechanical junior enrolled in Birla Institute of Technology and Science, Goa. Python has my primary programming language and I have done a number of useful projects on it, including a Graphical User Interface for solving Thermodynamics Problems ([ThermoPython](https://github.com/Manoj-Kumar-S?tab=repositories)). My other minor projects can be seen here ([Projects](https://github.com/Manoj-Kumar-S?tab=repositories)) and on my blog, where I occasionally write notes. I participated in Google Summer of Code 2013 under SymPy (which is a symbolic library for mathematics) in which I added Lie Group and SeriesSolve support in the Ordinary Differential Equation module and improved the Partial Differential Equation module to an extent. This involved knowledge of advanced mathematics, which I had no idea about 1 month before the application period which proves that I am a quick learner. My proposal and commits can be seen here, ([Proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar:-Improved-ODE-Solver)) and ([Commits](https://github.com/sympy/sympy/commits?author=Manoj-Kumar-S)) . Other than this I have a semester worth of programming experience in C++ (programming assignments), Matlab (for my Mechanical Engineering assignments) and a very very little bit of Java for an android app (though I did not like it that much)
+
+
+# Machine Learning and Scikit Learn Experience
+I have written a few key algorithms in Machine Learning that can be seen here, https://github.com/Manoj-Kumar-S/Machine_Learning that are based on Andrew Ng's lectures and a few research papers, I have been quite an active contributor from December. Here a list of my Pull Requests (at the time of writing)
+
+1. https://github.com/scikit-learn/scikit-learn/pull/2493 - (not merged) - First Pull Request. Could not be merged since we could not come to a conclusion as to what is right, macro or micro averaging
+2. https://github.com/scikit-learn/scikit-learn/pull/2566 - (merged) - Constant Output Dummy Classifier which provides constant output regardless of the input.
+3. https://github.com/scikit-learn/scikit-learn/pull/2590 - (merged) - Simple Error checking when y.ndim > 2, for ElasticNetCV and LassoCV
+
+Things that need to be achieved.
+
+1. Random / Cyclic co-ordinate descent
+2. Strong rules
+3. Finishing Gael's Logistic Regression CV PR
+4. Finishing Larsman's Multinomial Regression PR
+
+Some points.
+
+1. Fitting a better grid for LassoCV using "strong rules".
+Basically the hope is to fit a better path for Lasso according this gist, https://gist.github.com/fabianp/3097107 and http://arxiv.org/pdf/1011.2234 . 
+
+The algorithm can be described as follows.
+
+1. The path would return a array of size (n_alphas, n_features). There are a set of rules to disregard certain predictors.
+
+2. Scale alphas according to the n_samples.
+
+3. Loop through alphas and determine a strong active set index (feature) vector for each alpha according to the following criteria.
+
+    a]. y (actual value) - (X * (coef_corresponding to previous alpha)) --> Residual
+
+    b] Absolute value (X.T * Residual --> This gives a 1D vector of size n_features 
+
+    c] Check for indices where this is greater than 2 * alphas_scaled[k] - alphas_scaled[k - 1]
+
+4. Initialize an active_set, This is used to determine the coefficients.
+
+5. Loop through the strong_active set, and check if KKT conditions are satisfied
+If not add the indices to the active_set and find coefficients again, if they are, your new active set is where the coefficients are non zero. 
+
+6. After doing this loop through the range(n_features) and repeat the same procedure.
+
+Comments:
+
+1. As far as I have researched, strong rules for Lasso only exist, we will have to change the existing lasso_path (it just passes l1_ratio = 1 currently to enet_path) and it might need to have a separate coordinate_descent since we have to provide the active set vector, as an argument to the shrinkage function as an argument (I shall think a bit about this)
