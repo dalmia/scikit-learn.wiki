@@ -130,6 +130,7 @@ For organisations like scikit-learn and sympy I believe students who are part of
 1. http://jmlr.org/papers/v13/yuan12a.html
 2. http://www-stat.stanford.edu/~jbien/jrssb2011strong.pdf
 3. https://gist.github.com/fabianp/3097107
+
 Discussion in these Pull Requests.
 4. https://github.com/scikit-learn/scikit-learn/pull/2788
 5. https://github.com/scikit-learn/scikit-learn/pull/2862
