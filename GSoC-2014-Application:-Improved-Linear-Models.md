@@ -27,7 +27,7 @@ I have coded a few key algorithms in Machine Learning that can be seen here, htt
 
 # Project Idea
 ## Motivation
-I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexander Gramfort in a number of pull requests. After proposing a few ideas which were considered a bit too much for a Summer of Code, I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
+I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexandre Gramfort in a number of pull requests. After proposing a few ideas which were considered a bit too much for a Summer of Code, I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
 
 [Mailing list discussion](http://sourceforge.net/p/scikit-learn/mailman/scikit-learn-general/thread/CAFQAd-khss-5LHx-5AJM5KAw2kHmRVkXeb3Yhu7FK2A32rqyzw%40mail.gmail.com/#msg31860906)
 
@@ -73,8 +73,7 @@ c] Do extensive profiling to see where the slowdown happens. Fix the unravelling
 d] Add MultinomialLogisticRegressionCV to fit a regularization path similar to LogisticRegressionCV.
 
 ### Strong rules for ElasticNet and Lasso
-The strong rules are described in this paper 2 http://arxiv.org/pdf/1011.2234
-The idea is to skip co-ordinates that cannot be active. 
+The strong rules are described in this paper 2 http://arxiv.org/pdf/1011.2234 .The idea is to skip co-ordinates that cannot be active.
 
 The pseudo-code for the algorithm can be seen here, https://gist.github.com/fabianp/3097107.
 A slighly (maybe better) alternative for the algorithm can be seen in this Pull Request discussion,
@@ -84,4 +83,13 @@ A good challenge would be to integrate it with the existent enet_path and lasso_
 ### L1 + L2 Logistic Regression using co-ordinate descent. 
 L1 regression isn't quite straightforward due to the non-differentiabilty of the L1 norm. This paper 1 (Algorithm 2) describes the method to find the Newton direction `d` and the term 'lambda' used for line search. This has been implemented in Mathieu Blondel's Lightning. Using this as a base and Appendix B in the paper 1 (which describes how to get the Newton direction) this method can be extended to L1 + L2 regularization.
 
-If there is time left, glmnet which is more advanced than coordinate descent (which is described in the same paper) can be ported from LibLinear.
+If there is time left, glmnet which is more advanced and complex than coordinate descent (which is described in the same paper) can be ported from LibLinear.
+
+## Timeline
+### Pre- GSoC (Today-April 21)
+Goal: Increase familiarity
+Contribute as many patches as possible, to get more and more familiarized with the code-base.
+
+
+
+
