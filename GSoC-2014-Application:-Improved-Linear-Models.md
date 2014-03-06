@@ -10,11 +10,12 @@
 
 **Blog** : http://manojbits.wordpress.com/
 
-# Programming Skills and Projects done
+# Programming Skills
+## Projects done
 I am Manoj, a Mechanical junior enrolled in Birla Institute of Technology and Science, Goa. Python has my primary programming language and I have done a number of useful projects on it, including a Graphical User Interface for solving Thermodynamics Problems ([ThermoPython](https://github.com/Manoj-Kumar-S?tab=repositories)). My other minor projects can be seen here ([Projects](https://github.com/Manoj-Kumar-S?tab=repositories)) and on my blog, where I occasionally write notes. I participated in Google Summer of Code 2013 under SymPy (which is a symbolic library for mathematics) in which I added Lie Group and SeriesSolve support in the Ordinary Differential Equation module and improved the Partial Differential Equation module to an extent. This involved knowledge of advanced mathematics, which I had no idea about 1 month before the application period which proves that I am a quick learner. My proposal and commits can be seen here, ([Proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar:-Improved-ODE-Solver)) and ([Commits](https://github.com/sympy/sympy/commits?author=Manoj-Kumar-S)) . Other than this I have a semester worth of programming experience in C++ (programming assignments), Matlab (for my Mechanical Engineering assignments) and a very very little bit of Java for an android app (though I did not like it that much)
 
 
-# Machine Learning and Scikit Learn Experience
+## Machine Learning and Scikit Learn Experience
 I have coded a few key algorithms in Machine Learning that can be seen here, https://github.com/Manoj-Kumar-S/Machine_Learning that are based on Andrew Ng's lectures and a few research papers, I have been quite an active contributor from December. Here a list of my Pull Requests, sorted by date (at the time of writing)
 
 1. https://github.com/scikit-learn/scikit-learn/pull/2493 - (not merged) - First Pull Request. Could not be merged since we could not come to a conclusion as to what is right, macro or micro averaging
@@ -28,6 +29,7 @@ I have coded a few key algorithms in Machine Learning that can be seen here, htt
 
 # Motivation
 I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexander Gramfort in a number of pull requests. After proposing a few ideas I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
+[Mailing list discussion](http://sourceforge.net/p/scikit-learn/mailman/scikit-learn-general/thread/CAFQAd-khss-5LHx-5AJM5KAw2kHmRVkXeb3Yhu7FK2A32rqyzw%40mail.gmail.com/#msg31860906)
 
 
 1. Random / Cyclic co-ordinate descent
