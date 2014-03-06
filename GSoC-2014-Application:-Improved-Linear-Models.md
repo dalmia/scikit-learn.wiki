@@ -27,22 +27,29 @@ I have coded a few key algorithms in Machine Learning that can be seen here, htt
 
 # Project Idea
 ## Motivation
-I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexander Gramfort in a number of pull requests. After proposing a few ideas I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
+I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexander Gramfort in a number of pull requests. After proposing a few ideas which were considered a bit too much for a Summer of Code, I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
 
 [Mailing list discussion](http://sourceforge.net/p/scikit-learn/mailman/scikit-learn-general/thread/CAFQAd-khss-5LHx-5AJM5KAw2kHmRVkXeb3Yhu7FK2A32rqyzw%40mail.gmail.com/#msg31860906)
 
 ## Abstract
 The linear models in sklearn have scope for improvement. A lot of code can be played with, cleaned up and merged. These are my goals for the summer.
+
 1. Random / Cyclic co-ordinate descent
-
 2. Finishing Gael's Logistic Regression CV PR
-
 3. Finishing Larsman's Multiomial Regression PR + MultinomialRegressionCV
-
 4. Strong Rules for ElasticNet + Lasso / ElasticNetCV + LassoCV
-
 5. L1 regression using CDN/glmnet + L1 + L2 regression using CDN
 
+## Thoery and Implementation
+
+### Random / Cyclic co-ordinate descent.
+There is a pretty good possibility that random coordinate descent would converge faster than doing updating all co-ordinates over every iteration. This can be done in two ways.
+a] Picking random features to update across every iteration.
+b] Permuting the order of the features outside every iteration, which is similar to randomised descent but without replacement as suggested by Mathieu.
+Care should be taken that the speed actually improves and tests aren't broken.
+
+### Completing Logistic Regression CV
+The second aim would be to 
 
 1. Fitting a better grid for LassoCV using "strong rules".
 Basically the hope is to fit a better path for Lasso according this gist, https://gist.github.com/fabianp/3097107 and http://arxiv.org/pdf/1011.2234 . 
