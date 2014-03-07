@@ -1,4 +1,7 @@
-## Locality sensitive Hashing for approximate neighbor search
+Name   : Maheshakya Wijewardena
+E-mail : pmaheshakya4@gmail.com
+Github : maheshakya
+
 
 ### Milestones of the project
 
