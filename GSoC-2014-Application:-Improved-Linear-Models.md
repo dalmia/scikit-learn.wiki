@@ -27,7 +27,7 @@ I have coded a few key algorithms in Machine Learning that can be seen here, htt
 
 # Project Idea
 ## Motivation
-I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexandre Gramfort in a number of pull requests. After proposing a few ideas which were considered a bit too much for a Summer of Code, I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list.
+I have a decent knowledge of the codebase of the linear models, and have worked with my potential mentor Alexandre Gramfort in a number of pull requests. After proposing a few ideas which were considered a bit too much for a Summer of Code, I've zeroed on in this idea, since I believe it would be useful to both me and the sklearn community, from this discussion on the mailing list. The linear regression models that are dependent on coordinate descent are quite robust. However there are chance that doing a random update or skipping through co-ordinates that are not active will lead to a faster convergence. For logistic Regression, sklearn is dependent on an external library called LibLinear. This prevent ElasticNet and fitting a regularization path. Also sklearn lacks a complete Logistic Regression model when the tasks are multi-output. My project idea is motivated by the above mentioned facts.
 
 [Mailing list discussion](http://sourceforge.net/p/scikit-learn/mailman/scikit-learn-general/thread/CAFQAd-khss-5LHx-5AJM5KAw2kHmRVkXeb3Yhu7FK2A32rqyzw%40mail.gmail.com/#msg31860906)
 
