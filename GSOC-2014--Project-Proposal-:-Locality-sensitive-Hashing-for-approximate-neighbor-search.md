@@ -7,7 +7,7 @@ Github : maheshakya
 
 ### Milestones of the project
 
-1. Hash kernel - This contains the base implementations and storage structures for hash functions.
+1. Hash Base - This contains the base implementations (fit and transform) and storage structures for storing transformed/indexed training data.
 2. Standard LSH Algorithms 
 3. Approximate neighbor search 
 
