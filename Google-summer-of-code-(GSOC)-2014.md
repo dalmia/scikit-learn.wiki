@@ -10,6 +10,8 @@ Scikit-learn is taking part of the GSoC trough the Python Software Foundation: h
 
 **Important**: Read: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
+**Application template**: https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2014 Please follow this template.
+
 **Also important**: A letter from Gaël to last year's applicants. His suggestions are just as relevant this year.
 
 Hi folks,
