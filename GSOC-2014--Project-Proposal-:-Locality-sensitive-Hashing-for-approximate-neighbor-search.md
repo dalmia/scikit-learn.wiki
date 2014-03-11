@@ -1,4 +1,4 @@
-### Student Information
+## Student Information
 
 Name   : Maheshakya Wijewardena
 
@@ -22,9 +22,27 @@ Any other ways we can reach you:
 
 Home Page:
 
-Blog:
+Blog: http://espyyonder.blogspot.com/
 
 GSoC Blog RSS feed:
+
+Other personal information you think we would find relevant:
+
+## University Information
+
+University: University of Moratuwa, Sri Lanka
+
+Major: Computer Scicence and Engineering
+
+Current Year and Expected Graduation date: Third year, 2015-05-01
+
+Degree: BSc
+
+## Project Proposal Information
+
+### Proposal Title: scikit-learn: Locality sensitive Hashing for approximate neighbor search
+
+### Proposal Abstract:
 
 ### Milestones of the project
 
