@@ -24,6 +24,7 @@ I have coded a few key algorithms in Machine Learning that can be seen here, htt
 6. https://github.com/scikit-learn/scikit-learn/pull/2788 - (merged) - Proper fitting of alpha_grid for sparse matrices.
 7. https://github.com/scikit-learn/scikit-learn/pull/2866 - (merged) - Testing fix_intercept = True for RidgeCV using Newtons Method/
 8. https://github.com/scikit-learn/scikit-learn/pull/2876 - (merged) - Fixing compute_class_weight for condition="auto"
+9. https://github.com/scikit-learn/scikit-learn/pull/2951 - (merged) - Speed up sparse coordinate_descent.
 
 # Project Idea
 ## Motivation
@@ -96,7 +97,7 @@ Contribute as many patches as possible, to get more and more familiarized with t
 
 **Goal**: Community Bonding
 
-For organisations like scikit-learn and sympy I believe students who are part of GSoC are already a part of the community since they would have already contributed quite a few patches. In this part I would discuss more on the algorithms that I'm going to implement.
+For organisations like scikit-learn and SymPy I believe students who are part of GSoC are already a part of the community since they would have already contributed quite a few patches. In this part I would read more extensively on the algorithms that I'm going to implement and try to merge my open PR's if any.
 
 **Week 1 (May 19 - May 25)**
 
@@ -124,8 +125,7 @@ For organisations like scikit-learn and sympy I believe students who are part of
 
 ### Notes
 * The timeline is tentative. From my experience things can change in a very small period of time. A good example is when I was playing with the code of Larsmans' PR, I came across a bug in compute_class_weight which had to be fixed before anything more could be done.
-* I have no exams, during this period which means I am free to work for a minimum of 40 hours per week. I also have no planned vacations except for a trip to Paris (around July) where Alexandre Gramfort has given me the opportunity to work full time on sklearn for 6 months.
-
+* I have no exams, during this period which means I am free to work for a minimum of 40 hours per week. I also have no planned vacations this summer.
 ## References
 1. http://jmlr.org/papers/v13/yuan12a.html
 2. http://www-stat.stanford.edu/~jbien/jrssb2011strong.pdf
