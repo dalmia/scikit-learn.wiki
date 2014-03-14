@@ -40,10 +40,15 @@ My project idea is motivated by the following facts.
 ## Abstract
 I propose to implement the following goals this summer.
 1. Random / Cyclic co-ordinate descent
+
 2. Finishing Gael's Logistic Regression CV PR
+
 3. Finishing Larsman's Multiomial Regression PR + MultinomialRegressionCV
+
 4. Strong Rules for (ElasticNet + Lasso) and (ElasticNetCV + LassoCV)
+
 5. (L1 + L2) regression using CDN
+
 6. Fixing all issues that I might face while dealing with the above goals.
 
 ## Thoery and Implementation
@@ -108,7 +113,9 @@ For organizations like scikit-learn and SymPy I believe students who are a part 
 1. I would read more extensively on the algorithms that I'm going to implement
 2. Try merge my open PR's if any.
 3. If possible start to code.
-P.S : I also have my exams from May 5 - May 17 during which my rate of contribution would possibly slow down, but I will try to pick up. 
+
+P.S : I also have my exams from May 5 - May 17 during which my rate of contribution would possibly slow down, but I will try to pick up.
+ 
 **Week 1 (May 19 - May 25)**
 
 **Goal**: Randomised Coordinate/ Cyclic coordinate descent
