@@ -5,6 +5,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [lightning](https://github.com/mblondel/lightning) Large-scale linear classification and regression in Python/Cython
 * [libOPF](https://github.com/LibOPF/LibOPF) Optimal path forest classifier
 * [pyIPCA](https://github.com/pickle27/pyIPCA) Incremental Principal Component Analysis
+* [sklearn_pandas](https://github.com/paulgb/sklearn-pandas/) bridge for scikit-learn pipelines and pandas data frame with dedicated transformers.
 
 ### Gists
 
