@@ -61,6 +61,6 @@ In scikit-learn, currently exact nearest neighbor search is implemented.But when
 
 ## References
 
-[1] A.Andoni and P.Indyk,"Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions", Available[online]: http://people.csail.mit.edu/indyk/p117-andoni.pdf
-[2] R.Rehurek, "Performance Shootout of Nearest Neighbours: Contestants", Available[online]: http://radimrehurek.com/2013/12/performance-shootout-of-nearest-neighbours-contestants/
-[3] scikit-learn, "A list of topics for a Google summer of code (GSOC) 2011", Available[online]: https://github.com/scikit-learn/scikit-learn/wiki/A-list-of-topics-for-a-Google-summer-of-code-(GSOC)-2011#locality-sensitive-hashing
+1. A.Andoni and P.Indyk,"Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions", Available[online]: http://people.csail.mit.edu/indyk/p117-andoni.pdf
+2. R.Rehurek, "Performance Shootout of Nearest Neighbours: Contestants", Available[online]: http://radimrehurek.com/2013/12/performance-shootout-of-nearest-neighbours-contestants/
+3. scikit-learn, "A list of topics for a Google summer of code (GSOC) 2011", Available[online]: https://github.com/scikit-learn/scikit-learn/wiki/A-list-of-topics-for-a-Google-summer-of-code-(GSOC)-2011#locality-sensitive-hashing
