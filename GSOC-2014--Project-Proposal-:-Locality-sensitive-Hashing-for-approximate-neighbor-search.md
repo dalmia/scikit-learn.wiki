@@ -40,12 +40,27 @@ Degree: BSc
 
 ## Project Proposal Information
 
-### Proposal Title: scikit-learn: Locality sensitive Hashing for approximate neighbor search
+### Title: scikit-learn: Locality sensitive Hashing for approximate neighbor search
 
-### Proposal Abstract:
+### Abstract:
 
-### Milestones of the project
+Nearest neighbor search is a well known problem which can be defined as follows: given a collection of n data points, create a data structure which, given any query point, reports
+the data point that is closest to the query. This problem holds a major importance in certain applications: Data mining, Databases, Data analysis, Pattern recognition, similarity search, Machine learning, Image and video processing, Information retrieval and statistics. To perform nearest neighbor search, there are several efficient algorithms known for the case where the dimension is low. But those methods suffer from either space or query time that is exponential in  dimension.
 
-1. Hash Base - This contains the base implementations (fit and transform) and storage structures for storing transformed/indexed training data.
-2. Standard LSH Algorithms 
-3. Approximate neighbor search 
+In order to address this “Curse of Dimensionalitiy” in large data sets, recent researches had been lead based on approximating neighbor search. It has been proven that in many cases, approximate nearest neighbor is as almost good as the exact one[1]. Locality Sensitive Hashing is one of those approximating methods. The key idea of LSH is to hash data points using several hash functions to ensure that for each function the probability of collision is much higher for objects that are close to each other than for those that are far apart.
+
+In scikit-learn, currently exact nearest neighbor search is implemented.But when it comes to higher dimensions, it fails to perform efficiently[2]. The goal of the project is an efficient implementation of approximating neighbor search based on Locality sensitive hashing.  The project idea has been there in GSOC 2011 [3], but it has not been implemented. In the following sections, I will discuss my plan for this project.
+
+**Milestones of the project**
+
+1. Prototyping/Evaluating existing LSH based ANN methods (vanilla and others) in order to find the most appropriate method to have in scikit-learn. There is no point of having methods in scikit-learn which are impractical to use with real data.
+2. Implementation of hashing algorithms
+3. Implementation of storing structure to retain trained/hashed data.
+4. Integrate the ANN search into current implementation of neighbor search, so that this can be used with same API.
+
+
+## References
+
+[1] A.Andoni and P.Indyk,"Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions", Available[online]: http://people.csail.mit.edu/indyk/p117-andoni.pdf
+[2] R.Rehurek, "Performance Shootout of Nearest Neighbours: Contestants", Available[online]: http://radimrehurek.com/2013/12/performance-shootout-of-nearest-neighbours-contestants/
+[3] scikit-learn, "A list of topics for a Google summer of code (GSOC) 2011", Available[online]: https://github.com/scikit-learn/scikit-learn/wiki/A-list-of-topics-for-a-Google-summer-of-code-(GSOC)-2011#locality-sensitive-hashing
