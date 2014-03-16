@@ -57,7 +57,7 @@ In scikit-learn, currently exact nearest neighbor search is implemented.But when
 2. Implementation of hashing algorithms
 3. Implementation of storing structure to retain trained/hashed data.
 4. Integrate the ANN search into current implementation of neighbor search, so that this can be used with the same API.
-5. Completing Examples and Documentation.
+5. Completing examples and documentation.
 
 ### Implementation plan
 
