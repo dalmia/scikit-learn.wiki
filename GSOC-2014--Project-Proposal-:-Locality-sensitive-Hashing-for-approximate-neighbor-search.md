@@ -49,14 +49,14 @@ the data point that is closest to the query. This problem holds a major importan
 
 In order to address this “Curse of Dimensionalitiy” in large data sets, recent researches had been lead based on approximating neighbor search. It has been proven that in many cases, approximate nearest neighbor is as almost good as the exact one[1]. Locality Sensitive Hashing is one of those approximating methods. The key idea of LSH is to hash data points using several hash functions to ensure that for each function the probability of collision is much higher for objects that are close to each other than for those that are far apart.
 
-In scikit-learn, currently exact nearest neighbor search is implemented.But when it comes to higher dimensions, it fails to perform efficiently[2]. The goal of the project is an efficient implementation of approximating neighbor search based on Locality sensitive hashing.  The project idea has been there in GSOC 2011 [3], but it has not been implemented. In the following sections, I will discuss my plan for this project.
+In scikit-learn, currently exact nearest neighbor search is implemented.But when it comes to higher dimensions, it fails to perform efficiently[2]. The goal of the project is an efficient implementation of approximating neighbor search based on Locality sensitive hashing.  The project idea has been there in GSOC 2011[3], but it has not been implemented. In the following sections, I will discuss my plan for this project.
 
 **Milestones of the project**
 
 1. Prototyping/Evaluating existing LSH based ANN methods (vanilla and others) in order to find the most appropriate method to have in scikit-learn. There is no point of having methods in scikit-learn which are impractical to use with real data.
 2. Implementation of hashing algorithms
 3. Implementation of storing structure to retain trained/hashed data.
-4. Integrate the ANN search into current implementation of neighbor search, so that this can be used with same API.
+4. Integrate the ANN search into current implementation of neighbor search, so that this can be used with the same API.
 
 
 ## References
