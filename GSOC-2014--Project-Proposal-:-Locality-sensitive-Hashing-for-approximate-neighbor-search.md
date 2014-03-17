@@ -65,9 +65,58 @@ In scikit-learn, currently exact nearest neighbor search is implemented.But when
 
 ### Implementation plan
 
+**Prototyping/Evaluating**
+
+This is the most vital part of this project as I think. There are several implementations of LSH based ANN available. When choosing the best method of implementation which suits scikit-learn, following criteria have been taken into account.
+
+1. Accuracy.
+2. Efficiency of queries.
+3. Feasibility of maintenance.
+4. Minimum storage.
+
+After discussions in the mailing list, following techniques will be tested with same dataset and different parameters.
+
+1. Vanilla LSH-ANN algorithm - Storing hashed training data in multiple hash tables(numpy 2D arrays). As discussed in the mailing list, existing implementations can be used in reviewing and benchmarking purposes.
+2. LSH-Forests[5] - Trees will be built using sorted arrays and binary searching(numpy arrays can be used).
+3. Alternative implementations[6] - ANNOY - Here, similar method to LSH algorithm which uses a tree structure for storing and querying is used. 
+
+These will be the main considerations in the prototyping/evaluating stage. They will be tested against the above mentioned criteria and the most appropriate method for scikit-learn will be chosen. 
+Sole purpose of this step is to determine the best technique, therefore this can be done in Gist. For this part, documenting and compliance with API or bench marking is not required.
+
+**Implementing Hashing algorithms**
+
+As this module will be developed in a scalable manner, Only one hashing algorithm will be sufficient at this stage. Main concern will be to use Random projections [4] . Moreover, all hashing algorithms will be implemented in Cython (for improved speed in training and queries).
+
+Input parameters to hash function: 
+input_vector (Cannot be none, only numerical values are allowed) : data point in the training data or the query point.
+tuning_parameter/parameters: This parameter will influence on choosing random hyper-plane with which the input_vector projects. These parameters will be decided after the prototyping process.
+
+returns: hashed value(for most of the hashing algorithms, this will be 1 or 0) of an individual vector
+
+**Implementing storing structure to retain trained/hash data and run queries**
+
+This will be the core section of this project.  The logical structure of this will be decided after the prototyping/evaluating stage. There will be a separate class to store and maintain this structure which will be extended from BaseEstimator.  Following are the structures of basic public methods in this class.
+
+__init__(estimator = est, params = params) :  Initializing function of the estimator where the LSH algorithm is selected and other tuning parameters are set (if available after prototyping and available). For vanilla LSH based ANN algorithm, these parameters will be k and L as discussed in the paper[1]. For LSH-Forest[5], this will be number of trees (l). If the approach in Spotifys’ Annoy[6] is chosen, this will be index(f) and the metric. 
+
+fit(X)   : As in the existing nearest neighbor module, this ANN module will also have a fit method where training data is fed and models are trained.
+
+query(x, params)   : x is the vector of which neighbors needs to be approximated.  parameters can be number of required neighbors, distance from query vector, etc.(This depends on the chosen method during the prototyping stage). This returns approximated neighbor of the query vector.
+
+
+**Integrating ANN search into neighbor search**
+
+Implementation of hashing algorithms can be put in `sklearn.metrics`. But since Approximating neighbor search is related to nearest neighbors, implementation of LSH base ANN should be included in `sklearn.neighbors` module to use the same API. This would be quite challenging as the current implementations of nearest neighbor search (`kd_tree`, `ball_tree`, `brute_force`) are significantly different. 
+
+**Completing tests, examples and documentation**
+
+For each component which is being developed, corresponding tests, examples and documentation will proceed.
+
 ### Additional information:
 
-1. Time series forecasting using Neural networks. 
+I have done following projects which are related to machine learning. 
+
+1. Time series forecasting using Neural networks: Here a sequential supervised learning technique(feed forward network with a moving window) has been used to predict time series data. As the learning algorithm, a multi-perception neural network is used. Any other learning algorithm can be used with simple manipulations.
 https://github.com/maheshakya/Time-Series-Forcasting-with-Neural-Networks
 
 2. Bootstrap Aggregating module for scikit-learn: This project has been done for a university project.
@@ -83,3 +132,6 @@ https://github.com/maheshakya/Time-Series-Forcasting-with-Neural-Networks
 1. A.Andoni and P.Indyk,"Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions", Available[online]: http://people.csail.mit.edu/indyk/p117-andoni.pdf
 2. R.Rehurek, "Performance Shootout of Nearest Neighbours: Contestants", Available[online]: http://radimrehurek.com/2013/12/performance-shootout-of-nearest-neighbours-contestants/
 3. scikit-learn, "A list of topics for a Google summer of code (GSOC) 2011", Available[online]: https://github.com/scikit-learn/scikit-learn/wiki/A-list-of-topics-for-a-Google-summer-of-code-(GSOC)-2011#locality-sensitive-hashing
+4. Wikipedia, "Locality Sensitive Hashing", Available[online]: http://en.wikipedia.org/wiki/Locality-sensitive_hashing
+5. M. Bawa, T. Condie and P. Ganesan, "LSH Forest: Self-Tuning Indexes for Similarity Search", Available[online]: http://www2005.org/docs/p651.pdf
+6. E. Bernhardsson, "Annoy", Available[online]: https://github.com/spotify/annoy
