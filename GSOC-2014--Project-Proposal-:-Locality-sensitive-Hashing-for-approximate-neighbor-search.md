@@ -65,6 +65,18 @@ In scikit-learn, currently exact nearest neighbor search is implemented.But when
 
 ### Implementation plan
 
+### Additional information:
+
+1. Time series forecasting using Neural networks. 
+https://github.com/maheshakya/Time-Series-Forcasting-with-Neural-Networks
+
+2. Bootstrap Aggregating module for scikit-learn: This project has been done for a university project. 
+Paper: https://www.researchgate.net/publication/260543548_Implementation_of_Bootstrap_Aggregating_Algorithm_for_Scikit-learn_Library?ev=prf_pub
+Code: 
+https://github.com/maheshakya/scikit-learn/blob/bagging/sklearn/ensemble/bagging.py
+
+
+
 ## References
 
 1. A.Andoni and P.Indyk,"Near-Optimal Hashing Algorithms for Approximate Nearest Neighbor in High Dimensions", Available[online]: http://people.csail.mit.edu/indyk/p117-andoni.pdf
