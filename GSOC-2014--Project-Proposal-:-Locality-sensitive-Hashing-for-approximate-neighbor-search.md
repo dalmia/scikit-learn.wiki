@@ -53,7 +53,7 @@ the data point that is closest to the query. This problem holds a major importan
 
 In order to address this “Curse of Dimensionalitiy” in large data sets, recent researches had been lead based on approximating neighbor search. It has been proven that in many cases, approximate nearest neighbor is as almost good as the exact one[1]. Locality Sensitive Hashing is one of those approximating methods. The key idea of LSH is to hash data points using several hash functions to ensure that for each function the probability of collision is much higher for objects that are close to each other than for those that are far apart.
 
-In scikit-learn, currently exact nearest neighbor search is implemented.But when it comes to higher dimensions, it fails to perform efficiently[2]. The goal of the project is an efficient implementation of approximating neighbor search based on Locality sensitive hashing.  The project idea has been there in GSOC 2011[3], but it has not been implemented. In the following sections, I will discuss my plan for this project.
+In scikit-learn, currently exact nearest neighbor search is implemented.But when it comes to higher dimensions, it fails to perform efficiently[2]. The goal of the project is an efficient implementation of approximating neighbor search based on Locality sensitive hashing.  The project idea has been there in GSOC 2011[3], but it has not been implemented. It is in this years' project ideas list as well, hence I decided start with this project after several discussions in the mailing list and issues page in scikit-learn Github repository. In the following sections, I will discuss my plan for this project that I have came up with after discussing with Olivier, Gael, Robert and Daniel.
 
 **Milestones of the project**
 
