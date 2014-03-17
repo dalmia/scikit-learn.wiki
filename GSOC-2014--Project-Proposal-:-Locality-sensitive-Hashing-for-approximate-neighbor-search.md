@@ -18,7 +18,7 @@ Skype:
 
 Twitter:
 
-Any other ways we can reach you:
+Any other ways to reach me:
 
 Home Page:
 
