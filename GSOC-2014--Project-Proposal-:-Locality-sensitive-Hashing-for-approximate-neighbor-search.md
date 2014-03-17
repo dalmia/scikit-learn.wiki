@@ -112,6 +112,17 @@ Implementation of hashing algorithms can be put in `sklearn.metrics`. But since 
 
 For each component which is being developed, corresponding tests, examples and documentation will proceed.
 
+### Timeline(tentative)
+
+### Patches/Code samples/Pull requests
+
+I have recently started contributing to scikit-learn. I have started with fixing minor issues. I am looking forward to continue with contributing to my best.
+
+**Merged pull requests**
+
+1. Implemented median and constant strategies in DummyRegressor: https://github.com/scikit-learn/scikit-learn/pull/2886
+2. Added reference to the function fetch_olivetti_faces in the narrative documentation of olivetti face dataset: https://github.com/scikit-learn/scikit-learn/pull/2945
+
 ### Additional information:
 
 I have done following projects which are related to machine learning. 
