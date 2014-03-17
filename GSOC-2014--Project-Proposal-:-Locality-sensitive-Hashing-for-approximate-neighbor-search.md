@@ -30,6 +30,8 @@ My background and programming experience:
 
 I am a third year undergraduate at University of Moratuwa, Sri Lanka. I have started in Computer Science and Engineering  as my specialized field in faculty of Engineering. I have initiate my programming life with C. After sometime, I started with C++ and Java.  In college and in the first few semesters in the university, I have coded many of the basic algorithms(sorting, searching, shortest paths, etc.) as programming exercises. I have taken maths modules such as Linear algebra, Discrete mathematics, Numerical methods and Advanced statistics. In addition, I have taken courses in Data structures and Algorithms, Intelligent systems, Image processing, Database systems, Operating systems and Signals and Systems of which the knowledge can be useful in the context of this project. Couple of years ago I got my attention on Python and witnessed its’ capability on scientific computing. I am well experienced in using Numpy and Scipy libraries. I have started learning Cython recently in order to help with optimizing my Python codes. Apart from those, I have done some projects in C# and have passable experience in MySQL and postgreSQL databases. I have a little experience in functional programming with Scala, Lisp, Erlang and Python and Logic programming with Prolog.
 
+Linkedin: http://www.linkedin.com/pub/maheshakya-wijewardena/35/531/189
+
 ## University Information
 
 University: University of Moratuwa, Sri Lanka
