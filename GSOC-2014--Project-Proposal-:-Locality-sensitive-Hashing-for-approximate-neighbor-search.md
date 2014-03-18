@@ -108,7 +108,7 @@ __init__(estimator = est, params = params) :  Initializing function of the estim
 
 fit(X)   : As in the existing nearest neighbor module, this ANN module will also have a fit method where training data is fed and models are trained.
 
-query(x, params)   : x is the vector of which neighbors needs to be approximated.  parameters can be number of required neighbors, distance from query vector, etc.(This depends on the chosen method during the prototyping stage). This returns approximated neighbor of the query vector.
+neighbors(x, params)   : x is the vector of which neighbors needs to be approximated.  parameters can be number of required neighbors, distance from query vector, etc.(This depends on the chosen method during the prototyping stage). This returns approximated neighbor of the query vector.
 
 
 **Integrating ANN search into neighbor search**
