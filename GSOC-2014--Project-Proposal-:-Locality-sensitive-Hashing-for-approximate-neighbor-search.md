@@ -53,6 +53,7 @@ the data points that is closest to the query. This problem holds a major importa
 
 In order to address this “Curse of Dimensionality” in large data sets, recent researches had been lead based on approximating neighbor search. It has been proven that in many cases, approximate nearest neighbor is as almost good as the exact one[1]. Locality Sensitive Hashing is one of those approximating methods. The key idea of LSH is to hash data points using several hash functions to ensure that for each function the probability of collision is much higher for objects that are close to each other than for those that are far apart.
 
+In this projects, several variants of LSH-ANN methods will be prototyped and evaluated. After Identifying the best method for scikit-learn, necessary hashing algorithms will be implemented. Then with the results got from prototyping stage, storing and querying structure of ANN will be implemented. After that ANN part will be integrated into `sklearn.neighbors` module. As these activities proceed, testing, examples and documentation will be covered. Bench marking will be done to assess the 
 
 **Motivation**
 
@@ -64,13 +65,13 @@ In scikit-learn, currently exact nearest neighbor search is implemented.But when
 2. Implementation of hashing algorithms
 3. Implementation of storing structure to retain trained/hashed data.
 4. Integrate the ANN search into current implementation of neighbor search, so that this can be used with the same API.
-5. Completing examples and documentation.
+5. Completing tests, examples, documentation and bench marking.
 
 ### Implementation plan
 
 **Prototyping/Evaluating**
 
-This is the most vital part of this project as I think. There are several implementations of LSH based ANN available. When choosing the best method of implementation which suits scikit-learn, following criteria have been taken into account.
+This is the most vital part of this project. There are several implementations of LSH based ANN available. When choosing the best method of implementation which suits for scikit-learn, following criteria will be taken into account.
 
 1. Accuracy.
 2. Efficiency of queries.
@@ -113,7 +114,7 @@ Implementation of hashing algorithms can be put in `sklearn.metrics`. But since 
 
 **Completing tests, examples and documentation**
 
-For each component which is being developed, corresponding tests, examples and documentation will proceed.
+For each component which is being developed, corresponding tests, examples and documentation will proceed. Bench marking is done 
 
 ### Timeline(tentative)
 
