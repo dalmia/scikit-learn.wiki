@@ -51,9 +51,9 @@ Degree: BSc
 Nearest neighbor search is a well known problem which can be defined as follows: given a collection of n data points, create a data structure which, given any query point, reports
 the data points that is closest to the query. This problem holds a major importance in certain applications: Data mining, Databases, Data analysis, Pattern recognition, similarity search, Machine learning, Image and video processing, Information retrieval and statistics. To perform nearest neighbor search, there are several efficient algorithms known for the case where the dimension is low. But those methods suffer from either space or query time that is exponential in dimension.
 
-In order to address this “Curse of Dimensionality” in large data sets, recent researches had been lead based on approximating neighbor search. It has been proven that in many cases, approximate nearest neighbor is as almost good as the exact one[1]. Locality Sensitive Hashing is one of those approximating methods. The key idea of LSH is to hash data points using several hash functions to ensure that for each function the probability of collision is much higher for objects that are close to each other than for those that are far apart.
+In order to address the “Curse of Dimensionality” in large data sets, recent researches had been lead based on approximating neighbor search. It has been proven that in many cases, approximate nearest neighbor is as almost good as the exact one[1]. Locality Sensitive Hashing is one of those approximating methods. The key idea of LSH is to hash data points using several hash functions to ensure that for each function the probability of collision is much higher for objects that are close to each other than for those that are far apart.
 
-In this projects, several variants of LSH-ANN methods will be prototyped and evaluated. After Identifying the best method for scikit-learn, necessary hashing algorithms will be implemented. Then with the results got from prototyping stage, storing and querying structure of ANN will be implemented. After that ANN part will be integrated into `sklearn.neighbors` module. As these activities proceed, testing, examples and documentation will be covered. Bench marking will be done to assess the implementation.
+In this project, several variants of LSH-ANN methods will be prototyped and evaluated. After Identifying the best method for scikit-learn, necessary hashing algorithms will be implemented. Then with the results got from prototyping stage, storing and querying structure of ANN will be implemented. After that ANN part will be integrated into `sklearn.neighbors` module. As these activities proceed, testing, examples and documentation will be covered. Bench marking will be done to assess the implementation.
 
 **Motivation**
 
@@ -64,7 +64,7 @@ In scikit-learn, currently exact nearest neighbor search is implemented.But when
 1. Prototyping/Evaluating existing LSH based ANN methods (vanilla and others) in order to find the most appropriate method to have in scikit-learn. There is no point of having methods in scikit-learn which are impractical to use with real data.
 2. Implementation of hashing algorithms
 3. Implementation of storing structure to retain trained/hashed data.
-4. Integrate the ANN search into current implementation of neighbor search, so that this can be used with the same API.
+4. Integrating the ANN search into current implementation of neighbor search, so that this can be used with the same API.
 5. Completing tests, examples, documentation and bench marking.
 
 ### Implementation plan
@@ -78,13 +78,13 @@ This is the most vital part of this project. There are several implementations o
 3. Feasibility of maintenance.
 4. Minimum storage.
 
-After discussions in the mailing list, following techniques will be tested with same the data set and different parameters.
+After discussions in the mailing list, following techniques will be tested with same the data set and different parameters. A good candidate data set can be created by extracting components from movielens datasets[5] to evaluate with and to bench mark.
 
 1. Vanilla LSH-ANN algorithm - Storing hashed training data in multiple hash tables(numpy 2D arrays). As discussed in the mailing list, existing implementations can be used in reviewing and benchmarking purposes.
-2. LSH-Forests[5] - Trees will be built using sorted arrays and binary searching(numpy arrays can be used).
-3. Alternative implementations : ANNOY[6]  - Here, similar method to LSH algorithm which uses a tree structure for storing and querying is used. 
+2. LSH-Forests[6] - Trees will be built using sorted arrays and binary searching(numpy arrays will be used).
+3. Alternative implementations : ANNOY[7]  - Here, similar method to LSH algorithm which uses a tree structure for storing and querying is used. 
 
-Initially we have discussed to investigate approximation methods used in FLANN[7] as it has the advantage of high speed queries. But the speed difference is not sufficient to justify the added complexity of the implementation[8]. Therefore, it will not be used in prototyping, but will be used to evaluate the prototyped models(Results of implemented models will be compared with Exact neighbor search methods in scikit-learn to evaluate accuracy of approximations. To compare query speeds, FLANN will be used) 
+Initially we have discussed to investigate approximation methods used in FLANN[8] as it has the advantage of high speed queries. But the speed difference is not sufficient to justify the added complexity of the implementation[9]. Therefore, it will not be used in prototyping, but will be used to evaluate the prototyped models(Results of implemented models will be compared with Exact neighbor search methods in scikit-learn to evaluate accuracy of approximations. To compare query speeds, FLANN will be used) 
 
 These will be the main considerations in the prototyping/evaluating stage. They will be tested against the above mentioned criteria and the most appropriate method for scikit-learn will be chosen. 
 Sole purpose of this step is to determine the best technique, therefore this can be done in Gist. For this part, documenting and compliance with API or bench marking is not required.
@@ -153,7 +153,8 @@ https://github.com/maheshakya/Time-Series-Forcasting-with-Neural-Networks
 2. R. Rehurek, "Performance Shootout of Nearest Neighbours: Contestants", Available[online]: http://radimrehurek.com/2013/12/performance-shootout-of-nearest-neighbours-contestants/
 3. scikit-learn, "A list of topics for a Google summer of code (GSOC) 2011", Available[online]: https://github.com/scikit-learn/scikit-learn/wiki/A-list-of-topics-for-a-Google-summer-of-code-(GSOC)-2011#locality-sensitive-hashing
 4. Wikipedia, "Locality Sensitive Hashing", Available[online]: http://en.wikipedia.org/wiki/Locality-sensitive_hashing
-5. M. Bawa, T. Condie and P. Ganesan, "LSH Forest: Self-Tuning Indexes for Similarity Search", Available[online]: http://www2005.org/docs/p651.pdf
-6. E. Bernhardsson, "Annoy", Available[online]: https://github.com/spotify/annoy
-7. Fast Library for Approximate Nearest Neighbors, Available[online]: http://www.cs.ubc.ca/research/flann/
-8. R. Rehurek, "Performance Shootout of Nearest Neighbours: Querying", Available[online]: http://radimrehurek.com/2014/01/performance-shootout-of-nearest-neighbours-querying/
+5. movielens datasets, Avalible[online]: http://grouplens.org/datasets/movielens/
+6. M. Bawa, T. Condie and P. Ganesan, "LSH Forest: Self-Tuning Indexes for Similarity Search", Available[online]: http://www2005.org/docs/p651.pdf
+7. E. Bernhardsson, "Annoy", Available[online]: https://github.com/spotify/annoy
+8. Fast Library for Approximate Nearest Neighbors, Available[online]: http://www.cs.ubc.ca/research/flann/
+9. R. Rehurek, "Performance Shootout of Nearest Neighbours: Querying", Available[online]: http://radimrehurek.com/2014/01/performance-shootout-of-nearest-neighbours-querying/
