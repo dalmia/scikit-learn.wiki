@@ -87,17 +87,18 @@ After discussions in the mailing list, following techniques will be tested with 
 Initially we have discussed to investigate approximation methods used in FLANN[8] as it has the advantage of high speed queries. But the speed difference is not sufficient to justify the added complexity of the implementation[9]. Therefore, it will not be used in prototyping, but will be used to evaluate the prototyped models(Results of implemented models will be compared with Exact neighbor search methods in scikit-learn to evaluate accuracy of approximations. To compare query speeds, FLANN will be used) 
 
 These will be the main considerations in the prototyping/evaluating stage. They will be tested against the above mentioned criteria and the most appropriate method for scikit-learn will be chosen. 
-Sole purpose of this step is to determine the best technique, therefore this can be done in Gist. For this part, documenting and compliance with API or bench marking is not required.
+Sole purpose of this step is to determine the best technique, therefore this can be done in a Gist(I will create a Gist in my account for this purpose). For this part, documenting and compliance with API or bench marking is not required.
 
 **Implementing Hashing algorithms**
 
 As this module will be developed in a scalable manner, Only one hashing algorithm will be sufficient at this stage. Main concern will be to use Random projections [4] . Moreover, all hashing algorithms will be implemented in Cython (for improved speed in training and queries).
 
 Input parameters to hash function: 
-input_vector (Cannot be none, only numerical values are allowed) : data point in the training data or the query point.
-tuning_parameter/parameters: This parameter will influence on choosing random hyper-plane with which the input_vector projects. These parameters will be decided after the prototyping process.
+* input_vector (Cannot be none, only numerical values are allowed) : data point in the training data or the query point.
+* tuning_parameter/parameters: This parameter will influence on choosing random hyper-plane with which the input_vector projects. These parameters will be decided after the prototyping process.
 
 returns: hashed value(for most of the hashing algorithms, this will be 1 or 0) of an individual vector
+
 
 **Implementing storing structure to retain trained/hash data and run queries**
 
