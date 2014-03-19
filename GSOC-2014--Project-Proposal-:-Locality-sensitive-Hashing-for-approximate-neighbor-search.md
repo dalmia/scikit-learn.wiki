@@ -83,7 +83,7 @@ After discussions in the mailing list, following techniques will be tested with 
 * Optimal-LSH[12]
 * pybrain[13] 
 
-2. LSH-Forests[6] - Trees will be built using sorted arrays and binary searching(numpy arrays will be used). This is a promising technique but implementations are not available. Therefore, in I will prototype this method and thoroughly analyze its' performance.
+2. LSH-Forests[6] - Trees will be built using sorted arrays and binary searching(numpy arrays will be used). This is a promising technique but implementations are not available. Therefore, in I will prototype this method and thoroughly analyze its' performance. This algorithm will be given a high priority during the prototyping stage.
 3. Alternative implementations : ANNOY[7]  - Here, similar method to LSH algorithm which uses a tree structure for storing and querying is used. This has a less complex code therefore, I will create a prototype.
 
 Initially we have discussed to investigate approximation methods used in FLANN[8] as it has the advantage of high speed queries. But the speed difference is not sufficient to justify the added complexity of the implementation[9]. Therefore, it will not be used in prototyping, but will be used to evaluate the prototyped models(Results of implemented models will be compared with Exact neighbor search methods in scikit-learn to evaluate accuracy of approximations. To compare query speeds, FLANN will be used) 
@@ -93,7 +93,7 @@ Sole purpose of this step is to determine the best technique, therefore this can
 
 **Implementing Hashing algorithms**
 
-As this module will be developed in a scalable manner, Only one hashing algorithm will be sufficient at this stage. Main concern will be to use Random projections [4] . Moreover, all hashing algorithms will be implemented in Cython (for improved speed in training and queries).
+As this module will be developed in a scalable manner, I have no intentions of implementing many hashing algorithms as possible at this stage. Therefore I will implement Random Projections algorithm[4] and Min-wise independent permutations algorithm[4]. Main concern will be to use Random projections. Moreover, all hashing algorithms will be implemented in Cython (for improved speed in training and queries).
 
 Input parameters to hash function: 
 * input_vector (Cannot be none, only numerical values are allowed) : data point in the training data or the query point.
