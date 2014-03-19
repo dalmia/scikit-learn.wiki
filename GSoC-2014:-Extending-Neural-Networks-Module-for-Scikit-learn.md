@@ -34,7 +34,7 @@ The project has three main objectives,
 
 2) To implement Sparse Auto-encoders
 
-3) To extend Multi-layer Perceptron by supporting more than one hidden layer
+3) To extend Multi-layer Perceptron to support more than one hidden layer
 
 Below I will explain the contributions in detail, 
 
