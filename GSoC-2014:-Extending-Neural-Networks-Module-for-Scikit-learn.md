@@ -29,8 +29,11 @@ Extending Neural Networks Module for Scikit-learn
 ## Proposal Abstract:
 
 The project has three main objectives,
+
 1) To implement Extreme Learning Machines (ELM), Sequential ELM, and regularized ELM
+
 2) To implement Sparse Auto-encoders
+
 3) To extend Multi-layer Perceptron by supporting more than one hidden layer
 
 Below I will explain the contributions in detail, 
