@@ -1,22 +1,26 @@
-Name: Issam H. Laradji
+**Name:** Issam H. Laradji
 
-Email : issam.laradji@gmail.com
+**Email:** issam.laradji@gmail.com
 
-Github : IssamLaradji
+**Github:** IssamLaradji
 
-Time zone: UTC+03:00
+**Time zone:** UTC+03:00
 
-Blog : http://easymachinelearning.blogspot.com/
+**Blog:** http://easymachinelearning.blogspot.com/
 
-GSoC Blog RSS feed:
+**GSoC Blog RSS feed:**
 
 # University Information
 
-University: King Fahd University of Petroleum & Minerals
-Major: Computer Science
-Current Year: Fourth semester, Master's degree 
-Expected Graduation Date: May 15, 2014
-Degree: Master of Science Degree
+**University:** King Fahd University of Petroleum & Minerals
+
+**Major:** Computer Science
+
+**Current Year:** Fourth semester, Master's degree 
+
+**Expected Graduation Date:** May 15, 2014
+
+**Degree:** Master of Science Degree
 
 **Proposal Title: **Extending the Neural Networks Module for Scikit-learn
 
@@ -74,8 +78,7 @@ Below I will explain the contributions in detail,
 
 
 
-Link to a patch/code sample:
-
+**Past Work:**
 
 1. https://github.com/scikit-learn/scikit-learn/pull/2493 - (not merged) - First Pull Request. Could not be merged since we could not come to a conclusion as to what is right, macro or micro averaging
 2. https://github.com/scikit-learn/scikit-learn/pull/2566 - (not merged) - Constant Output Dummy Classifier which provides constant output regardless of the input.
