@@ -175,6 +175,9 @@ Suggested “pencils down” date is August 11th. In this week I fill finalize t
 
 **August 18th - Firm “pencils down” date**
 
+**Other relevant information: **
+During this time period I do not have any other commitments. 
+
 ### Patches/Code samples/Pull requests
 
 I have recently started contributing to scikit-learn. I have started with fixing minor issues. I am looking forward to continue with contributing to my best.
