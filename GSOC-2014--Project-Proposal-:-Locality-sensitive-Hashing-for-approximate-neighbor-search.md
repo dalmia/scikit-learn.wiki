@@ -148,7 +148,7 @@ This is the community bonding period. By this time, I will have a much better un
 
 * Milestone: Implementing Hashing algorithms
 
-* Week 6 , 7,  8(June 23th-July 13th)
+**Week 6 , 7,  8(June 23th-July 13th)**
 
 Mid term evaluation (June 23rd-June 27th) :During this period, I will start implementing the storing structure.
 * Milestone: Completing the implementation of storing structure
