@@ -80,7 +80,7 @@ This is the most vital part of this project. There are several implementations o
 
 After discussions in the mailing list, following techniques will be tested with same the data set and different parameters. A good candidate data set can be created by extracting components from movielens datasets[5] to evaluate with and to bench mark.
 
-1. Vanilla LSH-ANN algorithm - Storing hashed training data in multiple hash tables(numpy 2D arrays). As discussed in the mailing list, existing implementations can be used in reviewing and benchmarking purposes.
+1. Vanilla LSH-ANN algorithm - Storing hashed training data in multiple hash tables(numpy 2D arrays). As discussed in the mailing list, existing implementations will be used in evaluating and benchmarking purposes as we do not have to put extra effort on implementing. Following are the existing implementations in Python. 
 2. LSH-Forests[6] - Trees will be built using sorted arrays and binary searching(numpy arrays will be used).
 3. Alternative implementations : ANNOY[7]  - Here, similar method to LSH algorithm which uses a tree structure for storing and querying is used. 
 
