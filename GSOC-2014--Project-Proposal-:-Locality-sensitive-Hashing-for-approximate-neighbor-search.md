@@ -128,6 +128,7 @@ I have recently started contributing to scikit-learn. I have started with fixing
 
 1. Implemented median and constant strategies in DummyRegressor: https://github.com/scikit-learn/scikit-learn/pull/2886
 2. Added reference to the function fetch_olivetti_faces in the narrative documentation of olivetti face dataset: https://github.com/scikit-learn/scikit-learn/pull/2945
+3. Added _LearntSelectorMixin in BaseGradientBoosting : https://github.com/scikit-learn/scikit-learn/pull/2966
 
 ### Additional information:
 
