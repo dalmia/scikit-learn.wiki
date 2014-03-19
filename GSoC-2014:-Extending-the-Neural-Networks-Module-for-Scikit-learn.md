@@ -10,7 +10,7 @@
 
 **GSoC Blog RSS feed:**
 
-# University Information
+## University Information
 
 **University:** King Fahd University of Petroleum & Minerals
 
@@ -22,9 +22,11 @@
 
 **Degree:** Master of Science Degree
 
-**Proposal Title: **Extending the Neural Networks Module for Scikit-learn
+## Proposal Title:
 
-# Proposal Abstract:
+Extending the Neural Networks Module for Scikit-learn
+
+## Proposal Abstract:
 
 The project has three main objectives,
 1) To implement Extreme Learning Machines (ELM), Sequential ELM, and regularized ELM
@@ -78,7 +80,7 @@ Below I will explain the contributions in detail,
 
 
 
-**Past Work:**
+##Past Work:
 
 1. https://github.com/scikit-learn/scikit-learn/pull/2493 - (not merged) - First Pull Request. Could not be merged since we could not come to a conclusion as to what is right, macro or micro averaging
 2. https://github.com/scikit-learn/scikit-learn/pull/2566 - (not merged) - Constant Output Dummy Classifier which provides constant output regardless of the input.
