@@ -124,7 +124,7 @@ For each component which is being developed, corresponding tests, examples and d
 
 **From Today to April 21st**
 
-In this period I will discuss more about the project with respective mentors and other members of the community who are willing to assist.  While the discussing, I will contribute to scikit-learn as best as I can. I will continue fixing issues and get more familiar with the code base.
+In this period I will discuss more about the project with respective mentors and other members of the community who are willing to assist.  While discussing, I will contribute to scikit-learn as best as I can. I will continue fixing issues and get more familiar with the code base.
 * Milestone: Getting more familiar with scikit-learn code base.
 
 **April 22nd to May 18th**
