@@ -19,7 +19,7 @@ Now to confound matters:
     ```
 
  The ravel'd array, implicit in the call to ``norm``, has only one dimension, which may be ≥2³¹. This is no problem for NumPy's array data structure, but `norm` may call `cblas_nrm2`, and that can't handle the array size correctly (`dot` has been fixed). Most likely, it'll process only part of the array, but this depends on the implementation.
-* `scipy.sparse` uses index *arrays* of type `int` to represent matrices in COO, CSC and CSR formats, so it has much the same limitation as BLAS. `n_samples`, `n_features` and the number of non-zero entries are all three limited to 2³¹-1. There's a PR to fix this and make sparse matrices switch to a larger index type when needed, but that's not been merged yet and when it is, we'll probably need to use fused types in all the sparse matrix-handling Cython code.
+* `scipy.sparse` uses index *arrays* of type `int` to represent matrices in COO, CSC and CSR formats, so it has much the same limitation as BLAS. `n_samples`, `n_features` and the number of non-zero entries are all three limited to 2³¹-1. SciPy 0.14 has 64-bit indices as well; we'll probably need to use fused types in all the sparse matrix-handling Cython code to properly support these.
 * Since `npy_intp` is an alias at the C level, NumPy has no way of showing that a variable is of this type in Python. Instead, it shows the actual type, so on x86-64 (but not on i386, and probably not on ARM), you'll get results like
 
     ```
