@@ -8,13 +8,9 @@ Telephone : +94711228855
 
 Time Zone: GMT+5.5
 
-IRC handle: 
+IRC handle: maheshakya@freenode.net
 
 Github : maheshakya
-
-IM information:
-
-Skype:
 
 Twitter: Wmaheshakya
 
@@ -124,7 +120,48 @@ For each component which is being developed, corresponding tests, examples and d
 1. Average error against query time in milliseconds. 
 2. Average precision against query time in milliseconds.
 
-### Timeline(tentative)
+### Timeline
+
+**From Today to April 21st**
+In this period I will discuss more about the project with respective mentors and other members of the community who are willing to assist.  While the discussing, I will contribute to scikit-learn as best as I can. I will continue fixing issues and get more familiar with the code base.
+* Milestone: Getting more familiar with scikit-learn code base.
+
+**April 22nd to May 18th**
+This is the community bonding period. By this time, I will have a much better understanding of the code base. But I will keep on providing patches for issues I can fix. During this time, I will spend more time on studying the algorithms I will have to implement. I will start initial prototyping during this time.
+* Milestone: Setting the environment for the project.
+
+**Week 1 (May 19th - May 25th)**
+* Milestone: Adjusting vanilla LSH implementations and ANNOY for evaluation.
+
+**Week 2 (May 26th - June 1st)**
+* Milestone: Prototyping LSH-Forest
+ 
+**Week 3 (June 2nd-June 8th)**
+* Milestone: Evaluating prototypes and choosing the best method of implementation
+
+**Week 4, 5 (June 9th-June 22nd)**
+* Milestone: Implementing Hashing algorithms
+
+* Week 6 , 7,  8(June 23th-July 13th)
+Mid term evaluation (June 23rd-June 27th) :During this period, I will start implementing the storing structure.
+* Milestone: Completing the implementation of storing structure
+
+**Week 9, 10 , 11(July 14th-July 20th)**
+* Milestone: Integrating ANN search into neighbor search
+
+**Week 12 (July 21th-July 27th)**
+* Milestone: Completing tests
+
+**Week 13 (July 28th-August 3rd)**
+* Milestone: Complete benchmarking
+
+**Week 14 (August 4th-August 10th)**
+* Milestone: Complete documentation
+
+**Week 15 (August 11th-August 17th)**
+Suggested “pencils down” date is August 11th. In this week I fill finalize the tests, documentation and benchmarks.
+
+**August 18th - Firm “pencils down” date**
 
 ### Patches/Code samples/Pull requests
 
