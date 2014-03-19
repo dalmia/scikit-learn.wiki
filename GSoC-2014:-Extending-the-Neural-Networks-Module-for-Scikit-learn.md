@@ -18,9 +18,10 @@ Current Year: Fourth semester, Master's degree
 Expected Graduation Date: May 15, 2014
 Degree: Master of Science Degree
 
-Proposal Title: Extending the Neural Networks Module for Scikit-learn
+**Proposal Title: **Extending the Neural Networks Module for Scikit-learn
 
-Proposal Abstract:
+# Proposal Abstract:
+
 The project has three main objectives,
 1) To implement Extreme Learning Machines (ELM), Sequential ELM, and regularized ELM
 2) To implement Sparse Auto-encoders
@@ -28,15 +29,15 @@ The project has three main objectives,
 
 Below I will explain the contributions in detail, 
 
-# Extreme Learning Machines (ELM): It is a fairly easy algorithm to implement, yet a powerful predictor. It solves the prediction objective function through least-square solutions, therefore it trains quite quickly. It is single hidden-layer feedforward network that randomly generates the input weights and then solves for the hidden weights. The implementation will be based on the work of Huang et al. .
+**Extreme Learning Machines (ELM):** It is a fairly easy algorithm to implement, yet a powerful predictor. It solves the prediction objective function through least-square solutions, therefore it trains quite quickly. It is single hidden-layer feedforward network that randomly generates the input weights and then solves for the hidden weights. The implementation will be based on the work of Huang et al. .
 
-# Sequential ELM: One drawback of ELM is the need to process the whole matrix representing the dataset at once, causing problems for computers with small memory. Sequential ELM would counteract this by training on the dataset in batches. Sequential ELM would accurately update its hidden weights for new batches, as it relies on a recursive dynamic programming scheme. The implementation will be based on the work of Huang et al. .
+**Sequential ELM:** One drawback of ELM is the need to process the whole matrix representing the dataset at once, causing problems for computers with small memory. Sequential ELM would counteract this by training on the dataset in batches. Sequential ELM would accurately update its hidden weights for new batches, as it relies on a recursive dynamic programming scheme. The implementation will be based on the work of Huang et al. .
 
-# Regularized ELM: In ELM, least-square solutions for the unknown hidden weights are over-determined, as the number of samples far outnumber the number of unknown variables. As a result, the algorithm could overfit when training. Regularized ELM would counteract this overfitting problem by constraining the solutions to be small (This is similar to the regularizer term in Multi-layer Perceptron). The implementation will be based on the work of Huang et al. .
+**Regularized ELM:** In ELM, least-square solutions for the unknown hidden weights are over-determined, as the number of samples far outnumber the number of unknown variables. As a result, the algorithm could overfit when training. Regularized ELM would counteract this overfitting problem by constraining the solutions to be small (This is similar to the regularizer term in Multi-layer Perceptron). The implementation will be based on the work of Huang et al. .
 
-# Sparse Auto-encoders (SAE): Feature extraction has long been in the center of the literature. As a common practice for images, SAE would extract suitable, interesting structural information from the input samples. It learns to reconstruct the input samples while constraining its extracted hidden features to be sparse. In addition to the objective function in Multi-layer Perceptron, SAE has the Kull-back Leibler Divergence term that imposes the sparsity constraint. Besides extracting new features, it also provides good initial weights for networks training with backpropagation. The implementation will be based on the work of Huang et al. .
+**Sparse Auto-encoders (SAE):** Feature extraction has long been in the center of the literature. As a common practice for images, SAE would extract suitable, interesting structural information from the input samples. It learns to reconstruct the input samples while constraining its extracted hidden features to be sparse. In addition to the objective function in Multi-layer Perceptron, SAE has the Kull-back Leibler Divergence term that imposes the sparsity constraint. Besides extracting new features, it also provides good initial weights for networks training with backpropagation. The implementation will be based on the work of Huang et al. .
 
-# Deep Learning: Implementing this would allow Multi-layer Perceptron to have more than one hidden layer. In addition, with scikit-learn pipelining, the algorithm would support initializing its weights from applying either Sparse Auto-encoders or Restricted Boltzmann Machines.
+**Deep Learning:** Implementing this would allow Multi-layer Perceptron to have more than one hidden layer. In addition, with scikit-learn pipelining, the algorithm would support initializing its weights from applying either Sparse Auto-encoders or Restricted Boltzmann Machines.
 
 
 
