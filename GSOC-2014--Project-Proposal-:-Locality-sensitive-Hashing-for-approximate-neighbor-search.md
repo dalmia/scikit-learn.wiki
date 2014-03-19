@@ -18,13 +18,9 @@ Skype:
 
 Twitter:
 
-Any other ways to reach me:
-
-Home Page:
-
 Blog: http://espyyonder.blogspot.com/
 
-GSoC Blog RSS feed:
+GSoC Blog RSS feed: http://espyyonder.blogspot.com/feeds/posts/default?alt=rss
 
 My background and programming experience:
 
