@@ -175,7 +175,8 @@ Suggested “pencils down” date is August 11th. In this week I fill finalize t
 
 **August 18th - Firm “pencils down” date**
 
-**Other relevant information: **
+**Other relevant information:**
+
 During this time period I do not have any other commitments. 
 
 ### Patches/Code samples/Pull requests
