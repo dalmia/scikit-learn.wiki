@@ -24,7 +24,7 @@
 
 ## Proposal Title:
 
-Extending the Neural Networks Module for Scikit-learn
+Extending Neural Networks Module for Scikit-learn
 
 ## Proposal Abstract:
 
