@@ -29,6 +29,7 @@ People & Funding
 - Olivier Grisel (no funding needed, no accommodation needed)
 - Fabian Pedregosa (no funding needed, no accommodation needed)
 - Denis Engemann (no funding needed, no accommodation needed)
+- Adrien Guillo (no funding needed, no accommodation needed)
 - ...
 
 Topics
