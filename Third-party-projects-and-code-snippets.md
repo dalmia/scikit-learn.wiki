@@ -6,6 +6,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [libOPF](https://github.com/LibOPF/LibOPF) Optimal path forest classifier
 * [pyIPCA](https://github.com/pickle27/pyIPCA) Incremental Principal Component Analysis
 * [sklearn_pandas](https://github.com/paulgb/sklearn-pandas/) bridge for scikit-learn pipelines and pandas data frame with dedicated transformers.
+* [py-earth](https://github.com/jcrudy/py-earth) Multivariate adaptive regression splines
 
 ### Gists
 
@@ -25,4 +26,3 @@ Code snippets that do not follow the fit / predict / transform API.
 
 * [Adaptive Lasso](https://gist.github.com/1610922) (no class provided)
 * Generating data with [non-parametric Gaussian mixture models](https://gist.github.com/2011426). Useful if you need "random" data that should have non-trivial structure.
-
