@@ -38,7 +38,7 @@ The project has three main objectives,
 
 Below I will explain the contributions in detail, 
 
-**Extreme Learning Machines (ELM):** It is a fairly easy algorithm to implement but is a powerful predictor with high generalization performance. It solves the prediction objective function through least-square solutions; so, it trains very quickly. It comes in the form of a single hidden-layer feedforward network which randomly generates the input weights and then solves for the hidden weights. The implementation will be based on the work of Huang et al. [1].
+**Extreme Learning Machines (ELM):** ELM is a powerful predictor with high generalization performance. It solves the prediction objective function through least-square solutions; so, it trains very quickly. It comes in the form of a single hidden-layer feedforward network which randomly generates the input weights and then solves for the hidden weights. The implementation will be based on the work of Huang et al. [1].
 
 **Sequential ELM:** One drawback of ELM is the need to process the whole matrix representing the dataset at once, causing problems for computers with small memory. Sequential ELM would counteract this by training on a dataset in relatively small batches. Sequential ELM would accurately update its hidden weights as it encounters new batches, for it relies on a recursive dynamic programming scheme. The implementation will be based on the work of Huang et al. [2].
 
