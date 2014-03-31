@@ -4,13 +4,13 @@
 
 **IRC** : ManojKumar
 
-**Github** : Manoj-Kumar-S
+**Github** : MechCoder
 
 **Blog** : http://manojbits.wordpress.com/
 
 # Programming Skills
 ## Projects done
-I am Manoj, a Mechanical junior enrolled in Birla Institute of Technology and Science, Goa. Python has been my primary programming language and I have done a number of useful projects in it, including a GUI for solving Thermodynamics Problems ([ThermoPython](https://github.com/Manoj-Kumar-S?tab=repositories)). My other minor projects can be seen here ([Projects](https://github.com/Manoj-Kumar-S?tab=repositories)) and on my blog, where I occasionally write notes. Though I major in Mechanical Engineering, I have taken a number of Math courses as electives like Optimization, Numerical Analysis and Graphs and Networks out of interest .I participated in Google Summer of Code 2013 under SymPy (which is a symbolic library for mathematics) in which I added Lie Group and SeriesSolve support in the Ordinary Differential Equation module and improved the Partial Differential Equation module to an extent. This involved knowledge of advanced mathematics, which I had picked up quickly before the application period. My proposal and commits can be seen here, ([Proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar:-Improved-ODE-Solver)) and ([Commits](https://github.com/sympy/sympy/commits?author=Manoj-Kumar-S)) . Other than this I have a semester worth of programming experience in C++ (programming assignments), Matlab (for my Mechanical Engineering assignments) and a little bit of Java for an android app.
+I am Manoj, a Mechanical junior enrolled in Birla Institute of Technology and Science, Goa. Python has been my primary programming language and I have done a number of useful projects in it, including a GUI for solving Thermodynamics Problems ([ThermoPython](https://github.com/MechCoder?tab=repositories)). My other minor projects can be seen here ([Projects](https://github.com/MechCoder?tab=repositories)) and on my blog, where I occasionally write notes. Though I major in Mechanical Engineering, I have taken a number of Math courses as electives like Optimization, Numerical Analysis and Graphs and Networks out of interest .I participated in Google Summer of Code 2013 under SymPy (which is a symbolic library for mathematics) in which I added Lie Group and SeriesSolve support in the Ordinary Differential Equation module and improved the Partial Differential Equation module to an extent. This involved knowledge of advanced mathematics, which I had picked up quickly before the application period. My proposal and commits can be seen here, ([Proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar:-Improved-ODE-Solver)) and ([Commits](https://github.com/sympy/sympy/commits?author=MechCoder)) . Other than this I have a semester worth of programming experience in C++ (programming assignments), Matlab (for my Mechanical Engineering assignments) and a little bit of Java for an android app.
 
 
 ## Machine Learning and Scikit Learn Experience
