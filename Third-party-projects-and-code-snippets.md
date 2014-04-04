@@ -10,6 +10,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [sklearn_pandas](https://github.com/paulgb/sklearn-pandas/) bridge for scikit-learn pipelines and pandas data frame with dedicated transformers.
 * [py-earth](https://github.com/jcrudy/py-earth) Multivariate adaptive regression splines
 * [HMMLearn] (https://github.com/hmmlearn/hmmlearn) Hidden Markov Models
+* [sklearn-compiledtrees](https://github.com/ajtulloch/sklearn-compiledtrees/) C++ compiled implementation of the predict function for decision trees (and ensembles) trained by sklearn. Useful for latency sensitive production environment.
 
 #### Application-specific projects
 
