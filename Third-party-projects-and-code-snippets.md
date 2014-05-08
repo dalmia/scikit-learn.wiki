@@ -11,6 +11,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [py-earth](https://github.com/jcrudy/py-earth) Multivariate adaptive regression splines
 * [HMMLearn] (https://github.com/hmmlearn/hmmlearn) Hidden Markov Models
 * [sklearn-compiledtrees](https://github.com/ajtulloch/sklearn-compiledtrees/) generate a C++ implementation of the predict function for decision trees (and ensembles) trained by sklearn. Useful for latency-sensitive production environments.
+* [glm-sklearn](https://github.com/jcrudy/glm-sklearn) scikit-learn compatible wrapper around the GLM module in statsmodel.
 
 #### Application-specific projects
 
