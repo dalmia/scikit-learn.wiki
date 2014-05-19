@@ -30,6 +30,7 @@ People & Funding
 - Fabian Pedregosa (no funding needed, no accommodation needed)
 - Denis Engemann (no funding needed, no accommodation needed)
 - Adrien Guillo (no funding needed, no accommodation needed)
+- Arnaud Joly (no funding needed, accommodation needed)
 - ...
 
 Topics
