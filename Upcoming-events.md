@@ -31,11 +31,11 @@ People & Funding
 - Denis Engemann (no funding needed, no accommodation needed)
 - Adrien Guillo (no funding needed, no accommodation needed)
 - Arnaud Joly (no funding needed, accommodation needed)
-- ...
+- Andreas Mueller (no funding needed, accommodation needed)
 
 Topics
 -------
 
-- TBD
+- RELEASE
 
 [[Past sprints]]
