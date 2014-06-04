@@ -32,6 +32,7 @@ People & Funding
 - Adrien Guillo (no funding needed, no accommodation needed)
 - Arnaud Joly (no funding needed, accommodation needed)
 - Andreas Mueller (no funding needed, accommodation needed)
+- Kyle Kastner (no funding needed, no accomodation needed)
 
 Topics
 -------
