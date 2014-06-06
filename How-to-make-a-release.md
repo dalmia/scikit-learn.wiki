@@ -48,7 +48,7 @@
 
 ## Building Windows binary packages
 
-* Install the latest official version of Python from http://python.org both for the Python 2 and Python 3
+* Install the latest official version of Python from http://python.org both for Python 2 and Python 3
 
 * Install pip for Python 2 (Python 3.4+ come with pip by default): download the [get-pip.py](https://bootstrap.pypa.io/get-pip.py) script and run:
 
