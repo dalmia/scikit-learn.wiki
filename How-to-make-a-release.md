@@ -43,3 +43,20 @@
  * remove all deprecated features from dev that are to be removed in the next version.
 
  * Update the wikipedia page with the latest stable version (should we?)
+
+## Building windows binary packages
+
+* Install the latest official version of Python from http://python.org both for the Python 2 and Python 3
+
+* Install pip for Python 2 (Python 3.4+ come with pip by default)
+
+* Install numpy and scipy from the latest official windows installers from scipy.org (or alternatively from [Christoph Gohlke installers](http://www.lfd.uci.edu/~gohlke/pythonlibs/) as they are binary compatible (as checked in June 2014 by ogrisel)
+
+* Install Microsoft Visual C++ 2008 Express and Microsoft Visual C++ 2010 Express compilers (they can be installed in parallel on the same machine). Python 2 builds will automatically use the 2008 version while Python 3 build will use the 2010 version.
+
+* Checkout the release tag from the scikit-learn git repo and run:
+
+      c:\Python27\python setup.py build --compiler=msvc bdist_wininst bdist_wheel
+      c:\Python34\python setup.py build --compiler=msvc bdist_wininst bdist_wheel
+
+* Upload the resulting packages generated in the `dist` folder to PyPI and sourceforge.
