@@ -52,7 +52,7 @@
 
 * Install numpy and scipy from the latest official windows installers from scipy.org (or alternatively from [Christoph Gohlke installers](http://www.lfd.uci.edu/~gohlke/pythonlibs/) as they are binary compatible (as checked in June 2014 by ogrisel)
 
-* Install Microsoft Visual C++ 2008 Express and Microsoft Visual C++ 2010 Express compilers (they can be installed in parallel on the same machine). Python 2 builds will automatically use the 2008 version while Python 3 build will use the 2010 version.
+* Install [Microsoft Visual C++ 2008 Express](http://go.microsoft.com/?linkid=7729279) and [Microsoft Visual C++ 2010 Express](http://go.microsoft.com/fwlink/?linkid=323467) compilers (they can be installed in parallel on the same machine). Python 2 builds will automatically use the 2008 version while Python 3 build will use the 2010 version.
 
 * Checkout the release tag from the scikit-learn git repo and run:
 
