@@ -44,7 +44,7 @@
 
  * Update the wikipedia page with the latest stable version (should we?)
 
-## Building windows binary packages
+## Building Windows binary packages
 
 * Install the latest official version of Python from http://python.org both for the Python 2 and Python 3
 
@@ -67,3 +67,20 @@
 * Test the packages (ideally on another windows machine) by installing each of package and running `nosetests --exe sklearn`
 
 * Upload the resulting packages generated in the `dist` folder to PyPI and sourceforge.
+
+## Building Mac OSX binary packages
+
+At some point this will be automated with travis. In the mean time, you can install the official Python 2 and Python 3 packages from http://python.org, pip, wheel and run:
+
+    python setup.py bdist_wheel
+
+where `python` refers to the interpreter installed from python.org such as:
+
+    /Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7
+
+or 
+
+    /Library/Frameworks/Python.framework/Versions/2.4/bin/python3.4
+
+It is important to use the official python.org to build 'fat' binaries with the `10_6_intel` platform tag that is compatible with all recent OSX versions (that is after 10.6). For more info on platform tags under OSX, see the [Spinning wheels wiki page](https://github.com/MacPython/wiki/wiki/Spinning-wheels) of the MacPython project.
+
