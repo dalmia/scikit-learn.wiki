@@ -48,7 +48,9 @@
 
 * Install the latest official version of Python from http://python.org both for the Python 2 and Python 3
 
-* Install pip for Python 2 (Python 3.4+ come with pip by default)
+* Install pip for Python 2 (Python 3.4+ come with pip by default): download the [get-pip.py](https://bootstrap.pypa.io/get-pip.py) script and run:
+
+        c:\python27\python get-pip.py
 
 * Install numpy and scipy from the latest official windows installers from scipy.org (or alternatively from [Christoph Gohlke installers](http://www.lfd.uci.edu/~gohlke/pythonlibs/) as they are binary compatible (as checked in June 2014 by ogrisel)
 
