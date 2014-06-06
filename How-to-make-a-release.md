@@ -82,7 +82,7 @@ where `python` refers to the interpreter installed from python.org such as:
 
 or 
 
-    /Library/Frameworks/Python.framework/Versions/2.4/bin/python3.4
+    /Library/Frameworks/Python.framework/Versions/3.4/bin/python3.4
 
-It is important to use the official python.org to build 'fat' binaries with the `10_6_intel` platform tag that is compatible with all recent OSX versions (that is after 10.6). For more info on platform tags under OSX, see the [Spinning wheels wiki page](https://github.com/MacPython/wiki/wiki/Spinning-wheels) of the MacPython project.
+It is important to use the official python.org dmg package for Python to be able to build 'fat' wheel packages (32 and 64bit combined) with the `10_6_intel` platform tag that is compatible with all recent OSX versions (that is after 10.6). For more info on platform tags under OSX, see the [Spinning wheels wiki page](https://github.com/MacPython/wiki/wiki/Spinning-wheels) of the MacPython project.
 
