@@ -24,6 +24,8 @@
 
   * Tag X.X branch as X.X. (use 'git tag -a' to annotate the tag, it make downstream packager's life easier)
 
+  * clean the generated docs: `cd doc && make clean` to avoid including all the images generated for the HTML website in the source distribution (otherwise the generate archive is much to big).
+
   * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
 
   * untar and test it
