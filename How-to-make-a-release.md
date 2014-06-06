@@ -56,7 +56,12 @@
 
 * Checkout the release tag from the scikit-learn git repo and run:
 
+      c:\Python27\Scripts\pip install wheel
       c:\Python27\python setup.py build --compiler=msvc bdist_wininst bdist_wheel
+
+      c:\Python34\Scripts\pip install wheel
       c:\Python34\python setup.py build --compiler=msvc bdist_wininst bdist_wheel
+
+* Test the packages (ideally on another windows machine) by installing each of package and running `nosetests --exe sklearn`
 
 * Upload the resulting packages generated in the `dist` folder to PyPI and sourceforge.
