@@ -14,12 +14,9 @@ For this sprint, we will try to find money to pay for people's trip. We thus nee
 Location
 --------
 
-The sprint will take place at Telecom ParisTech http://www.telecom-paristech.fr
-located::
+The sprint will take place at Criteo head quarters located::
 
-   46 Rue Barrault, 75013 Paris, France
-
-Google Maps link : http://goo.gl/maps/k6QPL
+   32 Rue Blanche, 75009 Paris, France
 
 People & Funding
 ----------------
