@@ -30,6 +30,7 @@ People & Funding
 - Arnaud Joly (no funding needed, accommodation needed)
 - Andreas Mueller (no funding needed, accommodation needed)
 - Kyle Kastner (no funding needed, no accomodation needed)
+- Danny Sullivan (no funding needed, no accomodation needed)
 
 Topics
 -------
