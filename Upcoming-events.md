@@ -31,6 +31,7 @@ People & Funding
 - Andreas Mueller (no funding needed, accommodation needed)
 - Kyle Kastner (no funding needed, no accomodation needed)
 - Danny Sullivan (no funding needed, no accomodation needed)
+- Loïc Estève (no funding needed, no accomodation needed)
 
 Topics
 -------
