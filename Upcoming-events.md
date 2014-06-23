@@ -32,6 +32,8 @@ People & Funding
 - Kyle Kastner (no funding needed, no accomodation needed)
 - Danny Sullivan (no funding needed, no accomodation needed)
 - Loïc Estève (no funding needed, no accomodation needed)
+- Manoj Kumar (no funding needed, no accomodation needed)
+
 
 Topics
 -------
