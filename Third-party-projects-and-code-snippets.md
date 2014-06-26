@@ -12,7 +12,6 @@ This page references projects and code snippets (gists) which are compatible wit
 * [HMMLearn] (https://github.com/hmmlearn/hmmlearn) Hidden Markov Models
 * [sklearn-compiledtrees](https://github.com/ajtulloch/sklearn-compiledtrees/) generate a C++ implementation of the predict function for decision trees (and ensembles) trained by sklearn. Useful for latency-sensitive production environments.
 * [glm-sklearn](https://github.com/jcrudy/glm-sklearn) scikit-learn compatible wrapper around the GLM module in statsmodel.
-* [scikit-protopy](https://github.com/dvro/scikit-protopy) scikit-learn compatible prototype selection and generation, instance reduction, algorithms.
 
 #### Application-specific projects
 
