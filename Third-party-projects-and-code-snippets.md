@@ -12,7 +12,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [HMMLearn] (https://github.com/hmmlearn/hmmlearn) Hidden Markov Models
 * [sklearn-compiledtrees](https://github.com/ajtulloch/sklearn-compiledtrees/) generate a C++ implementation of the predict function for decision trees (and ensembles) trained by sklearn. Useful for latency-sensitive production environments.
 * [glm-sklearn](https://github.com/jcrudy/glm-sklearn) scikit-learn compatible wrapper around the GLM module in statsmodel.
-* [scikit-protopy](https://github.com/dvro/scikit-protopy) scikit-learn compatible prototype selection and generation algorithms.
+* [Fast svmlight / libsvm file loader](https://github.com/mblondel/svmlight-loader)
 
 #### Application-specific projects
 
@@ -24,7 +24,6 @@ This page references projects and code snippets (gists) which are compatible wit
 * [Non-Negative Garotte](https://gist.github.com/2351057)
 * [Kernel SGD](https://gist.github.com/2573392)
 * [Fuzzy K-means and K-medians](https://gist.github.com/1451300)
-* [Fast svmlight / libsvm file loader](https://github.com/mblondel/svmlight-loader)
 * [Kernel k-means](https://gist.github.com/mblondel/6230787)
 * [Non-negative Least-Squares](https://gist.github.com/mblondel/4421380)
 * [Sparse Filtering](https://github.com/jmetzen/sparse-filtering) Unsupervised feature learning based on sparse-filtering
@@ -36,3 +35,4 @@ Code snippets that do not follow the fit / predict / transform API.
 
 * [Adaptive Lasso](https://gist.github.com/1610922) (no class provided)
 * Generating data with [non-parametric Gaussian mixture models](https://gist.github.com/2011426). Useful if you need "random" data that should have non-trivial structure.
+* [scikit-protopy](https://github.com/dvro/scikit-protopy) scikit-learn compatible prototype selection and generation algorithms.
