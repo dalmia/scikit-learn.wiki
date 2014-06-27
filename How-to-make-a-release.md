@@ -48,6 +48,13 @@
 
 ## Building Windows binary packages
 
+Here are the steps to build scikit-learn packages under Windows. The first steps of this list are automated in the [continuous_integration//windows/windows_testing_downloader.ps1](https://github.com/scikit-learn/scikit-learn/blob/master/continuous_integration/windows/windows_testing_downloader.ps1) powershell helper script.
+
+You should be able to download and run this script with the following one-liner to copy and paste in a console as Administrator:
+
+    powershell.exe -ExecutionPolicy unrestricted "iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/scikit-learn/scikit-learn/master/continuous_integration/windows/windows_testing_downloader.ps1'))"
+
+
 * Install the latest official version of Python from http://python.org both for Python 2 and Python 3
 
 * Install pip for Python 2 (Python 3.4+ comes with pip by default): download the [get-pip.py](https://bootstrap.pypa.io/get-pip.py) script and run:
