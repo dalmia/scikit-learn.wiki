@@ -29,11 +29,11 @@ People & Funding
 - Adrien Guillo (no funding needed, no accommodation needed)
 - Arnaud Joly (no funding needed, accommodation needed)
 - Andreas Mueller (no funding needed, accommodation needed)
-- Kyle Kastner (no funding needed, no accomodation needed)
-- Danny Sullivan (no funding needed, no accomodation needed)
-- Loïc Estève (no funding needed, no accomodation needed)
-- Manoj Kumar (no funding needed, no accomodation needed)
-
+- Kyle Kastner (no funding needed, no accommodation needed)
+- Danny Sullivan (no funding needed, no accommodation needed)
+- Loïc Estève (no funding needed, no accommodation needed)
+- Manoj Kumar (no funding needed, no accommodation needed)
+- Gabriel Synnaeve (no funding needed, no accommodation needed)
 
 Topics
 -------
