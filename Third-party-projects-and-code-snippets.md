@@ -13,7 +13,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [sklearn-compiledtrees](https://github.com/ajtulloch/sklearn-compiledtrees/) generate a C++ implementation of the predict function for decision trees (and ensembles) trained by sklearn. Useful for latency-sensitive production environments.
 * [glm-sklearn](https://github.com/jcrudy/glm-sklearn) scikit-learn compatible wrapper around the GLM module in statsmodel.
 * [Fast svmlight / libsvm file loader](https://github.com/mblondel/svmlight-loader)
-* [pyensemble] An implementation of Caruana et al's Ensemble Selection algorithm in Python, based on scikit-learn
+* [pyensemble](https://github.com/dclambert/pyensemble) An implementation of Caruana et al's Ensemble Selection algorithm in Python, based on scikit-learn
 
 
 #### Application-specific projects
