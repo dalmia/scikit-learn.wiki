@@ -14,7 +14,11 @@ For this sprint, we will try to find money to pay for people's trip. We thus nee
 Location
 --------
 
-The sprint will take place at Criteo head quarters located::
+Monday 14: La Paillasse
+
+Tuesday 15 : Grace Hopper room at INRIA Saclay, (Bat. Turing)
+
+The other days, the sprint will take place at Criteo head quarters located::
 
    32 Rue Blanche, 75009 Paris, France
 
