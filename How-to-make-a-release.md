@@ -91,5 +91,6 @@ or
 
     /Library/Frameworks/Python.framework/Versions/3.4/bin/python3.4
 
-It is important to use the official python.org dmg package for Python to be able to build 'fat' wheel packages (32 and 64bit combined) with the `10_6_intel` platform tag that is compatible with all recent OSX versions (that is after 10.6). For more info on platform tags under OSX, see the [Spinning wheels wiki page](https://github.com/MacPython/wiki/wiki/Spinning-wheels) of the MacPython project.
+It is important to use the official python.org dmg package for Python to be able to build 'fat' wheel packages (32 and 64bit combined) with the `macosx_10_6_intel` platform tag that is compatible with all recent OSX versions (that is after 10.6). For more info on platform tags under OSX, see the [Spinning wheels wiki page](https://github.com/MacPython/wiki/wiki/Spinning-wheels) of the MacPython project.
 
+Before uploading to PyPI, rename the generated wheel files to replace the `macosx_10_6_intel` platform tag by `macosx_10_6_intel.macosx_10_9_intel.macosx_10_9_x86_64` so that people who installed Python from macports, brew or built it from source can still install those wheels with `pip install scikit-learn`.
