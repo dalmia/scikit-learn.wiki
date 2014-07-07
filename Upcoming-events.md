@@ -39,6 +39,7 @@ People & Funding
 - Manoj Kumar (no funding needed, no accommodation needed)
 - Gabriel Synnaeve (no funding needed, no accommodation needed)
 - Vlad Niculae (no funding needed, no accommodation needed)
+- Michael Eickenberg (no funding needed, no accommodation needed)
 
 Topics
 -------
