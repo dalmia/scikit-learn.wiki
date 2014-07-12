@@ -2,7 +2,7 @@
 Sprint planning
 ================
 
-Sprint - Paris - 15th-20th of July 2014
+Sprint - Paris - 14th-20th of July 2014
 =======================================
 
 This will be a week-long sprint. It will be a great moment of fun and productivity as we are going to try to gather all the core developers (non core developers with a high motivation are more than welcome) in the fantastic city of Paris.
