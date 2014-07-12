@@ -41,6 +41,7 @@ People & Funding
 - Vlad Niculae (no funding needed, no accommodation needed)
 - Michael Eickenberg (no funding needed, no accommodation needed)
 - Roland Thiolliere (no funding needed, no accommodation needed)
+- Balazs Kegl (no funding needed, no accommodation needed)
 
 Topics
 -------
