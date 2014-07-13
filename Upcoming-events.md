@@ -14,7 +14,7 @@ For this sprint, we will try to find money to pay for people's trip. We thus nee
 Location
 --------
 
-Monday 14: La Paillasse
+Monday 14: La Paillasse, 226 rue Saint Denis 75002 Paris, http://lapaillasse.org
 
 Tuesday 15 : Grace Hopper room at INRIA Saclay, (Bat. Turing)
 
