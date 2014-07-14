@@ -16,7 +16,7 @@ Location
 
 Monday 14: La Paillasse, 226 rue Saint Denis 75002 Paris, http://lapaillasse.org
 
-Tuesday 15 : Grace Hopper room at INRIA Saclay, (Bat. Turing)
+Tuesday 15 : Grace Hopper room at [INRIA Saclay](http://www.inria.fr/en/centre/saclay/overview/practical-info/how-to-reach-the-centre), (Bat. Alan Turing)
 
 The other days, the sprint will take place at Criteo head quarters located::
 
