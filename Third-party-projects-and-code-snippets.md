@@ -30,6 +30,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [Non-negative Least-Squares](https://gist.github.com/mblondel/4421380)
 * [Sparse Filtering](https://github.com/jmetzen/sparse-filtering) Unsupervised feature learning based on sparse-filtering
 * [Non-negative Matrix Factorization for I-divergence](https://gist.github.com/omangin/8801846)
+* [K-means + RBF transformation](https://gist.github.com/larsmans/5996074), inspired by [The secret of the big guys](http://fastml.com/the-secret-of-the-big-guys/)
 
 ### Other
 
