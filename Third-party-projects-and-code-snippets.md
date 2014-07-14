@@ -18,6 +18,7 @@ This page references projects and code snippets (gists) which are compatible wit
 
 #### Application-specific projects
 
+* [astroML](http://www.astroml.org/) data mining for astronomy
 * [nilearn] (http://nilearn.github.io/) NeuroImaging with scikit-learn
 
 ### Gists
