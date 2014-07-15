@@ -14,7 +14,6 @@ This page references projects and code snippets (gists) which are compatible wit
 * [glm-sklearn](https://github.com/jcrudy/glm-sklearn) scikit-learn compatible wrapper around the GLM module in statsmodel.
 * [Fast svmlight / libsvm file loader](https://github.com/mblondel/svmlight-loader)
 * [pyensemble](https://github.com/dclambert/pyensemble) An implementation of Caruana et al's Ensemble Selection algorithm in Python, based on scikit-learn
-* [seqlearn](https://larsmans.github.io/seqlearn/): sequence classification library (HMMs, structured perceptron)
 
 
 #### Application-specific projects
