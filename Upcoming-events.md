@@ -22,7 +22,7 @@ The other days, the sprint will take place at Criteo head quarters located::
 
    32 Rue Blanche, 75009 Paris, France
 
-Saturday 19 and Sunday 20 at Tinyclues office located::
+Saturday 19 and Sunday 20 at tinyclues office located::
 
    15, rue du Caire, 75002 Paris, France
 
