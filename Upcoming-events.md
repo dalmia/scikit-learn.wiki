@@ -48,6 +48,7 @@ People & Funding
 - Michael Eickenberg (no funding needed, no accommodation needed)
 - Roland Thiolliere (no funding needed, no accommodation needed)
 - Balazs Kegl (no funding needed, no accommodation needed)
+- Amir Sani (no funding needed, no accommodation needed)
 
 Topics
 -------
