@@ -16,3 +16,7 @@ git push upstream master
 Check out pull requests to your local repo
 ==========================================
 https://gist.github.com/3342247
+
+Find & replace in the whole repo
+=================================
+git grep -l 'original' | xargs sed -i '' 's/original/new/g'
