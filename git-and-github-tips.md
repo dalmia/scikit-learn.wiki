@@ -19,4 +19,4 @@ https://gist.github.com/3342247
 
 Find & replace in the whole repo
 =================================
-git grep -l 'original' | xargs sed -i '' 's/original/new/g'
+git ls-files | xargs sed -i -e 's/old-method-name/new-method-name/g'
