@@ -13,6 +13,25 @@ git merge feature_branch  # will not create a merge commit!
 git push upstream master
 ```
 
+How to fix messed history
+=========================
+
+Sometimes whenever one perform a rebase, the history is messed on the
+github pull request and includes many unrelated commits.
+The following procedure should allow to clean the history and keep only
+the relevant commits.
+
+```
+git checkout master
+git fetch upstream
+git rebase upstream/master
+git checkout new-branch
+git rebase master
+git log # Check that it has worked as expected
+git push -f 
+```
+```
+
 Check out pull requests to your local repo
 ==========================================
 https://gist.github.com/3342247
