@@ -30,7 +30,6 @@ git rebase master
 git log # Check that it has worked as expected
 git push -f 
 ```
-```
 
 Check out pull requests to your local repo
 ==========================================
