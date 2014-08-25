@@ -13,6 +13,8 @@ We will be holding a sprint at Euroscipy in Cambridge, on August 31st. Venue: ht
 
 * Olivier Grisel: bug fixing, merging GSOC-related work
 
+* Federico Vaggi: general help.  Tests for better Pandas integration?
+
 **Suggested tasks**
 
 * The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labelled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
