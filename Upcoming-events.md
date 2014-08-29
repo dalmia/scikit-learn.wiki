@@ -18,6 +18,7 @@ We will be holding a sprint at Euroscipy in Cambridge, on August 31st. Venue: ht
 * Max Linke: general help
 
 * Camilla Montonen : general help (+methods for calculating ROC AUC confidence intervals?)
+
 **Suggested tasks**
 
 * The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labelled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
