@@ -16,6 +16,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [pyensemble](https://github.com/dclambert/pyensemble) An implementation of Caruana et al's Ensemble Selection algorithm in Python, based on scikit-learn
 * [seqlearn](https://larsmans.github.io/seqlearn/): sequence classification library (HMMs, structured perceptron)
 * [lda](https://pypi.python.org/pypi/lda): fast implementation of Latent Dirichlet Allocation in Cython ([github](https://github.com/ariddell/lda/))
+* [random-output-trees](https://github.com/arjoly/random-output-trees) Multi-output trees on randomised output space
 
 
 #### Application-specific projects
