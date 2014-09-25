@@ -17,6 +17,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [seqlearn](https://larsmans.github.io/seqlearn/): sequence classification library (HMMs, structured perceptron)
 * [lda](https://pypi.python.org/pypi/lda): fast implementation of Latent Dirichlet Allocation in Cython ([github](https://github.com/ariddell/lda/))
 * [random-output-trees](https://github.com/arjoly/random-output-trees) Multi-output random forest on randomised output space
+* [nolearn](https://github.com/dnouri/nolearn) scikit-learn compatible wrappers for neural net libraries, and other utilities.
 
 
 #### Application-specific projects
