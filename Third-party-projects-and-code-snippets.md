@@ -19,6 +19,8 @@ This page references projects and code snippets (gists) which are compatible wit
 * [random-output-trees](https://github.com/arjoly/random-output-trees) Multi-output random forest on randomised output space
 * [nolearn](https://github.com/dnouri/nolearn) scikit-learn compatible wrappers for neural net libraries, and other utilities.
 * [sklearn-theano](https://github.com/sklearn-theano/sklearn-theano) Scikit-learn compatible tools using theano
+* [Sparse Filtering](https://github.com/jmetzen/sparse-filtering) Unsupervised feature learning based on sparse-filtering
+* [Kernel Regression](https://github.com/jmetzen/kernel_regression) Implementation of Nadaraya-Watson kernel regression with automatic bandwidth selection
 
 #### Application-specific projects
 
@@ -33,8 +35,6 @@ This page references projects and code snippets (gists) which are compatible wit
 * [Fuzzy K-means and K-medians](https://gist.github.com/1451300)
 * [Kernel k-means](https://gist.github.com/mblondel/6230787)
 * [Non-negative Least-Squares](https://gist.github.com/mblondel/4421380)
-* [Sparse Filtering](https://github.com/jmetzen/sparse-filtering) Unsupervised feature learning based on sparse-filtering
-* [Kernel Regression](https://github.com/jmetzen/kernel_regression) Implementation of Nadaraya-Watson kernel regression with automatic bandwidth selection
 * [Non-negative Matrix Factorization for I-divergence](https://gist.github.com/omangin/8801846)
 * [K-means + RBF transformation](https://gist.github.com/larsmans/5996074), inspired by [The secret of the big guys](http://fastml.com/the-secret-of-the-big-guys/)
 
