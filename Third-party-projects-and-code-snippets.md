@@ -37,6 +37,8 @@ This page references projects and code snippets (gists) which are compatible wit
 * [Non-negative Least-Squares](https://gist.github.com/mblondel/4421380)
 * [Non-negative Matrix Factorization for I-divergence](https://gist.github.com/omangin/8801846)
 * [K-means + RBF transformation](https://gist.github.com/larsmans/5996074), inspired by [The secret of the big guys](http://fastml.com/the-secret-of-the-big-guys/)
+* [Multiclass SVMs](https://gist.github.com/mblondel/97cffbea574a5890f0d7)
+* [Coordinate descent solver for NMF](https://gist.github.com/mblondel/09648344984565f9477a) (designed for sparse data without missing values)
 
 ### Other
 
