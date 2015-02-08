@@ -3,8 +3,8 @@
 TODO
 ====
 
-- [] Add sections ( H2 ) and pages ( H1 )
-- [] Fill up this todo :P
+-[] Add sections ( H2 ) and pages ( H1 )
+-[] Fill up this todo :P
 
 
 Contributing code
