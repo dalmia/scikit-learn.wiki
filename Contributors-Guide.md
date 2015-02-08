@@ -89,11 +89,11 @@ TODO
         * Link to Git, Github and Pull Requests section.
 
 * `pr_issues.rst`
-   List all the common issues encountered with a link to the example discussion and supporting reference.
-        * Common PEP8 issues.
-        * Common unused / forgotten imports and other flake8 issues
-        * Conformity to Numpy doc
-        * Sphinx misalignment
+  List all the common issues encountered with a link to the example discussion and supporting reference.
+    * Common PEP8 issues.
+    * Common unused / forgotten imports and other flake8 issues
+    * Conformity to Numpy doc
+    * Sphinx misalignment
          
 
 # Old pages for reference
