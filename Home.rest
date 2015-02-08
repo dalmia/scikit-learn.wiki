@@ -9,6 +9,8 @@ Welcome to the scikit-learn wiki
 Developer documentation
 -----------------------
 
+[[Contributors Guide]]
+
 [[How to write docs]]
 
 [[git and github tips]]
