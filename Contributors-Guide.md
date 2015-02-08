@@ -3,9 +3,102 @@
 TODO
 ====
 
--[] Add sections ( H2 ) and pages ( H1 )
--[] Fill up this todo :P
+* Add sections and pages to be included as a part of the new contributors guide - []
+* Fill up this todo :P - []
 
+
+## Pages and Sections
+
+* `index.rst`
+    * Section links
+    * Brief overview of the development workflow.
+    * Scope of scikit learn
+    * Ways to contribute
+        * Submitting a bug report
+        * Fixing minor issues
+        * Continuing the work from a dormant pull request ( A little on why this is more important )
+        * Contributing new features ( Staying within scope - Suggest using mailing list / gitter for support )
+        * Performance improvements and other enhancements. ( Talk about backing up the PR with bench and link to utilities.rst and performance.rst )
+        * Documentation fixes and contributions
+        * Adding examples
+        * Adding more tests and improving consistency
+        * Helping review pull requests
+        * Spreading the word ( not sure if this should come here )
+
+    * Code formatting
+        * PEP8 Guidelines
+        * Setting up flake8 hooks for easy debugging of code formatting issues.
+
+    * Documentation guidelines
+        * Docstring conventions - PEP257
+        * Clean readable docstring, that is scientifically accurate and yet simple to read.
+        * Adding references to established literature is recommended
+        * Examples in docstring
+        * doc directory structure and how to add / edit new modules etc.
+        * Adding narrative documentation.
+        * Adding a new example to the  examples directory.
+        * Testing the output of sphinx
+            * Use git to temporarily remove other examples to speed up building of a new example page
+            * How to make sure sphinx / nose python version is same as expected
+
+    * How to contribute
+        * Git, Github and Pull Requests.
+            * Creating branches
+            * Meaningful title
+            * Title tags
+            * Commit tags
+            * Referencing issues - closing issues via PR
+            * Rebasing after changes to master
+        * Emphasis on clean readable code consistent with API
+            * Link to code formatting section / Documentation guidelines section.
+            * Code readability - clarity in the implementation of algorithm
+            * Preference to code readability over *minor* perf upgrades.
+        * Testing and Travis
+            * Importance of tests
+            * Tests directory
+            * Regression testing
+            * Non regression testing
+            * Add note on how nosetests can selectively run a particular test ( helpful in speeding up the dev cycle )
+
+        * API design.
+            * Mixins
+            * fit / predict / transform / decision_function structures - return self - reset fit
+            * Not to initiate `_vars` in `__init__`
+            * Moving data dependent parameters to `__init__`
+            **FIXME** There definitely must be a lot more! Please add!
+
+        * Speed optimizations
+            * Numpy and vectorized operations
+            * Matrix operations - ( Provide link to performance sections which contains link to performance.rst )
+            * Resorting to C / C++ / Cython ( When, why, how )
+            * Benchmarking and tools.
+
+    * Things to check before a PR. ( With each item anchored for easy referenceability )
+      Brief bulleted one liners with links to relevant section ( Max 10 items )
+        * API guidelines
+        * Relevance to scikit learn
+        * Clean code - PEP8, PEP257, Docstring - numpy doc - examples - references
+        * Add and ensure tests pass.
+        * Add narrative documentation if necessary.
+        * Adding examples if possible.
+
+    * Code reviews
+        * Basic flow - inline comments
+        * Pinging concerned devs
+        * A little bit more about rebasing and squashing after making suggested changes.
+        * Link to Git, Github and Pull Requests section.
+
+* `pr_issues.rst`
+   List all the common issues encountered with a link to the example discussion and supporting reference.
+        * Common PEP8 issues.
+        * Common unused / forgotten imports and other flake8 issues
+        * Conformity to Numpy doc
+        * Sphinx misalignment
+         
+
+# Old pages for reference
+
+### To be moved to a separate wiki page, once the work on the above checklist is started.
 
 Contributing code
 =================
