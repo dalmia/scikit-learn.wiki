@@ -35,6 +35,8 @@ Working notes on implementation issues
 Google summer of code (GSOC)
 -------------------------------
 
+[[Google summer of code (GSOC) 2015]]
+
 [[Google summer of code (GSOC) 2014]]
 
 [[A list of topics for a Google summer of code (GSOC) 2013]]
