@@ -92,7 +92,7 @@ References:
 
 ## Improve GMM
 
-Possible mentors: Gael Varoquaux, Vlad Niculae
+Possible mentors: Gael Varoquaux, Vlad Niculae, Andreas Mueller
 
 Possible candidate: ???
 
@@ -109,4 +109,4 @@ Possible mentors
 
 Here are people that have said that they might be available for mentoring:
 
-Gaël Varoquaux, Vlad Niculae, Olivier Grisel, Jason Rudy, Robert Layton, Alexandre Gramfort, Arnaud Joly, Jaidev Deshpande (neural net related stuff).
+Gaël Varoquaux, Vlad Niculae, Olivier Grisel, Andreas Mueller, Jason Rudy, Robert Layton, Alexandre Gramfort, Arnaud Joly, Jaidev Deshpande (neural net related stuff).
