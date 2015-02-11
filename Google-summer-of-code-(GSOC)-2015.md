@@ -75,21 +75,6 @@ Application: Build a scalable recommender system example, e.g. on the [movielens
 TODO: find references in the literature.
 [Matrix Factorization Jungle](https://sites.google.com/site/igorcarron2/matrixfactorizations)
 
-## Generalized Additive Models 
-
-Possible mentor: Paolo Losi, Alex Gramfort, (others?)
-
-Goal: Implement one of the state of art methods for Generalized Additive Models
-Sparse Version of it is SpAM
-
-References:
-
-- arxiv.org/pdf/0711.4555
-- http://code.google.com/p/google-summer-of-code-2011-r/downloads/detail?name=Juemin_Yang.tar.gz
-- http://en.wikipedia.org/wiki/Generalized_additive_model
-- http://arxiv.org/abs/0806.4115
-- http://www.stats.ox.ac.uk/~meinshau/liso.pdf
-
 ## Improve GMM
 
 Possible mentors: Gael Varoquaux, Vlad Niculae, Andreas Mueller
@@ -103,6 +88,34 @@ http://las.ethz.ch/files/feldman11scalable-long.pdf
 http://videolectures.net/nips2011_faulkner_coresets/
 
 Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
+
+## Generalized Additive Models ( GAMs )
+
+**Possible mentor:** Paolo Losi, Alex Gramfort, (others?)
+
+**Possible candidate:** [ragv](http://www.github.com/ragv)
+
+**Goal:** Add the `additive` ( or `additive_model` ) directory and implement a few additive models.
+- [ ] Help finishing up [the PR](http://github.com/scikit-learn/scikit-learn/pulls/2285) by [jcrudy](http://www.github.com/jcrudy) on including [pyearth](https://github.com/jcrudy/py-earth) into scikit
+- [ ] Add Generalized Additive Model ( GAM )
+- [ ] Add SpAM ( Sparse Additive Model )
+- [ ] Add GAMLSS ( GAM for Location Scale and Shape )
+- [ ] Add LISO ( LASSO ISOtone for High Dimensional Additive Isotonic Regression)
+
+**References:**
+
+* GAM ( Generalized Additive Model )
+    * [Tribshirani 86, 1335 Citations](web.stanford.edu/~hastie/Papers/gam.pdf) - [CRAN gam](http://cran.r-project.org/web/packages/gam/index.html) - [CRAN mgcv](http://cran.r-project.org/web/packages/mgcv/index.html) - [CRAN bam](https://stat.ethz.ch/R-manual/R-patched/library/mgcv/html/bam.html) - [CRAN vgam](http://cran.r-project.org/web/packages/VGAM/index.html) - [Wikipedia](http://en.wikipedia.org/wiki/Generalized_additive_model)
+* MARS ( Multivariate Adaptive Regression Splines ) : 
+    * [Friedman 91, 4568 Citations](http://www.jstor.org/stable/10.2307/2241837) - [CRAN R Package](http://cran.r-project.org/web/packages/earth/index.html)
+* SpAM  
+    * [NIPS - Han Liu, Pradeep Ravikumar et al - 07, 238 Citations](http://repository.cmu.edu/cgi/viewcontent.cgi?article=2030&context=compsci) - [JMLR Zhao 12](jmlr.csail.mit.edu/proceedings/papers/v22/zhao12/zhao12.pdf) - [Yahoo AAAI 15](http://labs.yahoo.com/publication/causal-inference-via-sparse-additive-models-with-application-to-online-advertising/) - [CRAN R Package (SAM) Released 2014](http://rpackages.ianhowson.com/cran/SAM/)
+* GAMLSS ( GAM for Location Scale and Shape )
+    * [Rigby, Stasinopoulos 05 - 500 odd Citations](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9876.2005.00510.x/pdf) - [Stasinopoulos 07 - Journal Article, 298 citations](http://www.jstatsoft.org/v23/i07/paper) - [CRAN GAMLSS 2014](http://cran.r-project.org/web/packages/gamlss/index.html)
+* LISO ( Lasso ISOtone for High Dimensional Additive Isotonic Regression)
+    * [Paper](http://arxiv.org/abs/1006.2940) - [CRAN R Package](http://cran.r-project.org/web/packages/liso/index.html)
+* [High Dimensional Additive Modelling - Lucas et al.](http://arxiv.org/abs/0806.4115)
+* [SpAM implemented by Juemin Yang, in R, as a GSoC 2011 project](http://code.google.com/p/google-summer-of-code-2011-r/downloads/detail?name=Juemin_Yang.tar.gz)
 
 Possible mentors
 =====================
