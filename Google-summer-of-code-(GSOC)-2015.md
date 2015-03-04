@@ -93,7 +93,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 **Possible mentor:** Paolo Losi, Alex Gramfort, (others?)
 
-**Possible candidate:** [ragv](http://www.github.com/ragv)
+**Possible candidate:**
 
 **Goal:** Add the `additive` ( or `additive_model` ) directory and implement a few additive models.
 - [ ] Help finishing up [the PR](http://github.com/scikit-learn/scikit-learn/pulls/2285) by [jcrudy](http://www.github.com/jcrudy) on including [pyearth](https://github.com/jcrudy/py-earth) into scikit
