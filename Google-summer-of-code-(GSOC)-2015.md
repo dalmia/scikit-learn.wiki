@@ -77,11 +77,12 @@ TODO: find references in the literature.
 
 ## Improve GMM
 
-Possible mentors: Gael Varoquaux, Vlad Niculae, Andreas Mueller
+Possible mentors: Andreas Mueller, Gael Varoquaux, Vlad Niculae
 
-Possible candidate: ???
+Possible candidate:
 
 * Refurbish the current GMM code to put it to the scikit's standards
+* Reimplement VBGMM and DPGMM
 * Implement a core-set strategy for GMM
 
 http://las.ethz.ch/files/feldman11scalable-long.pdf
@@ -119,9 +120,9 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 ## Metric learning
 
-**Possible mentor:** ???
+**Possible mentor:**
 
-**Possible candidate:** Barmaley-exe, ???
+**Possible candidate:** Barmaley-exe
 
 **Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with KNNs and as transformers. Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
 
