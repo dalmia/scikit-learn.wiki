@@ -116,11 +116,45 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 **Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with KNNs and as transformers. Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
 
 
+## Improve the cross-decomposition module
+
+**Possible mentor:**
+
+**Possible candidate:**
+
+**Goal:** Improve documentation, stability and performance of the cross-decomposition module.
+Currently, the PLS and CCA modules have very rudimentary documentation, and don't clearly explain their usage. They also fail many of the common test for numeric stability and API reasons.
+The goal of the project is
+* to improve documentation and provide better usage examples
+* make the relation to other scikit-learn estimators clear
+* Improve API compatibility
+* Fix numeric and runtime issues
+
+
+## Global optimization based Hyperparameter optimization
+
+**Possible mentor:** Andreas Mueller
+
+**Possible clandidate:**
+
+**Goal:** The goal of this project is to implement a hyper-parameter optimization strategy based on global optimization, as alternatives to GridSearchCV and RandomizedSearchCV.
+Two interesting approaches are SMAC using Random forests and Spearming, using Gaussian Processes.
+Both approaches build a model of the expected accuracy for a given parameter setting and trade off expected improvements vs uncertainty in the method, to intelligently search the space of hyperparameters.
+
+Not that use of the GP is dependent on #4270.
+
+**References:**
+
+* SMAC http://www.cs.ubc.ca/labs/beta/Projects/SMAC/
+* spearmint https://github.com/JasperSnoek/spearmint
+* Hyperopt http://jaberg.github.io/hyperopt/
+
+
 ## Multiple metric support for cross-validation and gridsearches
 
 **Possible mentor:** Andreas Mueller
 
-**Possible candidate: **
+**Possible candidate:**
 
 **Goal:** Allow the simultaneous evaluation of multiple metric functions (like accuracy, AUC, recall) with a single run on cross-validation or Grid Search.
 
@@ -130,9 +164,9 @@ See #1850 and #2759.
 
 ## Cross-validation and Meta-Estimators for semi-supervised learning
 
-** Possible mentor: **
+**Possible mentor:**
 
-** Possible candidate: **
+**Possible candidate:**
 
 **Goal:** Improve support for semi-supervised learning, implement a meta-estimator for self-taught learning.
 
