@@ -131,4 +131,4 @@ Possible mentors
 
 Here are people that have said that they might be available for mentoring:
 
-Gaël Varoquaux, Vlad Niculae, Olivier Grisel, Andreas Mueller, Alexandre Gramfort, Arnaud Joly, Michael Eickenberg.
+Gaël Varoquaux, Vlad Niculae, Olivier Grisel, Andreas Mueller, Alexandre Gramfort, Michael Eickenberg.
