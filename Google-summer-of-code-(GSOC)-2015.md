@@ -81,7 +81,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 ## Generalized Additive Models ( GAMs )
 
-**Possible mentor:** Paolo Losi, Alex Gramfort, (others?)
+**Possible mentor:** Alex Gramfort, Michael Eickenberg (backup)
 
 **Possible candidate:** ragv
 
@@ -118,7 +118,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 ## Improve the cross-decomposition module
 
-**Possible mentor:**
+**Possible mentor:** Michael Eickenberg (backup)
 
 **Possible candidate:**
 
@@ -164,7 +164,7 @@ See #1850 and #2759.
 
 ## Cross-validation and Meta-Estimators for semi-supervised learning
 
-**Possible mentor:**
+**Possible mentor:** Andreas Mueller
 
 **Possible candidate:**
 
