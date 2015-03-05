@@ -62,18 +62,6 @@ Gaël
 
 **Disclaimer**: This list of topics is currently being updated from last year's, and some information (like the names of possible mentors) is not definitive. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) with any questions.
 
-## Online Low Rank Matrix Completion
-
-Possible mentor: Olivier Grisel, Vlad Niculae, Peter Prettenhofer (backup)
-
-Possible candidate:
-
-Goal: Online or Minibatch SGD or similar on a squared l2 reconstruction loss + low rank penalty (nuclear norm) on scipy.sparse matrix: the implicit components of the sparse input representation would be interpreted by the algorithms as missing values rather than zero values.
-
-Application: Build a scalable recommender system example, e.g. on the [movielens dataset](http://www.grouplens.org/node/73).
-
-TODO: find references in the literature.
-[Matrix Factorization Jungle](https://sites.google.com/site/igorcarron2/matrixfactorizations)
 
 ## Improve GMM
 
@@ -81,9 +69,10 @@ Possible mentors: Andreas Mueller, Gael Varoquaux, Vlad Niculae
 
 Possible candidate:
 
-* Refurbish the current GMM code to put it to the scikit's standards
-* Reimplement VBGMM and DPGMM
-* Implement a core-set strategy for GMM
+
+* Reimplement VBGMM and DPGMM based on text-book derivations
+* Refurbish current GMM implementation and testing, clean up the API.
+* Implement a core-set strategy for GMM (optional)
 
 http://las.ethz.ch/files/feldman11scalable-long.pdf
 http://videolectures.net/nips2011_faulkner_coresets/
@@ -94,7 +83,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 **Possible mentor:** Paolo Losi, Alex Gramfort, (others?)
 
-**Possible candidate:**
+**Possible candidate:** ragv
 
 **Goal:** Add the `additive` ( or `additive_model` ) directory and implement a few additive models.
 - [ ] Help finishing up [the PR](http://github.com/scikit-learn/scikit-learn/pulls/2285) by [jcrudy](http://www.github.com/jcrudy) on including [pyearth](https://github.com/jcrudy/py-earth) into scikit
@@ -125,6 +114,31 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 **Possible candidate:** Barmaley-exe
 
 **Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with KNNs and as transformers. Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
+
+
+## Multiple metric support for cross-validation and gridsearches
+
+**Possible mentor:** Andreas Mueller
+
+**Possible candidate: **
+
+**Goal:** Allow the simultaneous evaluation of multiple metric functions (like accuracy, AUC, recall) with a single run on cross-validation or Grid Search.
+
+This project is quite heavy on API design, and will touch many places in scikit-learn.
+See #1850 and #2759.
+
+
+## Cross-validation and Meta-Estimators for semi-supervised learning
+
+** Possible mentor: **
+
+** Possible candidate: **
+
+**Goal:** Improve support for semi-supervised learning, implement a meta-estimator for self-taught learning.
+
+The idea is to make semi-supervised learning easier in scikit-learn, by improving the support in cross-validation. Cross-validation objects need to be aware of which samples are labeled, and which are not, to produce meaningful test errors.
+There are several semi-supervised algorithms that would be good to implement, the easiest being
+a self-taught learning meta-estimator #1243.
 
 Possible mentors
 =====================
