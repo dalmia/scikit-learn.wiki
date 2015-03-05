@@ -117,6 +117,14 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 * [High Dimensional Additive Modelling - Lucas et al.](http://arxiv.org/abs/0806.4115)
 * [SpAM implemented by Juemin Yang, in R, as a GSoC 2011 project](http://code.google.com/p/google-summer-of-code-2011-r/downloads/detail?name=Juemin_Yang.tar.gz)
 
+## Metric learning
+
+**Possible mentor:** ???
+
+**Possible candidate:** Barmaley-exe, ???
+
+**Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with KNNs and as transformers. Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
+
 Possible mentors
 =====================
 
