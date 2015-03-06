@@ -123,7 +123,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 **Possible candidate:**
 
 **Goal:** Improve documentation, stability and performance of the cross-decomposition module.
-Currently, the PLS and CCA modules have very rudimentary documentation, and don't clearly explain their usage. They also fail many of the common test for numeric stability and API reasons.
+Currently, the PLS and CCA modules only work in the `n_samples >= n_features` case, have very rudimentary documentation, and don't clearly explain their usage. They also fail many of the common test for numeric stability and API reasons. The API aspect is highly non trivial to resolve and will require high level reflection upon the scikit-learn API in general and the elaboration of a plan to render it consistent with the transformation of `Y`.
 The goal of the project is
 * to improve documentation and provide better usage examples
 * make the relation to other scikit-learn estimators clear
