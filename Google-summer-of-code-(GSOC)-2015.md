@@ -129,7 +129,7 @@ The goal of the project is
 * make the relation to other scikit-learn estimators clear
 * Improve API compatibility
 * Fix numeric and runtime issues
-
+* Add functionality for the case `n_samples < n_features` (i.e. linear kernel CCA/PLS and general kernel CCA/PLS - in accordance with the development of other kernelized methods such as `KernelRidge` and `GaussianProcessRegressor/Classifier`)
 
 ## Global optimization based Hyperparameter optimization
 
