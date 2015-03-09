@@ -8,9 +8,11 @@
 
   * Run the tests from the last release to see that all deprecations have been taken care of.
 
+  * Make sure that both [travis](https://travis-ci.org/scikit-learn/scikit-learn) and [appveyor](https://ci.appveyor.com/project/sklearn-ci/scikit-learn) tests pass on master
+
   * Tag master with X.X-branching
 
-  * Create a new branch X.X. Next step for both branches separately (once with -git, once without)
+  * Create a new branch X.X. Next step for both branches separately (once for master, once for the release branch)
 
   * Change the version number hardcoded in web page: doc/documentation.rst, and update the news on doc/index.rst
 
@@ -20,9 +22,18 @@
 
     * ``sklearn/__init__.py``
 
-  * check on python 2.6, 2.7, 3k
+  * check on python 2.6, 2.7, 3
 
   * Tag X.X branch as X.X. (use 'git tag -a' to annotate the tag, it make downstream packager's life easier)
+
+  * Trigger the build of the OSX wheel packages by following the instructions of the readme of the [MacPython/scikit-learn-wheels](https://github.com/MacPython/scikit-learn-wheels) repo and check the results on travis at: https://travis-ci.org/MacPython/scikit-learn-wheels
+
+  * Check that [appveyor](https://ci.appveyor.com/project/sklearn-ci/scikit-learn) could successfully build and test the Windows wheel packages for the tagged commit.
+
+  * Fetch the build artifacts of the release:
+
+        pip install wheelhouse-uploader
+        python setup.py fetch_artifacts
 
   * clean the generated docs: `cd doc && make clean` to avoid including all the images generated for the HTML website in the source distribution (otherwise the generate archive is much to big).
 
@@ -36,7 +47,7 @@
 
   * Set the default download to the new release.
 
-  * upload to PyPi with ``python setup.py sdist upload`` (you might need to ``python setup.py register`` first)
+  * Upload both the tarball and the wheel packages to PyPi with ``python setup.py upload_all`` (you might need to ``python setup.py register`` first)
   
   * hide the old version on the PyPi website
 
