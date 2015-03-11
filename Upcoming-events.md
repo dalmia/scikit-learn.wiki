@@ -11,8 +11,7 @@ We will be holding a sprint at Pydata Paris, April 2nd. Venue: TBD (probably Té
 
 * Nelle
 
-Suggested tasks
-----------------
+**Suggested tasks**
 
 The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labelled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
 Welcoming new contributors
