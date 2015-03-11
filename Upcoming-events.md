@@ -10,6 +10,7 @@ We will be holding a sprint at Pydata Paris, April 2nd. Venue: TBD (probably Té
 **People present:** (please also indicate what you would like to work on)
 
 * Nelle
+* Gilles
 
 **Suggested tasks**
 
