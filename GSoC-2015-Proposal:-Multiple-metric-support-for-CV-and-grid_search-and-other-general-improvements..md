@@ -84,7 +84,7 @@ Estimated completion date - April 17th
 This attempts to fix #1850
 
 This involves moving all the modules of `learning_curve`, `cross_validation` and
-`grid_search` into `model_selection` and providing a clean depreacation path.
+`grid_search` into `model_selection` and providing a clean deprecation path.
 
 I am planning to salvage PR #4294, for the same.
 
@@ -110,7 +110,7 @@ Parallelly I would also be working on :
 * Extending `sample_weight` support to all the clusters and hence fix #3998 completely.
   As on March 22nd, the following clusters do not yet have the `sample_weight` support:
   Birch, Hierarchical --> Ward link, Hierarchical --> Average link, Mean shift, 
-  Spectral and Afinity propagation.
+  Spectral and Affinity propagation.
 
 * Finish up, if not already done, the `sample_weight` support to all the metrics -
 (May be finished before itself)
@@ -142,17 +142,17 @@ before it gets merged into scikit-learn.
 
 Refer #3939
 
-Estimated completion date: August 15
+Estimated completion date: July 31
 
-#####7  Forge a self sufficient ML tutorial based on scikit-learn.
+#####7. Forge a self sufficient ML tutorial based on scikit-learn.
 
 There is a growing interest among students and professionals in taking up the study of
-machine learning. This is evident from the huge interst in onlin MOOCs which offer
-ML tutorials. As a newbie friendly machine learnig library, We should revamp our tutorial by framing a
-structured and indepth coverage of all the main concepts. We could use a standard book or an online
-course like Stanford's CS229 as a referece to base our tutorial upon.
+machine learning. This is evident from the huge interest in online MOOCs which offer
+ML tutorials. As a newbie friendly machine learning library, We should revamp our tutorial by framing a
+structured and in depth coverage of all the main concepts. We could use a standard book or an online
+course like Stanford's CS229 as a reference to base our tutorial upon.
 
-I will do this parallely along with the rest of the work devoting 1 or 2 hours per day for this.
+I will do this parallelly along with the rest of the work devoting 1 or 2 hours per day for this.
 
 #####8. Participate in project wide bug fixes/code reviews along the way.
 
@@ -188,7 +188,7 @@ May    1 - Aug   25:     9. Work on #3912 and 1 example per day for #3846.
 #### My availability during GSoC
 
 I will be working full-time on this project, as my undergrad exam gets over by late April.
-I will be able to easily devote atleast 8 x 7 hours per week.
+I will be able to easily devote at least 8 x 7 hours per week.
 
 As long as I am awake I'll be mostly online on gitter / ragvrv@gmail.com and will respond within one day max.
 
