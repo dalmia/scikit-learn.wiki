@@ -83,7 +83,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 **Possible mentor:** Alex Gramfort, Michael Eickenberg (backup)
 
-**Possible candidate:** ragv
+**Possible candidate:**
 
 **Goal:** Add the `additive` ( or `additive_model` ) directory and implement a few additive models.
 - [ ] Help finishing up [the PR](http://github.com/scikit-learn/scikit-learn/pulls/2285) by [jcrudy](http://www.github.com/jcrudy) on including [pyearth](https://github.com/jcrudy/py-earth) into scikit
@@ -154,7 +154,7 @@ Not that use of the GP is dependent on #4270.
 
 **Possible mentor:** Andreas Mueller
 
-**Possible candidate:**
+**Possible candidate:** ragv
 
 **Goal:** Allow the simultaneous evaluation of multiple metric functions (like accuracy, AUC, recall) with a single run on cross-validation or Grid Search.
 
