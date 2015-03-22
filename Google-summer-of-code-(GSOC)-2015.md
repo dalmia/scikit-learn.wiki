@@ -109,7 +109,9 @@ The goal of the project is
 
 **Possible mentor:** Andreas Mueller
 
-**Possible candidate:**
+**Possible candidate:** Christof Angermueller (cangermueller)
+
+**Proposal Link:** https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Global-optimization-based-Hyper-parameter-optimization
 
 **Goal:** The goal of this project is to implement a hyper-parameter optimization strategy based on global optimization, as alternatives to `GridSearchCV` and `RandomizedSearchCV`
 Two interesting approaches are SMAC using Random forests and Spearming, using Gaussian Processes.
@@ -126,9 +128,11 @@ Not that use of the GP is dependent on #4270.
 
 ## Multiple metric support for cross-validation and gridsearches
 
-**Possible mentor:** Andreas Mueller
+**Possible mentor:** Andreas Mueller, Joel Nothman
 
-**Possible candidate:** ragv
+**Possible candidate:** Raghav R V (ragv)
+
+**Proposal Link:** https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Multiple-metric-for-CV-and-gridsearches-and-related-fixes
 
 **Goal:** Allow the simultaneous evaluation of multiple metric functions (like accuracy, AUC, recall) with a single run on cross-validation or Grid Search.
 
@@ -184,4 +188,4 @@ Possible mentors
 
 Here are people that have said that they might be available for mentoring:
 
-Gaël Varoquaux, Vlad Niculae, Olivier Grisel, Andreas Mueller, Alexandre Gramfort, Michael Eickenberg (backup for PLS or additive models).
+Gaël Varoquaux, Vlad Niculae, Olivier Grisel, Andreas Mueller, Alexandre Gramfort, Michael Eickenberg (backup for PLS or additive models), Joel Nothman (for the multiple metric support project).
