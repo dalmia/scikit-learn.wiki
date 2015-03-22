@@ -33,6 +33,18 @@ In this project, I propose to :
 
 **BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default
 
+#### UNIVERSITY INFORMATION: 
+
+**UNIVERSITY NAME:** ANNA UNIVERSITY
+
+**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING
+
+**DEGREE:** BACHELOR OF ENGINEERING
+
+**MAJOR:** ELECTRONICS AND COMMUNICATIONS
+
+**GRADUATION YEAR:** 2015
+
 #### About me
 
 I am Raghav R V, a final year undergrad studying in SVCE under Anna University, India.
@@ -78,7 +90,7 @@ I am planning to salvage PR #4294, for the same.
 
 Estimated completion date - April 20th
 
-####3. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
+#####3. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
 
 This is a major PR requiring a clean design and a lot of discussions. I would like to 
 devote the entire month of May to do this as cleanly as possible.
