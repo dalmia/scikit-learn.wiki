@@ -146,7 +146,7 @@ See #1850 and #2759.
 
 **Possible candidate:** Boyuan Deng (bryandeng)
 
-**Link to proposal:** [proposal](https://docs.google.com/document/d/1f2nfFEBk567QhKd2OJzDNM9t21Glkp0XxFgtbpy8UjI/edit?usp=sharing)
+**Link to proposal:** [proposal](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:--Cross-validation-and-Meta-estimators-for-Semi-supervised-Learning)
 
 **Goal:** Improve support for semi-supervised learning, implement a meta-estimator for self-taught learning.
 
