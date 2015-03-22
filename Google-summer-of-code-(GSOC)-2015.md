@@ -132,7 +132,7 @@ Not that use of the GP is dependent on #4270.
 
 **Possible candidate:** Raghav R V (ragv)
 
-**Proposal Link:** https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Multiple-metric-for-CV-and-gridsearches-and-related-fixes
+**Proposal Link:** https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Multiple-metric-support-for-CV-and-grid_search-and-other-general-improvements.
 
 **Goal:** Allow the simultaneous evaluation of multiple metric functions (like accuracy, AUC, recall) with a single run on cross-validation or Grid Search.
 
