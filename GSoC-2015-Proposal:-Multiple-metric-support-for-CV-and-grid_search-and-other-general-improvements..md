@@ -173,16 +173,24 @@ devote my time in the month of April alone.
 
 #####Main Timeline -
 March 23 - March  31 &
+
 April  9 - April  17:    1. Make CV iterators data independent and provide a clean API w/adequate deprecations.
+
 April 17 - April  20:    2. Group together, cleanup and organize model evaluation and optimization modules.
+
 May    1 - May    31:    3. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
+
 June   1 - July   15:    4. Extend `sample_weight` and `partial_fit` (online learning) support to as many models as possible.
+
 July  15 - July   20:    5. Mallow's Cp for LASSO / LARS
+
 July  20 - July   31:    6. Implement built in abs max scaler, Nesterov's momentum and finish up the Multilayer Perceptron module.
+
 August 1 - August 31:    Finish up any left over work and bring the ML tutorial to a good shape.
 
 #####Auxillary Timeline -
 May    1 - Aug   25:     7. Forge a self sufficient ML tutorial based on scikit-learn.
+
 May    1 - Aug   25:     9. Work on #3912 and 1 example per day for #3846.
 
 #### My availability during GSoC
@@ -194,5 +202,7 @@ As long as I am awake I'll be mostly online on gitter / ragvrv@gmail.com and wil
 
 #### References
 * Nesterov's momentum - 
+
   * http://youtu.be/7HZk7kGk5bU?t=9m59s
+
   * https://github.com/scikit-learn/scikit-learn/pull/www.cs.toronto.edu/~fritz/absps/momentum.pdf
