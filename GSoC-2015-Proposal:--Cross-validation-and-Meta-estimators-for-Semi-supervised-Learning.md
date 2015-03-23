@@ -23,7 +23,8 @@
 **University:** Saarland University (Universität des Saarlandes)
 
 **Major:** Erasmus Mundus LCT (mainly natural language processing, also doing machine learning and information retrieval at Max-Planck Institute for Informatics. And after GSoC I’ll move to another university as arranged by the program.)
-Current Year and Expected Graduation date: Year 1, expected to graduate in latter half of 2016.
+
+**Current Year and Expected Graduation date:** Year 1, expected to graduate in latter half of 2016.
 
 **Degree:** MSc
 
@@ -34,11 +35,11 @@ KDD Cup 2013 - Author-Paper Identification Challenge (Track 1) 6th/554
 ### Abstract
 Though being the de facto statistical machine learning library for Python, scikit-learn’s capabilities on semi-supervised learning are still not fully established.
 
-The goal of this project is to provide new algorithm implementations for the sklearn.semi_supervised subpackage, and enable it to interact smoothly and correctly with other components. We particularly want to support cross validation for semi-supervised learning. 
+The goal of this project is to provide new algorithm implementations for the `sklearn.semi_supervised` subpackage, and enable it to interact smoothly and correctly with other components. We particularly want to support cross validation for semi-supervised learning. 
 
 ### Details
 Cross Validation for Semi-supervised Learning
-Currently the sklearn.cross_validation module is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
+Currently the `sklearn.cross_validation` module is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
 
 We have to modify the current cross validation infrastructure to make it work correctly for semi-supervised algorithms (including newly added ones) and try to maintain backward compatibility (code for cross validation on supervised learning can run without modification).
 
@@ -60,7 +61,7 @@ Week 4, 5 (Jun 15 - Jun 28) : Continue implementation and start writing tests.
 
 Week 6, 7 (Jun 29 - Jul 12) : Do tests and update documentation. The new API should be mergeable now. 
 
-Week 8, 9 (July 13 - Jul 26) : Implementing self-taught learning algorithm and write corresponding documentation.
+Week 8, 9 (July 13 - Jul 26) : Implement self-taught learning algorithm and write corresponding documentation.
 
 Week 10, 11 (July 27 - Aug 9) : Continue implementation and write tests.
 
