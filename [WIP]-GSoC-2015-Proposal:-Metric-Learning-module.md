@@ -37,7 +37,7 @@ I propose to implement several highly recognized and most cited algorithms:
 
 Weeks …, 0: Get a clear understanding of all algorithms, design all of them.
 
-Weeks 1, 2: Add custom distance function to KMeans?
+Weeks 1, 2: Add custom distance function to KMeans and other distance-based (clustering) methods?
 
 Weeks 3, 4: Implement NCA
 
