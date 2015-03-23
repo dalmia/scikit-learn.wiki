@@ -85,7 +85,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 **Possible mentor:**
 
-**Possible candidate:** Barmaley-exe
+**Possible candidate:** Barmaley-exe [proposal](https://github.com/scikit-learn/scikit-learn/wiki/%5BWIP%5D-GSoC-2015-Proposal:-Metric-Learning-module)
 
 **Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with KNNs and as transformers. Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
 
