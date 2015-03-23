@@ -94,7 +94,7 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 **Possible mentor:** Michael Eickenberg (backup)
 
-**Possible candidate:**
+**Possible candidate:** lucapuggio
 
 **Goal:** Improve documentation, stability and performance of the cross-decomposition module.
 Currently, the PLS and CCA modules only work in the `n_samples >= n_features` case, have very rudimentary documentation, and don't clearly explain their usage. They also fail many of the common test for numeric stability and API reasons. The API aspect is highly non trivial to resolve and will require high level reflection upon the scikit-learn API in general and the elaboration of a plan to render it consistent with the transformation of `Y`.
@@ -109,7 +109,7 @@ The goal of the project is
 
 **Possible mentor:** Andreas Mueller
 
-**Possible candidate:** Christof Angermueller (cangermueller)
+**Possible candidate:** Christof Angermueller (cangermueller), Hamzeh Alsalhi
 
 **Proposal Link:** https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Global-optimization-based-Hyper-parameter-optimization
 
