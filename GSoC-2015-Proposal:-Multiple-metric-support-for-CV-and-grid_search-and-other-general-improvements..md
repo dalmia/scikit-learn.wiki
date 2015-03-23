@@ -67,6 +67,24 @@ in the form of minor bug fixes / documentation improvements etc.
 
 I have made bug fixes at quite a few places and hence am quite well versed with our API.
 
+#### My Contributions to scikit-learn (Including only the significant ones)
+
+1. https://github.com/scikit-learn/scikit-learn/pull/3891 - (merged) - Decision function for the OneVsOneClassifier
+2. https://github.com/scikit-learn/scikit-learn/pull/4295 - (merged) - Scaling scores to (-0.5, 0.5) instead of [-0.4, 0.4]
+3. https://github.com/scikit-learn/scikit-learn/pull/4023 - (merged) - Fix docstring/signature mismatch
+4. https://github.com/scikit-learn/scikit-learn/pull/4029 - (merged) - Add NotFittedError class and fix all modules to raise uniform errors when not fitted
+5. https://github.com/scikit-learn/scikit-learn/pull/3907 - (unmerged) - `partial_fit` tests and assert_xmodel helpers;
+6. https://github.com/scikit-learn/scikit-learn/pull/4261 - (merged) - Fix broken `L1` deprecations and svm scale C example
+7. https://github.com/scikit-learn/scikit-learn/pull/4362 - (unmerged) - Make `PyFuncDistance` (cython) picklable.
+8. https://github.com/scikit-learn/scikit-learn/pull/4432 - (unmerged) - docstring --> comments for a cleaner output in nose verbose mode.
+9. https://github.com/scikit-learn/scikit-learn/pull/4226 - (merged) - Handle numerical instability in `ElasticNetCV` and `LassoCV`
+10. https://github.com/scikit-learn/scikit-learn/pull/4076 - (merged) - Add silhouette analysis plot for KMeans
+11. https://github.com/scikit-learn/scikit-learn/pull/4126 - (WIP) - Multilabel Confusion Matrix
+12. https://github.com/scikit-learn/scikit-learn/pull/4115 - (WIP - more tests needed) - `sample_weight` support to MCC.
+13. https://github.com/scikit-learn/scikit-learn/pull/4294 - (WIP - 20%) - Make CV iterators data independent.
+
+Few other minor bug fixes / documentation fixes were not included.
+
 #### Detailed Project Implementation.
 
 #####1. Make CV iterators data independent and provide a clean API w/adequate deprecations.
