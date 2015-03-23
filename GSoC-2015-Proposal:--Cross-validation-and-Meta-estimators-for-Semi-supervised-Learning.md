@@ -14,7 +14,7 @@
 
 **Twitter:** @boyuandeng
 
-**Blog:** boyuandeng-gsoc2015.blogspot.de
+**Blog:** http://boyuandeng-gsoc2015.blogspot.de
 
 **GSoC Blog RSS feed:** http://boyuandeng-gsoc2015.blogspot.com/feeds/posts/default
 
@@ -34,11 +34,11 @@ KDD Cup 2013 - Author-Paper Identification Challenge (Track 1) 6th/554
 ### Abstract
 Though being the de facto statistical machine learning library for Python, scikit-learn’s capabilities on semi-supervised learning are still not fully established.
 
-The goal of this project is to provide new algorithm implementations for the sklearn.semi_supervised submodule, and enable it to interact smoothly and correctly with other submodules. We particularly want to support cross validation for semi-supervised learning. 
+The goal of this project is to provide new algorithm implementations for the sklearn.semi_supervised subpackage, and enable it to interact smoothly and correctly with other components. We particularly want to support cross validation for semi-supervised learning. 
 
 ### Details
 Cross Validation for Semi-supervised Learning
-Currently the sklearn.cross_validation submodule is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
+Currently the sklearn.cross_validation module is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
 
 We have to modify the current cross validation infrastructure to make it work correctly for semi-supervised algorithms (including newly added ones) and try to maintain backward compatibility (code for cross validation on supervised learning can run without modification).
 
@@ -47,7 +47,7 @@ Due to that we are going to modify the API for cross validation, this step shoul
 And if anyone will be doing the “Multiple Metric Support for Cross Validation and Gridsearches” project, then API designs need to be fully discussed with that participant and our mentors.
 
 New Algorithm Implementations for Semi-supervised Learning
-And until now `sklearn.semi_supervised` submodule only provides graph-based label propagation algorithms. It’s nice to add more methods.
+And until now `sklearn.semi_supervised` subpackage only provides graph-based label propagation algorithms. It’s nice to add more methods.
 
 We plan to implement the “self-taught learning” algorithm as specified in [1]. (It’s generally a semi-supervised algorithm because it uses both labeled and unlabeled data, though the authors emphasize that labeled and unlabeled data don’t necessarily share the same distribution and that’s why it’s different from traditional semi-supervised learning.) 
 
