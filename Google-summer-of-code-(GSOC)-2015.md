@@ -183,6 +183,42 @@ a self-taught learning meta-estimator #1243.
 * [SpAM implemented by Juemin Yang, in R, as a GSoC 2011 project](http://code.google.com/p/google-summer-of-code-2011-r/downloads/detail?name=Juemin_Yang.tar.gz)
 
 
+
+
+## Dimensionality reduction and features selection algorithms
+
+I propose to increase the number of dimensionality reduction and features selection algorithms in sklearn. At the moment in sklearn there is nothing that allows to do unsupervised features selection or multioutput features selection. This topics are very important today both for research and industrial applications.
+ Additional info: https://docs.google.com/document/d/1gCHUKsfvii1sUQW-4E4dpbpWkmTPAg6WpLUc... 
+
+
+*Proposed structure of the project:
+
+1)
+The aim of the first part of the project is too improve the current methods available in the sklearn cross decomposition module. In particular we will Improve the documentation and provide better example; make the relation to other scikit-learn estimators clear;  Improve API compatibility Fix numeric and runtime issues.   
+
+2)
+Include new unsupervised decomposition algorithms that are efficient for high dimensional data:
+ a) nipals least square: http://en.wikipedia.org/wiki/Non-linear_iterative_partial_least_squares 
+ b)The algorithm from the paper “Sparse principal component analysis via regularized low rank matrix approximation”
+   
+3)
+Algorithms for unsupervised features selection
+ a) The algorithm from the paper  “Massively parallel feature selection: an approach based on variance preservation”
+ b) The algorithm from the paper  “Unsupervised Feature Selection Using Feature Similarity”
+ c) The algorithm from the paper “Feature Subset Selection and Ranking for Data Dimensionality Reduction”
+
+4)
+Include new multioutput supervised dimensionality reduction technique such as:
+ a) Forward selection regression as described in http://www.stat.ubc.ca/~rollin/teach/643w04/lec/node41.html
+ (this  will be designed ad a general hill climbing algorithm so that it can take various cost functions and so that it can be easily expanded)
+
+ b)Multy task lasso  as in the paper http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.94.951&rep=rep1&type=pdf
+
+ 
+
+
+
+
 Possible mentors
 =====================
 
