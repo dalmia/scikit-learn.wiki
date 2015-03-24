@@ -66,10 +66,11 @@ Once NCA works well, I expect integration phase to be completed. From then on ev
  1. Kernelized ITML
  2. Tests and documentation for Kernel ITML
 
-### August, 24th:
+### August, 17th — August, 24th (1 week):
 * Pencils down.
-* Get everything merged
+* Get everything merged.
 * Submit everything to Google.
+* Rule the Galaxy.
 
 ## Prior contributions
 * https://github.com/scikit-learn/scikit-learn/pull/4390 — merged
