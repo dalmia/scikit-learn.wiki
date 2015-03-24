@@ -161,7 +161,7 @@ a self-taught learning meta-estimator #1243.
 **Possible candidate:**
 
 **Goal:** Add the `additive` ( or `additive_model` ) directory and implement a few additive models.
-- [ ] Help finishing up [the PR](http://github.com/scikit-learn/scikit-learn/pulls/2285) by [jcrudy](http://www.github.com/jcrudy) on including [pyearth](https://github.com/jcrudy/py-earth) into scikit
+- [ ] Help finishing up [the PR](http://github.com/scikit-learn/scikit-learn/pull/2285) by [jcrudy](http://www.github.com/jcrudy) on including [pyearth](https://github.com/jcrudy/py-earth) into scikit
 - [ ] Add Generalized Additive Model ( GAM )
 - [ ] Add SpAM ( Sparse Additive Model )
 - [ ] Add GAMLSS ( GAM for Location Scale and Shape )
