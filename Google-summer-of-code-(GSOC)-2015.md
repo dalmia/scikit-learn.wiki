@@ -69,7 +69,7 @@ Possible mentors: Andreas Mueller, Gael Varoquaux, Vlad Niculae
 
 Possible candidate:  Wei Xue (xuewei4d)
 
-Application Link: https://github.com/xuewei4d/scikit-learn/wiki/GSoC-2015-Proposal:-Improve-GMM
+Application Link: https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Improve-GMM-module
 
 
 * Reimplement VBGMM and DPGMM based on text-book derivations
