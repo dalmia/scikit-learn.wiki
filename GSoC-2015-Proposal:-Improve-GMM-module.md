@@ -2,10 +2,6 @@
 
 **Name** Wei Xue
 
-**Email** xuewei4d@gmail.com
-
-**Telephone** ********
-
 **IRC** WeiXue
 
 **Source control username** Github: xuewei4d
