@@ -83,9 +83,11 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 ## Metric learning
 
-**Possible mentor:**
+**Possible mentor:** 
 
-**Possible candidate:** Barmaley-exe [proposal](https://github.com/scikit-learn/scikit-learn/wiki/%5BWIP%5D-GSoC-2015-Proposal:-Metric-Learning-module)
+**Possible candidate:** Artem Sobolev (Barmaley-exe)
+
+**Proposal:** [Wiki Page Link](https://github.com/scikit-learn/scikit-learn/wiki/%5BWIP%5D-GSoC-2015-Proposal:-Metric-Learning-module)
 
 **Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with KNNs and as transformers. Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
 
@@ -109,7 +111,7 @@ The goal of the project is
 
 **Possible mentor:** Andreas Mueller
 
-**Possible candidate:** Christof Angermueller (cangermueller), Hamzeh Alsalhi
+**Possible candidate:** Christof Angermueller (cangermueller), Hamzeh Alsalhi (hamsal)
 
 **Proposal Link:** https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Global-optimization-based-Hyper-parameter-optimization
 
@@ -128,11 +130,11 @@ Not that use of the GP is dependent on #4270.
 
 ## Multiple metric support for cross-validation and gridsearches
 
-**Possible mentor:** Andreas Mueller, Joel Nothman
+**Possible mentor:** Andreas Mueller, Joel Nothman, Olivier Grisel
 
 **Possible candidate:** Raghav R V (ragv)
 
-**Proposal Link:** https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Multiple-metric-support-for-CV-and-grid_search-and-other-general-improvements.
+**Proposal Link:** [Wiki Page Link](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Multiple-metric-support-for-CV-and-grid_search-and-other-general-improvements)
 
 **Goal:** Allow the simultaneous evaluation of multiple metric functions (like accuracy, AUC, recall) with a single run on cross-validation or Grid Search.
 
