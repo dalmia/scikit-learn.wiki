@@ -39,10 +39,6 @@ Scikit-learn: Global optimization based Hyperparameter optimization
 
 Scikit-learn is a leading python machine library that makes it easy to use cutting edge machine learning tools. Often human intervention is necessary to optimize classifiers to preform their best on specific tasks. Parameter searches help reduce the guess work involved by automatically finding the most aproptiate parameter settings. The goal of this project is to expand on scikit-learns parameter search tools by implementing two Global Optimization based Hyperparameter optimizers. The first is Spearmint which depends on Gaussian Processes. And the second is SMAC which uses Random Forests.
 
-## Problem Description
-
-Scikit-learn is a leading python machine library that makes it easy to use cutting edge machine learning tools. Often human intervention is necessary to optimize classifiers to preform their best on specific tasks. Parameter searches help reduce the guess work involved by automatically finding the most aproptiate parameter settings.
-
 ## Implementation Plan
 
 The project consists of two components:
