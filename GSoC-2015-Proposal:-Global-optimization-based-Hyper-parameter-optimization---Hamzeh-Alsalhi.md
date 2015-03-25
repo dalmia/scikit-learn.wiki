@@ -106,3 +106,13 @@ https://github.com/scikit-learn/scikit-learn/pull/3276
 https://github.com/scikit-learn/scikit-learn/pull/3203
 
 https://github.com/scikit-learn/scikit-learn/pull/3161
+
+# References 
+
+Frank Hutter, Holger Hoos, and Kevin Leyton-Brown.
+An evaluation of sequential model-based optimization for expensive blackbox functions
+In GECCO 2013 Blackbox Optimization Benchmarking workshop (BBOB'13). 
+
+Jasper Snoek, Hugo Larochelle and Ryan P. Adams.
+Practical Bayesian Optimization of Machine Learning Algorithms. 
+Advances in Neural Information Processing Systems, 2012
