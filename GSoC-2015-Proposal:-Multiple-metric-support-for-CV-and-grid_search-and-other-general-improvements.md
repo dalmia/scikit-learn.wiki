@@ -18,7 +18,7 @@ The goal here is to make these generator objects data independent and provide a 
 
 **Implementation:**
 
-I have already started work on the same, building upon Ignacio Rosi's work on the same. Refer PR [#4294](https://github.com/scikit-learn/scikit-learn/issues/4294 "[WIP] Make CV iterators data independent.").
+I have already started work on the same, building upon Ignacio Rosi's work at [#3340](https://github.com/scikit-learn/scikit-learn/pull/3340 "[WIP] Data independent CV and model_selection module"). Refer PR [#4294](https://github.com/scikit-learn/scikit-learn/issues/4294 "[WIP] Make CV iterators data independent.").
 
 This essentially attempts to separate the data dependent parameters from the `__init__` and providing a clean API using the `split(X, y=None)` method. This needs to be done without breaking the existing functionality to allow backward compatibility with previous version(s).
 
@@ -50,7 +50,7 @@ sklearn/
 
 **Implementation:**
 
-This should probably be trivial, and would involve moving all the classes/functions of `learning_curve.py`, `cross_validation.py` and `grid_search.py` into `model_selection.py` and providing a clean module level import path as discussed in [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module") and also support the current import structure, for backward compatibility, while issuing a deprecation warnings for those who attempt to use the same.
+This should probably be trivial, and would involve moving all the classes/functions of `learning_curve.py`, `cross_validation.py` and `grid_search.py` into respective files as shown above and providing a clean module level import path as discussed in [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module") and also support the current import structure, for backward compatibility, while issuing a deprecation warnings for those who attempt to use the same.
 
 I am planning to salvage PR [#4254](https://github.com/scikit-learn/scikit-learn/issues/4254 "[WIP] Clean up of &#96;cross_validation&#96; et al. and &#96;model_selection&#96; refactoring"), for the same.
 
