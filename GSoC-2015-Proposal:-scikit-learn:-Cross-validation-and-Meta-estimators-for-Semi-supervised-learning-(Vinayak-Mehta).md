@@ -175,9 +175,9 @@ If by any chance, by the end of GSoC, my work does not get merged, I would work 
 
 ## References
 
-[1] http://www.cs.stanford.edu/people/ang//papers/icml07-selftaughtlearning.pdf
+[1] http://en.wikipedia.org/wiki/Semi-supervised_learning 
 
-[2] http://en.wikipedia.org/wiki/Semi-supervised_learning
+[2] http://www.cs.stanford.edu/people/ang//papers/icml07-selftaughtlearning.pdf
 
 [3] https://github.com/scikit-learn/scikit-learn/issues/1243
 
