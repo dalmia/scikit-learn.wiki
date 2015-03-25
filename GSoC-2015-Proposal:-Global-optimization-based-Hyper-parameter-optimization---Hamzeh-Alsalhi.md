@@ -45,7 +45,7 @@ The project consists of two components:
 
 ### Spearmint using Gaussian Processes
 
-By modeling a classifiers generalization performance a parameter search can be conducted intelligently and efficiently so that it arrives at the optimal parameters faster than other standard methods. This has been shown to be applicable to structured SVM and constitutional neural networks. In some cases the parameters are tuned to provide higher classifier performance than if a human expert had tuned the parameters.
+By modeling a classifiers generalization performance a parameter search can be conducted intelligently and efficiently so that it arrives at the optimal parameters faster than other standard methods. This has been shown to be applicable to structured SVM and convolutional neural networks. In some cases the parameters are tuned to provide higher classifier performance than if a human expert had tuned the parameters.
 
 ### SMAC using Random forests
 
