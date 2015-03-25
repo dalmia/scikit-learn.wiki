@@ -20,14 +20,14 @@ KDD Cup 2013 - Author-Paper Identification Challenge (Track 1) 6th/554
 
 ## Project Proposal
 ### Abstract
-Though being the de facto statistical machine learning library for Python, scikit-learn’s capabilities on semi-supervised learning are still not fully established.
+Though being the de facto statistical machine learning library for Python, `scikit-learn`’s capabilities on semi-supervised learning are still not fully established.
 
-The goal of this project is to provide new algorithm implementations for the sklearn.semi_supervised subpackage, improve existing ones and enable it to interact smoothly and correctly with other components. We particularly want to support cross validation for semi-supervised learning.
+The goal of this project is to provide new algorithm implementations for the `sklearn.semi_supervised` subpackage, improve existing ones and enable it to interact smoothly and correctly with other components. We particularly want to support cross validation for semi-supervised learning.
 
 ### Details
 #### Cross Validation for Semi-supervised Learning
 
-Currently the sklearn.cross_validation module is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
+Currently the `sklearn.cross_validation` module is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
 
 We have to modify the current cross validation infrastructure to make it work correctly for semi-supervised algorithms (including newly added ones) and try to maintain backward compatibility (existing code for cross validation on supervised learning can run without modification).
 
@@ -37,13 +37,13 @@ If anyone will be doing the “Multiple Metric Support for Cross Validation and 
 
 #### Improve Existing Implementations
 
-Until now sklearn.semi_supervised subpackage only provides graph-based label propagation algorithms.
+Until now `sklearn.semi_supervised` subpackage only provides graph-based label propagation algorithms.
 
 There's still room for improvement on the existing implementations. For example, documentation and a closed form version presented in [2] to replace the current iterative framework. 
 
 #### New Algorithm Implementations for Semi-supervised Learning
 
-We plan to implement more algorithms for sklearn.semi_supervised.
+We plan to implement more algorithms for `sklearn.semi_supervised`.
 
 One example is the “self-taught learning” algorithm as specified in [1]. It’s generally a semi-supervised algorithm because it uses both labeled and unlabeled data, though the authors emphasize that labeled and unlabeled data don’t necessarily share the same distribution. So this algorithm is quite useful when only random unlabeled data can be obtained. In this situation label propagation won't work.
 
