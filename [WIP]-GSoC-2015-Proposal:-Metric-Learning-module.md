@@ -7,19 +7,19 @@
 **Blog**: http://barmaley.exe.name/
 
 ## Background
-I’m a MSc-level student in Computer Science and Software Engineering at Saint-Petersburg State University, Russia. I also study Data Mining at Computer Science Center and Yandex School of Data Analysis. I’ve completed several Machine Learning classes, and did a project on recommendation systems. I also did several SWE internships with one of them being a research-oriented ML internship.
+I’m a MSc-level student in Computer Science and Software Engineering at Saint-Petersburg State University, Russia. I also study Data Mining at Computer Science Center and Yandex School of Data Analysis. I’ve completed several Machine Learning classes, and did a project on recommendation systems. I also did several internships with one of them being a research-oriented ML internship.
 
 ## Proposal
 My proposal is to introduce a new module designed for Metric Learning. This is an established area of research whose methods would be nice to have implemented in scikit-learn. Those metrics could be used in KNN classifier, and KMeans once (and if) such support is added.
 
-Most of metric learning models learn a positive-semidefinite matrix A, which corresponds to a [Mahalanobis distance](http://en.wikipedia.org/wiki/Mahalanobis_distance). It can be shown (`x^T A y = x^T L^T L y = (L x)^T (L y)` where `A = L^T L` is a Cholesky decomposition) that this is equivalent to (linear) mapping of the data into a new space and then taking the Euclidean distance. Thus, all of, so to say, linear metric learners can be implemented as transformers: we just apply `L` from the Cholesky decomposition to our data.
+Most of metric learning models learn a positive-semidefinite matrix A, which corresponds to a [Mahalanobis distance](http://en.wikipedia.org/wiki/Mahalanobis_distance). It can be shown (`x^T A y = x^T L^T L y = (L x)^T (L y)` where `A = L^T L` is a Cholesky decomposition) that this is equivalent to a (linear) mapping of the data into a new space and then taking the Euclidean distance. Thus, all of, so to say, linear metric learners can be implemented as transformers: we just apply `L` from the Cholesky decomposition to our data.
  
-When it comes to nonlinear metrics, there's an interesting trick, named [KernelPCA trick](http://arxiv.org/abs/0804.1441). Basically, one can just `Pipeline` the kernel PCA and a (linear) metric learning algorithm to get the same effect as if trained kernelized version of the later one. Unfortunately, it doesn't work with all the algorithms, but out of those I'm proposing (LMNN, NCA and ITML, more on that later) several (LMNN and NCA) do work in that way. ITML should not be mixed with the Kernel PCA.
+When it comes to nonlinear metrics, there's an interesting trick, named [KernelPCA trick](http://arxiv.org/abs/0804.1441). Basically, one can just `Pipeline` the kernel PCA and a (linear) metric learning algorithm to get the same effect as if we trained a kernelized version of the later one. Unfortunately, it doesn't work with all the algorithms, but out of those I'm proposing (LMNN, NCA and ITML, more on that later) several (LMNN and NCA) do work in that way. ITML should not be mixed with the Kernel PCA.
 
 It's worth notion that there's a nonlinear version of NCA, which uses multilayer neural networks (a stack of RBMs) to find a nonlinear transformation `f(x)`. The method seems quite heavy, and it's not clear how easy it'd be to reuse current RBM implementation (they speak about fine-tuning by backpropagation). Therefore I decided it's not worth implementing.
 
 ### API
-Core contribution of this project would be a `metric_learning` (all names are preliminary) module with several different algorithms. Each of them would be a transformer that utilizes `y` during `fit`, where `y` is either
+The core contribution of this project would be a `metric_learning` (all names are preliminary) module with several different algorithms. Each of them would be a transformer that utilizes `y` during `fit`, where `y` is either
 
 * a usual vector of labels of training samples, just like in case of classification
 * a (possibly sparse) matrix of shape `n_samples x n_samples` which has `y[i, j] = 1` if `X[i]` and `X[j]` are similar, `y[i, j] = -1` if `X[i]` and `X[j]` are dissimilar, and 0 in case when there's no preference.
@@ -45,7 +45,7 @@ Get a clear understanding of all algorithms, sketch their design.
 3. Write tests and documentation for NCA.
 4. Submit NCA and initial `metric_learning` module for a review #1.
 
-Once NCA works well, I expect integration phase to be completed. From then on everything should be easy (in a sense of integration) and self-contained.
+Once NCA works well, I expect the integration phase to be completed. From then on everything should be easy (in a sense of integration) and self-contained.
 
 ### June, 22th — July, 12th (3 weeks)
 1. Pass the mid-term.
