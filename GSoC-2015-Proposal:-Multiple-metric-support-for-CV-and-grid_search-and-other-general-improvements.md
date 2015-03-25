@@ -1,212 +1,226 @@
-**ORGANIZATION:** Python Software Foundation
+###SUB-ORGANIZATION: scikit-learn
 
-**SUB-ORGANIZATION:** scikit-learn
+###Detailed Project Information.
 
-**ABSTRACT:**
-In this project, I propose to :
+</br>
+**NOTE** - I have added descriptive tags to all the links; Reviewers may find it handy to hower over the links instead of actually visiting them.
 
-1. Make CV iterators data independent and provide a clean API w/adequate deprecations.
-2. Group together, cleanup and organize model evaluation and optimization modules.
-3. Multiple metric support to enhance scikit-learn's hyper param grid_search/randomized search.
-4. 
-5. 
-6. Extend sample_weight and partial_fit (online learning) support to as many models as possible.
-7. Make an extensive Cross Validation tutorial.
-8. Participate in project wide bug fixes/code reviews/documentation improvements along the way.
 
-#### Detailed Project Implementation.
+####1. Make CV iterators data independent and provide a clean API w/ deprecations.
+</br>
+**Motivation:**
 
-#####1. Make CV iterators data independent and provide a clean API w/adequate deprecations.
+Cross Validation is an important tool to avoid over fitting the model. scikit-learn has a nice set of tools to split the data into train, test set based on various strategies. However, currently the CV iterator objects are data dependent, in the sense that they are initialized with data dependent parameters like `y`, `labels` etc. and restrict usability, especially if one wishes to use the generator objects for multiple datasets.
 
-I have already begun work on this which attempts to build upon Ignacio Rosi's pull request
-regarding the same - Refer [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294).
+**Goal:**
 
-This essentially attempts to separate the data dependent parameters from the `__init__` and
-providing a clean API like estimators enjoy, via the `split(X, y=None)` method.
+The goal here is to make these generator objects data independent and provide a clean API like estimators enjoy currently.
 
-At the end of this all the examples which directly use CV also need to be changed.
+**Implementation:**
 
-#####2. Group together, cleanup and organize model evaluation and optimization modules.
+I have already started work on the same, building upon Ignacio Rosi's work on the same. Refer PR [#4294](https://github.com/scikit-learn/scikit-learn/issues/4294 "[WIP] Make CV iterators data independent.").
 
-This attempts to fix #1850
+This essentially attempts to separate the data dependent parameters from the `__init__` and providing a clean API using the `split(X, y=None)` method. This needs to be done without breaking the existing functionality to allow backward compatibility with previous version(s).
 
-This involves moving all the modules of `learning_curve`, `cross_validation` and
-`grid_search` into `model_selection` and providing a clean module level import path as discused in
- [#1850](https://github.com/scikit-learn/scikit-learn/pull/1850) and also a clean
- deprecation path for compatibility with older versions.
+Also at the end, all the examples which directly use CV also need to be modified to conform to/showcase the new API.
 
-I am planning to salvage PR [#4254](https://github.com/scikit-learn/scikit-learn/pull/4254), for the same.
+**Tentative date of completion:** April 20th
 
-The final `model_selection` structure should look somewhat like this (taken from Joel's comment :p)
+####2. Group together, clean up and organize model evaluation and optimization modules.
+</br>
+This was suggested by [Joel](https://github.com/jnothman) in the issue [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module").
 
-* partition.py -- `KFold`, `train_test_split`, `check_cv`.
-* validate.py -- `cross_val_score`, `permutation_test_score`, `learning_curve`, `validation_curve`
-* search.py -- `GridSearchCV`, `RandomizedSearchCV`
-* scoring.py -- `make_scorer`, `get_scorer`, `check_scorer`, etc.
-* utils.py -- `ParameterGrid` (may be used by `validation_curve`), `ParameterSampler`
+**Motivation:**
 
-This also involves refactoring all the imports to reflect the new module structure, in the examples,
-docs as well as sources.
+Cross Validation and Model Selection related modules have grown over time via many great contributions. These need a clean up and assembly into a toplevel module `model_selection` to group together related algorithms to enhance usability. For instance, `grid_search.py` contains `RandomizedSearchCV` which is a not quite appropriate structure as pointed out in the above issue.
 
-To keep the diff reviewable (as this was a problem previously), I would like to do this, if possible
-via 3 different PRs one each for grid_search, learning_curve and cross_validation.
+**Goal:**
 
-Estimated completion date - April 30th
+The goal is to group together related algorithms / classes / functions into below structure (taken from [Joel](https://github.com/jnothman)'s [comment at #1848](https://github.com/scikit-learn/scikit-learn/issues/1848#issuecomment-34628680 "Joel's proposed structure of the model_selection module.")):
 
-**SIDENOTE** 
+```
+sklearn/
+  model_selection/
+    partition.py -- KFold, train_test_split, check_cv
+    validate.py -- cross_val_score, permutation_test_score, learning_curve, validation_curve
+    search.py -- GridSearchCV, RandomizedSearchCV
+    scoring.py -- make_scorer, get_scorer, check_scorer, etc.
+    utils.py -- ParameterGrid (may be used by validation_curve), ParameterSampler
+```
 
-Both of the above works involve touching most of the code of CV objects, which should give me a good understanding of
-their design and working. This I belive will help me in adding the multiple metric support as cleanly as possible.
+**Implementation:**
 
-One important note for both of the above works is that, they need to be done in the month of April itself
-as quite a few other GSoC projects/PRs involve CV objects and with this as WIP it would be really difficult
-to keep all of our works synchronized (since we will be disintegrating the code to multiple files, a
-clean git rebase is impossible, only manual updation would work)
+This should probably be trivial, and would involve moving all the classes/functions of `learning_curve.py`, `cross_validation.py` and `grid_search.py` into `model_selection.py` and providing a clean module level import path as discussed in [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module") and also support the current import structure, for backward compatibility, while issuing a deprecation warnings for those who attempt to use the same.
 
-#####3. Multiple metric support to enhance scikit-learn's CV objects.
+I am planning to salvage PR [#4254](https://github.com/scikit-learn/scikit-learn/issues/4254 "[WIP] Clean up of &#96;cross_validation&#96; et al. and &#96;model_selection&#96; refactoring"), for the same.
 
-Goal is to provide multiple metric support to grid_search, randomized search, learning_curve and cross_validation.
+To keep the diff reviewable (as this was a problem previously), I would like to do this, if possible via 3 different PRs one each for `grid_search.py`, `learning_curve.py` and `cross_validation.py`.
 
-This is a major work requiring a clean design and a lot of discussions. I would like to 
-devote the entire month of May to do this as cleanly as possible.
+**Tentative date of completion:** April 30th
 
-The main goal in providing multiple metric support is that the the algorithm (grid search, random search etc)
-for multiple metrics should run in a single iteration for all the metrics as opposed to
-doing the same in one iteration per metric (as is done currently).
+**SIDE NOTE**:
 
-Mattheiu Blondel has done most of the work for this at PR 
-[#2759](https://github.com/scikit-learn/scikit-learn/pull/2759).
-I would be building upon his PR and finishing up what ever needs to be done to fix
-[#1850](https://github.com/scikit-learn/scikit-learn/issues/1850) completely.
+One important note for this deliverable is that, this needs to be done in the month of April itself as quite a few other GSoC projects/PRs involve touching `cross_validation.py` et al. and with this as WIP it would be really difficult to keep all of our works synchronized (since we will be disintegrating the code to multiple files, a clean git rebase is impossible, as git would be blind to our refactoring. Only manual update would work, which may be error prone.)
 
-This would involve 1-3 days to discuss what needs to be done further upon 
-Mattheiu's existing work and scavenging the PR ([#2759](https://github.com/scikit-learn/scikit-learn/pull/2759)
-and issue [#1850](https://github.com/scikit-learn/scikit-learn/issues/1850)) for comments and discussions to frame a
-clear todo.
+Also, both of the above goals involve touching most of the code of grid search, cross validation et al., which should give me a good understanding of their design and working. This, I believe, will help me a little in adding the multiple metric support to grid search as cleanly as possible.
+
+**3. Multiple metric support to enhance scikit-learn's CV objects.**
+
+**Motivation:**
+
+Search algorithms to optimize and fine tune the model, currently work only with a single metric. Including support for multiple metric would be really useful as a diagnostic tool to provide more insight into the parameter exploration.
+
+
+**Goal:**
+
+The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t mutliple metrics without having to redo the same manually repeating the search for every single metric)
+
+**Implementation:**
+
+This is a major work requiring a clean design and a lot of discussions regarding the API structure and backward compatibility as well. I would like to devote the entire month of May to do this as cleanly as possible.
+
+The main goal in providing multiple metric support is that the the algorithm (grid search, random search etc) for multiple metrics should run in a single iteration for all the metrics as opposed to doing the same in one iteration per metric (as is done currently).
+
+[Mathieu Blondel](https://github.com/mblondel) has done most of the work  here at PR [#2759](https://github.com/scikit-learn/scikit-learn/issues/2759). I would be building upon his PR and finishing up what ever needs to be done based on further discussions.
+
+**NOTE:**
+
+There are a few other things that need to be discussed and consolidated before coding them up. Thanks to [Vlad](https://github.com/vene) for pointing the same out, I should probably allocate enough time for API discussions. 
+
+Few suggestions were to consider using [masked arrays](http://docs.scipy.org/doc/numpy/reference/maskedarray.html), Pandas, a better dict of arrays and a dedicated class to handle the output. This needs to be discussed with the other developers and consolidated into a nice solution, now that we would be supporting multiple metrics.
+
+Before such a discussion, I should also acquaint myself well with the current situation, the ideas proposed in [#1020](https://github.com/scikit-learn/scikit-learn/issues/1020 "Better access / visualization of grid search results"), where [Andreas](https://github.com/amueller) explores goals on how to better present the output of search algorithms, [#1034](https://github.com/scikit-learn/scikit-learn/issues/1034 "WIP Grid search convenience class") where he attempts to fix the same by introducing a new class to handle the output and [#1842](https://github.com/scikit-learn/scikit-learn/issues/1842 "ENH method to index ParameterGrid points by parameter values") where [Joel](https://githhub.com/jnothman) explores another way to solve [#1020](https://github.com/scikit-learn/scikit-learn/issues/1020 "Better access / visualization of grid search results") by introducing a method to index the parameter grid.
+
+Probably related issues/ideas to look at are [#2733](https://github.com/scikit-learn/scikit-learn/issues/2733 "CV Attributes") and [#2079](https://github.com/scikit-learn/scikit-learn/issues/2079).
+
+This would involve 1 week to discuss what needs to be done further upon Mathieu's existing work and scavenging the PR ([#2759](https://github.com/scikit-learn/scikit-learn/issues/2759) and issue [#1850](https://github.com/scikit-learn/scikit-learn/issues/1850)) for comments and discussions to frame a clear TODO.
 
 I belive this can be completed, with full time involvement, by May end.
 
-#####4.`sample_weight` support in `grid_search` `cross_validation`, `learning_curve` and `rfe`.
+**4. sample_weight support in grid_search cross_validation, learning_curve and rfe.**
 
-Noel Dawe (ndawe) has neatly done this and have got the same reviewed with positive feedback from core devs
-at PR [#1574](https://github.com/scikit-learn/scikit-learn/pull/1574) and Vlad Niculae (vene) has also made
-a few changes to the same at PR [#3524](https://github.com/scikit-learn/scikit-learn/pull/3524).
+**Motivation:**
 
-I will raise a new PR for the same and initiate discussion on whether the following todo by Vlad needs to be completed
+**Goal:**
+Support delegating `sample_weight` and `sample_group` to the scorers.
 
-* `fit_params` and `scorer_params` starting with `sample_` will be indexed by train-test splits.
-* support `fit_params` and `scorer_params` in `learning_curve` and `RFECV`
-* Tests and examples for the same.
+**Implementation:**
 
-I would like to allocate 2 weeks, starting from June 1st, for the same as most of the work is already done.
+[Noel Dawe](https://github.com/ndawe) has neatly done this and has also got the same reviewed with positive feedback from core devs at PR [#1574](https://github.com/scikit-learn/scikit-learn/issues/1574 "[WIP] sample_weight support") and [Vlad](https://github.com/vene) at PR [#3524](https://github.com/scikit-learn/scikit-learn/issues/3524 "[WIP] scorer_params and sample_weight support") has put forth ideas which provide mechanisms to allow `sample_group` to be used in scorers.
 
-Parallelly I would also be working on :
-* Finish up, if not already done, the `sample_weight` support to all the metrics -
-(Could have gotten merged before itself)
-Refer #4115, #4067, #4087
+To be frank I am a bit fuzzy with the various options here, as I have not looked into the same very well, hence I'll start working towards this deliverable by raising a new thread for the same and initiating discussion on the possible approaches to cleanly extend `sample_weight` (and possibly `sample_group` also) support to grid search.
 
-Estimated completion date: June 15th
-
-#####5.Generalized Cross Validation and Early Stopping.
-
-This idea was raised by Andreas (amueller) in #1626.
-
-The goal is to optimize 
-
-#####6. 
-
-#####8. Participate in project wide bug fixes/code reviews along the way.
-
-I am planning to tackle at the least one bug fix (and if possible one PR review) every
-week.
-
-#####7. Make an extensive Cross Validation tutorial.
-
-Make/improve an extensive tutorial on cross validation.
-
-#####8. Improve docstring, examples and documentation.
-
-Work on #3846, #3912
-To be done in parallel along with the main work.
-
-For #3846, the 98 examples can be split up into one example per day, starting from may,
-which would typically take around 15 minutes max per day.
-
-#### Timeline
-I have my exams on April 9th, 22nd and 25th and hence won't be able to fully
-devote my time in the month of April alone.
-
-#####Main Timeline -
-March 23 - March  31 &
-
-April  9 - April  20:    1. Make CV iterators data independent and provide a clean API w/adequate deprecations.
-
-April 17 - April  30:    2. Group together, cleanup and organize model evaluation and optimization modules.
-
-May    1 - May    31:    3. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
-
-June   1 - July   15:    4. Extend `sample_weight` and `partial_fit` (online learning) support to as many models as possible.
-
-July  15 - July   20:    
-
-July  20 - July   31:    6. Implement built in abs max scaler, Nesterov's momentum and finish up the Multilayer Perceptron module.
-
-August 1 - August 31:    Finish up any left over work and bring the ML tutorial to a good shape.
-
-#####Auxillary Timeline -
-May    1 - Aug   25:     7. Forge a nice tutorial on CV + add more examples.
-
-May    1 - Aug   25:     9. Work on #3912 and 1 example per day for #3846.
-
-#### My availability during GSoC
-
-I will be working full-time on this project, as my undergrad exam gets over by late April.
-I will be able to easily devote at least 8 x 7 hours per week.
-
-As long as I am awake I'll be mostly online on gitter / ragvrv@gmail.com and will respond within one day max.
-
-#### References
-* Nesterov's momentum - 
-
-  * http://youtu.be/7HZk7kGk5bU?t=9m59s
-
-  * https://github.com/scikit-learn/scikit-learn/pull/www.cs.toronto.edu/~fritz/absps/momentum.pdf
+Since this also involves API discussion, I would probably require around a months time to complete this.
 
 
-#### STUDENT INFORMATION:
+In parallel while the above discussions take place, I would also be working on finishing up, if not already done, the `sample_weight` support to all the metrics - Refer [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115 "[MRG] Adding sample_weight support to matthews_corrcoef metric."), [#4067](https://github.com/scikit-learn/scikit-learn/pull/4067 "[WIP]Sample weight support to hamming loss"), [#4087](https://github.com/scikit-learn/scikit-learn/pull/4087 "[MRG] support sample_weight in silhouette_score")
 
-**NAME:** RAGHAV RV
+**Estimated completion date:** June 30th
 
-**EMAIL:** ragvrv@gmail.com
+**5. out-of-core grid search and cross validation**
 
-**TELEPHONE:** +91 9176370278
+**Motivation:**
+For huge data sets, having such out of core algorithms, which work using numpy's mem mapped arrays could be invaluable tool for a data scientist.
+Though such a goal may not be realized, it is worth exploring options and initiating discussions to perhaps realize the goal in the near future.
 
-**TIMEZONE:** GMT + 5:30 [ CHENNAI / INDIA ]
+TODO
 
-**IRC NICKNAME:** ragv
+**Estimated completion date:** July 31st
 
-**GITHUB HANDLE:** ragv
+**6. Participate in project wide bug fixes/code reviews along the way.**
 
-**BLOG:** http://rvraghav93.blogspot.com
+I am planning to tackle at the least one bug fix, however minor it may be, unrelated to the scheduled work for that week to help improve our codebase.
 
-**BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default
+**7. Make an extensive Cross Validation tutorial.**
 
-#### UNIVERSITY INFORMATION: 
+**Motivation:**
+Like [Vlad](https://github.com/vene) notes cross validation is an important tool for every one and our users could benefit from an exhaustive CV tutorial that included best practices
 
-**UNIVERSITY NAME:** ANNA UNIVERSITY
+`TODO` add technical stuff that make up the tut.
 
-**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING
+**Goal:**
+To forge an exhaustive CV tutorial that could help users use scikit-learns CV tools effectively.
 
-**DEGREE:** BACHELOR OF ENGINEERING
+**Implementation:**
+I need to have a thorough understading of CV since my entire GSoC proposal revolves around the same. This deliverable, I hope, will help me understand more on cross validation along with its intricasies and all the trivial as well as non trivial CV usecases. Hence I will do this in parallel with the main work, investing 5 hours per week for the same.
 
-**MAJOR:** ELECTRONICS AND COMMUNICATIONS
+**8. Improve docstring, examples and documentation.**
 
-**GRADUATION YEAR:** 2015
+**Motivation:**
 
-#### About me
+1. The current contributors guide could be more exhaustive and help new contributors who often get stuck with minor git issues and also others in general as a quick reference guide for complex rebase techniques. This should also be helpful in code reviews as core devs can quickly point to this instead of wasting their time over correcting minor mistakes like code formatting etc.
+2. Docstring is the first place people look for when they get stuck with a particular module, it would definitely be helpful to them if we add a minimal example for each model as a quick reference.
 
-I am Raghav R V, a final year undergrad studying in SVCE under Anna University, India.
-I have taken up quite a few projects in python, over the past two years.
+**Goal:**
+
+1. I've suggested [at this wiki page]() the new structure of the contributors guide. The goal would be to fill up all the sections of the suggested tree of headings. Refer - [#3912](https://github.com/scikit-learn/scikit-learn/issues/3912 "Improve guide to contributing")
+2. To add `Examples:` section for as many models as possible. - Refer - [#3846](https://github.com/scikit-learn/scikit-learn/pull/3846 "Add examples to class docs")
+
+**Implementation:**
+
+I intend to work on this in parallel with the main work, since this will also help me understand more about contributor best practices as well as about different machine learning models.
+
+For [#3846](https://github.com/scikit-learn/scikit-learn/issues/3846 "Add example to class docs."), the 98 examples can be split up into one example per day, starting from may.
+
+Put together both the goals of this deliverable should take less than 1 hour per day.
+
+###Timeline
+
+I have my exams on April 9th, 22nd and 25th and hence won't be able to fully devote my time in the month of April alone.
+
+####<u>Main Timeline</u></br></br>
+
+**April 1 - April 20**: 1. Make CV iterators data independent and provide a clean API w/adequate deprecations.
+
+**April 17 - April 30:** 2. Group together, cleanup and organize model evaluation and optimization modules.
+
+**May 1 - May 31:** 3. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
+
+**June 1 - July 30:** 4. Extend `sample_weight` and `sample_group`(?) support to grid search.
+
+**July 1 - July 30:**
+
+**July 20 - July 31:** 
+
+**August 1 - August 31:** 
+
+####<u>Auxillary Timeline</u></br></br>
+
+**May 1 - Aug 25:** 7. Forge a nice tutorial on CV + add more examples.
+
+**May 1 - Aug 25:** 9. Work on #3912 and 1 example per day for #3846.
+
+####My availability during GSoC
+
+I will be working full-time on this project, as my undergrad exam gets over by late April. I will be able to easily devote at least 8 x 7 hours per week.
+
+As long as I am awake I'll be mostly online on [gitter](https://gitter.im/ragv) / ragvrv@gmail.com and will respond within one day max.
+
+###STUDENT INFORMATION:
+
+####<u>PERSONAL INFORMATION</u>:
+</br>
+**NAME:** RAGHAV RV</br>
+**EMAIL:** ragvrv@gmail.com</br>
+**TELEPHONE:** +91 9176370278</br>
+**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]</br>
+**IRC NICKNAME:** ragv</br>
+**GITHUB HANDLE:** ragv</br>
+**BLOG:** http://rvraghav93.blogspot.com</br>
+**BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default</br>
+
+####<u>UNIVERSITY INFORMATION</u>:
+</br>
+**UNIVERSITY NAME:** ANNA UNIVERSITY</br>
+**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING</br>
+**DEGREE:** BACHELOR OF ENGINEERING</br>
+**MAJOR:** ELECTRONICS AND COMMUNICATIONS</br>
+**GRADUATION YEAR:** 2015</br>
+
+####<u>ABOUT ME</u>:</br></br>
+
+I am [Raghav R V](https://www.linkedin.com/in/rvraghav93), a final year undergrad studying in [SVCE](http://www.svce.ac.in) under [Anna University](http://www.annauniv.edu), India.
+I have taken up quite a few projects in Python, over the past two years.
 I have also 
 [successfully completed my project in](https://www.google-melange.com/gsoc/project/details/google/gsoc2014/rvraghav93/5676830073815040)
  Google Summer of Code 2014 under Python Software Foundation / BinPy,
@@ -217,29 +231,27 @@ library and a few selective analog componenents like the
 [signal generator module](https://github.com/BinPy/BinPy/pull/249),
 [analog buffers](https://github.com/BinPy/BinPy/pull/245) etc.
 
-While I would like to note that most of the work that I did in BinPy were no where near
-professional standards, I, nevertheless, ended up learning a lot of python / git / boolean algorithms and got the chance to interact with an awesome open source community.
+While I would like to note that most of the work that I did in BinPy were nowhere near professional standards, I nevertheless, ended up learning a lot of Python / git / boolean algorithms and got the chance to interact with an awesome open source community.
 
-I started with machine learning around september of 2014 and have contributed to scikit-learn from Nov 2014
-in the form of minor bug fixes / documentation improvements etc.
+I started with machine learning around September of 2014 and have contributed to scikit-learn from Nov 2014 in the form of minor bug fixes / documentation improvements etc.
 
 I have made bug fixes at quite a few places and hence am quite well versed with our API.
 
-#### My Contributions to scikit-learn (Including only the significant ones)
+####<u>My Contributions to scikit-learn (Including only the significant ones)</u></br></br>
 
-01. https://github.com/scikit-learn/scikit-learn/pull/3891 - (merged) - Decision function for the OneVsOneClassifier
-02. https://github.com/scikit-learn/scikit-learn/pull/4295 - (merged) - Scaling scores to (-0.5, 0.5) instead of [-0.4, 0.4]
-03. https://github.com/scikit-learn/scikit-learn/pull/4023 - (merged) - Fix docstring/signature mismatch
-04. https://github.com/scikit-learn/scikit-learn/pull/4029 - (merged) - Add NotFittedError class and fix all modules to raise uniform errors when not fitted
-05. https://github.com/scikit-learn/scikit-learn/pull/3907 - (unmerged) - `partial_fit` tests and assert_xmodel helpers;
-06. https://github.com/scikit-learn/scikit-learn/pull/4261 - (merged) - Fix broken `L1` deprecations and svm scale C example
-07. https://github.com/scikit-learn/scikit-learn/pull/4362 - (unmerged) - Make `PyFuncDistance` (cython) picklable.
-08. https://github.com/scikit-learn/scikit-learn/pull/4432 - (unmerged) - docstring --> comments for a cleaner output in nose verbose mode.
-09. https://github.com/scikit-learn/scikit-learn/pull/4226 - (merged) - Handle numerical instability in `ElasticNetCV` and `LassoCV`
-10. https://github.com/scikit-learn/scikit-learn/pull/4076 - (merged) - Add silhouette analysis plot for KMeans
-11. https://github.com/scikit-learn/scikit-learn/pull/4126 - (WIP) - Multilabel Confusion Matrix
-12. https://github.com/scikit-learn/scikit-learn/pull/4115 - (WIP - more tests needed) - `sample_weight` support to MCC.
-13. https://github.com/scikit-learn/scikit-learn/pull/4294 - (WIP - 20%) - Make CV iterators data independent.
-14. https://github.com/scikit-learn/scikit-learn/pull/4288 - (WIP - 80%) - Allow nan for userdefined metric in dbscan et al
+* [#3891](https://github.com/scikit-learn/scikit-learn/pull/3891 "Decision function for the OneVsOneClassifier") - (merged) - Decision function for the `OneVsOneClassifier`
+* [#4295](https://github.com/scikit-learn/scikit-learn/pull/4295 "Scaling scores to (-0.5, 0.5) instead of [-0.4, 0.4]") - (merged) - Scaling scores to `(-0.5, 0.5)` instead of `[-0.4, 0.4]`
+* [#4023](https://github.com/scikit-learn/scikit-learn/pull/4023 "Fix docstring/signature mismatch") - (merged) - Fix docstring/signature mismatch
+* [#4029](https://github.com/scikit-learn/scikit-learn/pull/4029 "Add NotFittedError class and fix all modules to raise uniform errors when not fitted") - (merged) - Add `NotFittedError` class and fix all modules to raise uniform errors when not fitted
+* [#3907](https://github.com/scikit-learn/scikit-learn/pull/3907 "partial_fit tests and assert_xmodel helpers") - (unmerged) - `partial_fit` tests and assert_xmodel helpers;
+* [#4261](https://github.com/scikit-learn/scikit-learn/pull/4261 "Fix broken L1 deprecations and svm scale C example") - (merged) - Fix broken `L1` deprecations and `svm` scale `C` example.
+* [#4362](https://github.com/scikit-learn/scikit-learn/pull/4362 "Make PyFuncDistance (cython) picklable.") - (unmerged) - Make PyFuncDistance (cython) picklable.
+* [#4432](https://github.com/scikit-learn/scikit-learn/pull/4432 "docstring --&gt; comments for a cleaner output in nose verbose mode.") - (unmerged) - docstring --&gt; comments for a cleaner output in nose verbose mode.
+* [#4226](https://github.com/scikit-learn/scikit-learn/pull/4226 "Handle numerical instability in ElasticNetCV and LassoCV") - (merged) - Handle numerical instability in ElasticNetCV and LassoCV
+* [#4076](https://github.com/scikit-learn/scikit-learn/pull/4076 "Add silhouette analysis plot for KMeans") - (merged) - Add silhouette analysis plot for KMeans
+* [#4126](https://github.com/scikit-learn/scikit-learn/pull/4126 "(WIP) - Multilabel Confusion Matrix") - (unmerged) -(WIP) - Multilabel Confusion Matrix
+* [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115 "sample_weight support to MCC.") - (WIP - more tests needed) - sample_weight support to MCC.
+* [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294 "Make CV iterators data independent.") - (WIP - 20%) - Make CV iterators data independent.
+* [#4228](https://github.com/scikit-learn/scikit-learn/pull/4288 "Allow nan for userdefined metric in dbscan et al") - (WIP - 80%) - Allow nan for userdefined metric in dbscan et al
 
 Few other minor bug/documentation fixes were not included.
