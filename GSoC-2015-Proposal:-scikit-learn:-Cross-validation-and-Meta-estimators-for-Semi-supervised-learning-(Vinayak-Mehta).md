@@ -1,4 +1,4 @@
-# Student Information
+## Student Information
 
 Name: Vinayak Mehta
 
@@ -22,7 +22,7 @@ My background and programming experience:
 
 I am a third year undergraduate student of computer science and engineering at Bharati Vidyapeeth’s College of Engineering, Delhi. I started programming with C++ in class 11th in which I made a couple of projects. In the second semester of college, I took an Introduction to programming course in which I learned C followed by a Java based programming course in fifth semester. I also have experience in MATLAB (for my Digital Signal Processing assignments). I’m a MOOC fan and have taken a number of online courses some of which include [Algorithms: Design and Analysis](http://vinayakmehta.me/files/algos_SoA.pdf) (in addition to an algorithms course taught at my college), Introduction to Machine Learning (Udacity) and the Machine Learning course offered by Georgia Tech at Udacity for their Online MS CS program. At the starting of my fifth semester, I was introduced to Python, and it was love at first sight. I have coded a couple of projects in Python using scikit-learn for the latter two courses which are displayed in the Additional Information section of this proposal. Currently, I’m taking Prof Ng’s Machine Learning course at Coursera in addition to an Artificial Intelligence course at edX which are scheduled to finish in April 2015. I like to take part in programming contests and have qualified for the onsite rounds of ACM ICPC multiple times. Programming contests have given me experience in implementing complex algorithms.
 
-# University Information
+## University Information
 
 University: Guru Gobind Singh Indraprastha University
 
@@ -34,15 +34,15 @@ Current Year and Expected Graduation Date: Third year, 1 August, 2016
 
 Degree: Bachelor of Technology
 
-# Project Proposal Information
+## Project Proposal Information
 
-## Title: scikit-learn: Cross-validation and Meta-estimators for Semi-supervised learning
+### Title: scikit-learn: Cross-validation and Meta-estimators for Semi-supervised learning
 
-## Abstract: 
+### Abstract: 
 
 This project aims to make semi-supervised learning easier in scikit-learn, by improving API for cross-validation. Cross-validation objects need to be aware of which samples are labeled and which are not, to produce meaningful test errors. In addition to this, a meta-estimator for semi-supervised learning<sup>[1]</sup> will be implemented using self-taught learning<sup>[2][5]</sup>.
 
-## Motivation:
+### Motivation:
 
 I have a decent knowledge of the codebase as I have worked on a number of pull requests. I am familiar with the coding guidelines and other tools used for testing etc. I have used scikit-learn for a couple of projects. I am excited by the idea of how my code will have an impact on a large number of users, making their life easier as they won’t have to waste their resources on obtaining large amount of labeled data.
 
@@ -50,14 +50,14 @@ The current implementation of semi-supervised classifier in label_propagation as
 
 Semi-supervised learning is a class of supervised learning tasks and techniques that make use of unlabeled data for training, typically a small amount of labeled data with a large amount of unlabeled data. This is awesome as large amount of labeled data is typically “expensive” to obtain. Unlabeled data is often cheaper and easier to obtain as compared to labeled data belonging to the classes we want to classify. For example, by downloading random unlabeled images/audio clips/text documents off the internet. Additionally, the data from other classes often shares characteristics with data belonging to the desired classes which can be useful in supervised learning. For example, in image classification, unlabeled data can be used to learn edges so that labeled images can be constructed as a linear combination of these edges. Classification of sound and text are also applications that self-taught learning can be applied to. I am excited about the similarity of this method with the learning process of humans.
 
-## Milestones:
+### Milestones:
 
 * Find an efficient way to improve the cross-validation API to accommodate semi-supervised learning better.
 * Implement the Self-taught learning algorithm.
 * Complete tests, documentation for the newly added components.
 * Add a recommender system example which will use genre classification, based on a subset of the Million Song dataset.
 
-## Implementation:
+### Implementation:
 
 The self-taught learning algorithm can be summarized as follows: 
 
@@ -71,7 +71,7 @@ The implementation of the new API for cross-validation will be done after discus
 
 A new module will be added to the `semi_supervised` directory, possibly named `self_taught.py` which will be accompanied by tests and changes in the documentation with a recommender system example.
 
-## Timeline:
+### Timeline:
 
 * Pre GSoC (Today to April 27th)
 
@@ -139,7 +139,7 @@ In this week, I will finalize the tests, documentation and examples.
 
 August 21th - (Firm ‘pencils down’ date.) 
 
-## Links to a patch/code sample (sorted by date):
+### Links to a patch/code sample (sorted by date):
 
 * https://github.com/scikit-learn/scikit-learn/pull/4313 - SpectralClustering should be explicit about include_self (Merged)
 
@@ -161,7 +161,7 @@ August 21th - (Firm ‘pencils down’ date.)
 
 * https://github.com/scikit-learn/scikit-learn/pull/4431 - Deprecates load_lfw_pairs and load_lfw_people (Open)
 
-## Additional Information
+### Additional Information
 
 * Apart from my two weeks of end term exams, I have no other commitments during the GSoC period. I will try to cover for these two weeks by starting early in the community bonding period.
 If by any chance, by the end of GSoC, my work does not get merged, I would work towards merging it beyond the summer.
@@ -173,7 +173,7 @@ If by any chance, by the end of GSoC, my work does not get merged, I would work 
 
 * [Curriculum Vitae](http://vinayakmehta.me/files/vinayakmehta_cv.pdf)
 
-## References
+### References
 
 [1] http://en.wikipedia.org/wiki/Semi-supervised_learning 
 
