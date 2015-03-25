@@ -70,7 +70,6 @@ Also, both of the above goals involve touching most of the code of grid search, 
 
 Search algorithms to optimize and fine tune the model, currently work only with a single metric. Including support for multiple metric would be really useful as a diagnostic tool to provide more insight into the parameter exploration.
 
-
 **Goal:**
 
 The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t mutliple metrics without having to redo the same manually repeating the search for every single metric)
@@ -78,8 +77,6 @@ The end goal here is to provide a mechanism with a clean API to allow multiple m
 **Implementation:**
 
 This is a major work requiring a clean design and a lot of discussions regarding the API structure and backward compatibility as well. I would like to devote the entire month of May to do this as cleanly as possible.
-
-The main goal in providing multiple metric support is that the the algorithm (grid search, random search etc) for multiple metrics should run in a single iteration for all the metrics as opposed to doing the same in one iteration per metric (as is done currently).
 
 [Mathieu Blondel](https://github.com/mblondel) has done most of the work  here at PR [#2759](https://github.com/scikit-learn/scikit-learn/issues/2759). I would be building upon his PR and finishing up what ever needs to be done based on further discussions.
 
