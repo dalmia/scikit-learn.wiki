@@ -25,6 +25,10 @@ Degree (e.g. BSc, PhD): BA
 
 I am attending Cornell University for Meng degree in computer science in Fall 2015
 
+# Qualifications
+
+My qualifications that make me a good fit for successful completion of this project include an experience writing machine learning algorithms in python from my course work from "Introduction to Machine Learning" and "Machine Learning for Data-science" In which I have has practice implementing Decision Trees, SVM, PCA, K-means clustering, and spectral clustering. In addition my coursework has familiarized me machine learning literature and has given me the ability to refer to papers and extract the information necessary to implement an algorithm described.  Finally I have successfully completed a GSoC project at scikit-learn in the summer of 2014.
+
 # Project Proposal
 
 ## Proposal Title 
