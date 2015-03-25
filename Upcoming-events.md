@@ -17,6 +17,7 @@ We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), A
 * Vincent
 * Lowik
 * David
+* Robin
 
 **Suggested tasks**
 
