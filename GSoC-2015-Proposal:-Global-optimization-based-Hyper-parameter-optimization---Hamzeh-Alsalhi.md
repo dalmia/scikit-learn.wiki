@@ -117,6 +117,6 @@ In GECCO 2013 Blackbox Optimization Benchmarking workshop (BBOB'13).
 
 Jasper Snoek, Hugo Larochelle and Ryan P. Adams. 
 
-**Practical Bayesian Optimization of Machine Learning Algorithms. **
+**Practical Bayesian Optimization of Machine Learning Algorithms.**
 
 Advances in Neural Information Processing Systems, 2012
