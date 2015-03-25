@@ -44,7 +44,7 @@ This project aims to make semi-supervised learning easier in scikit-learn, by im
 
 ### Motivation:
 
-I have a decent knowledge of the codebase as I have worked on a number of pull requests. I am familiar with the coding guidelines and other tools used for testing etc. I have used scikit-learn for a couple of projects. I am excited by the idea of how my code will have an impact on a large number of users, making their life easier as they won’t have to waste their resources on obtaining large amount of labeled data.
+I have a decent knowledge of the codebase as I have worked on a number of pull requests. I am familiar with the coding guidelines and other tools used for testing. I have used scikit-learn for a couple of projects. I am excited by the idea of how my code will have an impact on a large number of users, making their life easier as they won’t have to waste their resources on obtaining large amount of labeled data.
 
 The current implementation of semi-supervised classifier in label_propagation assumes that label for unlabeled data is -1 and they are mixed together with labeled data. If cross-validation is used for this classifier, it splits the whole dataset, thus also splitting the unlabeled data. This causes problems because the labels for unlabeled data do not make sense for scoring.<sup>[4]</sup>
 
