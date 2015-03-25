@@ -130,6 +130,8 @@ I am planning to tackle at the least one bug fix, however minor it may be, unrel
 
 **7. Make an extensive Cross Validation tutorial.**
 
+Thanks to [Olivier](https://github.com/ogrisel) for suggesting the same.
+
 **Motivation:**
 Like [Vlad](https://github.com/vene) notes cross validation is an important tool for every one and our users could benefit from an exhaustive CV tutorial that included best practices
 
