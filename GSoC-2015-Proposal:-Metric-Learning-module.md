@@ -19,10 +19,7 @@ When it comes to nonlinear metrics, there's an interesting trick, named [KernelP
 It's worth notion that there's a nonlinear version of NCA, which uses multilayer neural networks (a stack of RBMs) to find a nonlinear transformation `f(x)`. The method seems quite heavy, and it's not clear how easy it'd be to reuse current RBM implementation (they speak about fine-tuning by backpropagation). Therefore I decided it's not worth implementing.
 
 ### API
-The core contribution of this project would be a `metric_learning` (all names are preliminary) module with several different algorithms. Each of them would be a transformer that utilizes `y` during `fit`, where `y` is either
-
-* a usual vector of labels of training samples, just like in case of classification
-* a (possibly sparse) matrix of shape `n_samples x n_samples` which has `y[i, j] = 1` if `X[i]` and `X[j]` are similar, `y[i, j] = -1` if `X[i]` and `X[j]` are dissimilar, and 0 in case when there's no preference.
+The core contribution of this project would be a `metric_learning` (all names are preliminary) module with several different algorithms. Each of them is a transformer that utilizes `y` during `fit`, where `y` is a usual vector of labels of training samples, just like in case of classification. Another possible application is getting a similarity matrix according to the metric learned.  Thus, there will be 2 transformers for each algorithm: one maps input data from the original space into a linearly transformed one, and the other maps input data into a square similarity matrix, that can be used for clustering, for example.
 
 Each transformer will also have a `metric_` attribute to get an instance of `DistanceMetric`, that can be used in KNN.
 
@@ -39,27 +36,25 @@ I propose to implement several highly recognized and most cited algorithms:
 ### Weeks Now — 0
 Get a clear understanding of all algorithms, sketch their design.
 
-### May, 25th — June, 21th (4 weeks)
-1. Prepare scikit-learn's codebase (matrix-like y in cross-validation).
-2. Implement NCA.
-3. Write tests and documentation for NCA.
-4. Submit NCA and initial `metric_learning` module for a review #1.
+### May, 25th — June, 14th (3 weeks)
+1. Prepare codebase (Base classes, if needed)
+2. Implement NCA
+3. Write tests and documentation for NCA
+4. Submit NCA and initial `metric_learning` module for a review #1
 
-Once NCA works well, I expect the integration phase to be completed. From then on everything should be easy (in a sense of integration) and self-contained.
+### June, 15th — July, 5th (3 weeks)
+1. Implement LMNN
+2. Pass the mid-term
+3. Tests and documentation for LMNN
+4. Submit LMNN for a review #2
 
-### June, 22th — July, 12th (3 weeks)
-1. Pass the mid-term.
-3. Implement LMNN.
-4. Tests and documentation for LMNN
-5. Submit LMNN for a review #2.
-
-### July, 13th — August, 2th (3 weeks)
+### July, 6th — July, 26th (3 weeks)
 1. Complete review #1
 2. Implement ITML
 3. Tests and documentation for ITML
-4. Submit ITML for a review #3.
+4. Submit ITML for a review #3
 
-### August, 3th — August, 17th (2 weeks):
+### July, 27th — August, 16th (3 weeks):
 1. Get all reviews completed and ready to merge.
 2. If time permits
 
