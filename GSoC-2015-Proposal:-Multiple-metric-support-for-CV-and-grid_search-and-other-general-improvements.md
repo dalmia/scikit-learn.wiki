@@ -92,7 +92,7 @@ Probably related issues/ideas to look at are [#2733](https://github.com/scikit-l
 
 This would involve 1 week to discuss what needs to be done further upon Mathieu's existing work and scavenging the PR ([#2759](https://github.com/scikit-learn/scikit-learn/issues/2759) and issue [#1850](https://github.com/scikit-learn/scikit-learn/issues/1850)) for comments and discussions to frame a clear TODO.
 
-I belive this can be completed, with full time involvement, by May end.
+I believe this can be completed, with full time involvement, by May end.
 
 **4. sample_weight support in grid_search cross_validation, learning_curve and rfe.**
 
@@ -136,10 +136,10 @@ Like [Vlad](https://github.com/vene) notes cross validation is an important tool
 `TODO` add technical stuff that make up the tut.
 
 **Goal:**
-To forge an exhaustive CV tutorial that could help users use scikit-learns CV tools effectively.
+To forge an exhaustive CV tutorial that could help users use scikit-learns CV tools effectively. Thanks to [Olivier](https://github.com/ogrisel) for suggesting this.
 
 **Implementation:**
-I need to have a thorough understading of CV since my entire GSoC proposal revolves around the same. This deliverable, I hope, will help me understand more on cross validation along with its intricasies and all the trivial as well as non trivial CV usecases. Hence I will do this in parallel with the main work, investing 5 hours per week for the same.
+I need to have a thorough understanding of CV since my entire GSoC proposal revolves around the same. This deliverable, I hope, will help me understand more on cross validation along with its intricasies and all the trivial as well as non trivial CV usecases. Hence I will do this in parallel with the main work, investing 5 hours per week for the same.
 
 **8. Improve docstring, examples and documentation.**
 
