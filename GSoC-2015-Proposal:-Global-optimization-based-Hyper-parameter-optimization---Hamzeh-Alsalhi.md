@@ -51,6 +51,8 @@ The project consists of two components:
 
 By modeling a classifiers generalization performance a parameter search can be conducted intelligently and efficiently so that it arrives at the optimal parameters faster than other standard methods. This has been shown to be applicable to structured SVM and convolutional neural networks. In some cases the parameters are tuned to provide higher classifier performance than if a human expert had tuned the parameters.
 
+The value used for guiding the search through the parameter space will be the EI (expected improvement) of a parameter setting over the best seen so far. The expression for the EI can be approximated using a GP.
+
 ### SMAC using Random forests
 
 Sequential Model-based Algorithm Configuration is a recent method that has been developed to optimize the parameters for any automatic process and it has proven useful in machine learning to optimize classifier parameters. It has been shown to scale better with high dimensions and discrete input dimensions than other parameter optimization methods.
