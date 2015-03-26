@@ -4,8 +4,6 @@
 
 **Email** xuewei4d@gmail.com
 
-**Telephone** +1 215 450 0846
-
 **Time Zone** Eastern Daylight Time (UTC -4:00)
 
 **IRC handle including network** WeiXue@irc.freenode.net
