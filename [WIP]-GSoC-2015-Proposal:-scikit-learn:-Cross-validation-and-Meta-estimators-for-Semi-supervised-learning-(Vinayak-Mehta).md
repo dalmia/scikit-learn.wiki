@@ -53,23 +53,12 @@ Semi-supervised learning is a class of supervised learning tasks and techniques 
 ### Milestones:
 
 * Find an efficient way to improve the cross-validation API to accommodate semi-supervised learning better.
-* Implement the Self-taught learning algorithm.
-* Complete tests, documentation for the newly added components.
-* Add a recommender system example which will use genre classification, based on a subset of the Million Song dataset.
+* Implement the semi-supervised learning algorithms.
+* Write tests, documentation, examples for the newly added components.
 
 ### Implementation:
 
-The self-taught learning algorithm can be summarized as follows: 
 
-Use unlabeled data to construct a new representation (typically a sparse high-dimensional one) 
-Express labeled data in this new representation
-Use existing classification methods in this new space 
-
-The sparse coding algorithm by Olshausen and Field<sup>[6]</sup> will be used for constructing bases from unlabeled data. The labeled data will be projected in the new bases. Once the data is in the new representation, standard supervised methods can be used to classify the data. A natural first comparison can be made against PCA on unlabeled data to construct the new bases. PCA differs in two different ways: it looks for linear structure and requires that new bases be orthogonal, limiting the number of dimensions in the new space to atmost, the number of dimensions in the original data. So, it is hard for PCA to form bases that represent the basic patterns that underlie the data; however, this is not a problem for sparse-coding<sup>[7][8]</sup>.
-
-The implementation of the new API for cross-validation will be done after discussing the best design with the members of the community. Thus, changes will be made to the`sklearn/cross_validation.py` which will be accompanied by appropriate tests and changes in the documentation.
-
-A new module will be added to the `semi_supervised` directory, possibly named `self_taught.py` which will be accompanied by tests and changes in the documentation with a recommender system example.
 
 ### Timeline:
 
