@@ -22,7 +22,7 @@ I am a PhD student in School of Computing and Information Sciences, Florida Inte
 
 **Major** Computer Science
 
-**Current Year and Expected Graduation date** 3rd year, expected graduate on May, 2016
+**Current Year and Expected Graduation date** 3rd year, expected to graduate on May, 2016
 
 **Degree** PhD in pursuit
 
