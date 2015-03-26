@@ -237,21 +237,32 @@ As long as I am awake I'll be mostly online on [gitter](https://gitter.im/ragv) 
 
 ####<u>PERSONAL INFORMATION</u>:
 </br>
-**NAME:** RAGHAV RV</br></br>
-**EMAIL:** ragvrv@gmail.com</br></br>
-**TELEPHONE:** +91 9176370278</br></br>
-**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]</br></br>
-**IRC NICKNAME:** ragv</br></br>
-**GITHUB HANDLE:** ragv</br></br>
-**BLOG:** http://rvraghav93.blogspot.com</br></br>
-**BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default</br>
+**NAME:** RAGHAV RV
+
+**EMAIL:** ragvrv@gmail.com
+
+**TELEPHONE:** +91 9176370278
+
+**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]
+
+**IRC NICKNAME:** ragv
+
+**GITHUB HANDLE:** ragv
+
+**BLOG:** http://rvraghav93.blogspot.com
+
+**BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default
 
 ####<u>UNIVERSITY INFORMATION</u>:
 </br>
-**UNIVERSITY NAME:** ANNA UNIVERSITY</br></br>
-**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING</br></br>
-**DEGREE:** BACHELOR OF ENGINEERING</br></br>
-**MAJOR:** ELECTRONICS AND COMMUNICATIONS</br></br>
+**UNIVERSITY NAME:** ANNA UNIVERSITY
+
+**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING
+
+**DEGREE:** BACHELOR OF ENGINEERING
+
+**MAJOR:** ELECTRONICS AND COMMUNICATIONS
+
 **GRADUATION YEAR:** 2015</br>
 
 ####<u>ABOUT ME</u>:</br></br>
