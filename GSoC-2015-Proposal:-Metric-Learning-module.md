@@ -23,6 +23,20 @@ The core contribution of this project would be a `metric_learning` (all names ar
 
 Each transformer will also have a `metric_` attribute to get an instance of `DistanceMetric`, that can be used in KNN.
 
+    ml = LMNNTransformer()
+    knn = KNeighborsClassifier()
+    pl = Pipeline( ('ml', ml), ('knn', knn) )
+    pl.fit(X_train, y_train)
+    pl.predict(X_test)
+
+Similarity learning:
+
+    ml = LMNNSimilarity()
+    sc = SpectralClustering()
+    pl = Pipeline( ('ml', ml), ('sc', sc) )
+    pl.fit(X_train, y_train)
+    pl.predict(X_test)
+
 ### Details
 I propose to implement several highly recognized and most cited algorithms:
 * LMNN — [Distance Metric Learning for Large Margin Nearest Neighbor Classification](http://papers.nips.cc/paper/2795-distance-metric-learning-for-large-margin-nearest-neighbor-classification.pdf)
