@@ -4,9 +4,11 @@
 
 **Email** xuewei4d@gmail.com
 
+**Telephone** +1 215 450 0846
+
 **Time Zone** Eastern Daylight Time (UTC -4:00)
 
-**IRC** WeiXue
+**IRC handle including network** WeiXue@irc.freenode.net
 
 **Source control username** Github: xuewei4d
 
@@ -31,7 +33,7 @@ I am a PhD student in School of Computing and Information Sciences, Florida Inte
 **Proposal Title** scikit-learn: Improve GMM module
 
 ## Abstract
-Current GMM, VBGMM and DPGMM implementations in scikit-learn have many problems. They suffer from interface incompatibility, potential bugs and incomplete testing. In this project, I propose to clean up APIs of GMM, re-implement VBGMM and DPGMM based on well-acknowledged literature, and pass various test cases. 
+Current GMM, VBGMM and DPGMM implementations in scikit-learn have many problems. They suffer from interface incompatibility, potential bugs and incomplete testing. In this project, I propose to clean up APIs of GMM, re-implement the updating functions of VBGMM and DPGMM based on well-acknowledged literature, and pass various test cases. 
 
 This proposal is organized as follows. **Model Introduction** section gives a brief overview of Gaussian mixture model, variational Bayesian Gaussian mixture model and Dirichlet process Gaussian mixture model. Next, **Motivation** section states the existing problems in the scikit-learn. **Plan** section outlines the details solving these problems in my GSoC participation. 
 
@@ -140,8 +142,8 @@ As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointe
 16. Hastie, Trevor, et al. The elements of statistical learning. Vol. 2. No. 1. New York: springer, 2009.
 17. [mclust](http://www.stat.washington.edu/mclust/). An R package for normal mixture modeling via EM, model-based clustering, classification, and density estimation. 
 18. [Matlab gmdistribution](http://www.mathworks.com/help/stats/gmdistribution-class.html)
-19. [BayesPy](http://www.bayespy.org)
-20. [Variational Dirichlet Process Gaussian Mixture Model](https://sites.google.com/site/kenichikurihara/academic-software/variational-dirichlet-process-gaussian-mixture-model)
+19. [BayesPy (Python)](http://www.bayespy.org)
+20. [Variational Dirichlet Process Gaussian Mixture Model (Matlab)](https://sites.google.com/site/kenichikurihara/academic-software/variational-dirichlet-process-gaussian-mixture-model)
 21. [Wikipedia Mixture Model](http://en.wikipedia.org/wiki/Mixture_model)
 
 
