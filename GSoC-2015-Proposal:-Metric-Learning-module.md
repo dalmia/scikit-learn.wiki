@@ -10,7 +10,7 @@
 I’m a MSc-level student in Computer Science and Software Engineering at Saint-Petersburg State University, Russia. I also study Data Mining at Computer Science Center and Yandex School of Data Analysis. I’ve completed several Machine Learning classes, and did a project on recommendation systems. I also did several internships with one of them being a research-oriented ML internship.
 
 ## Proposal
-My proposal is to introduce a new module designed for Metric Learning. This is an established area of research whose methods would be nice to have implemented in scikit-learn. Those metrics could be used in KNN classifier, and KMeans once (and if) such support is added.
+My proposal is to introduce a new module designed for Metric Learning. This is an established area of research whose methods would be nice to have implemented in scikit-learn. Those metrics could be used to facilitate distance-based classifiers (like KNN) and clustering.
 
 Most of metric learning models learn a positive-semidefinite matrix A, which corresponds to a [Mahalanobis distance](http://en.wikipedia.org/wiki/Mahalanobis_distance). It can be shown (`x^T A y = x^T L^T L y = (L x)^T (L y)` where `A = L^T L` is a Cholesky decomposition) that this is equivalent to a (linear) mapping of the data into a new space and then taking the Euclidean distance. Thus, all of, so to say, linear metric learners can be implemented as transformers: we just apply `L` from the Cholesky decomposition to our data.
  
@@ -36,6 +36,8 @@ Similarity learning:
     pl = Pipeline( ('ml', ml), ('sc', sc) )
     pl.fit(X_train, y_train)
     pl.predict(X_test)
+
+Alternatively, since similarity is just an RBF kernel on top of usual distance, and to avoid code duplication, all the `Similarity` transformers can be implemented using an adapter similar to `OneVsRestClassifier` on top of usual Transformers. 
 
 ### Details
 I propose to implement several highly recognized and most cited algorithms:
