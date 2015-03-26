@@ -49,7 +49,7 @@ I propose to implement several highly recognized and most cited algorithms:
 
 ## Timeline
 
-### Weeks Now — 0
+### April, 27th — May, 24th
 Get a clear understanding of all algorithms, sketch their design.
 
 ### May, 25th — June, 14th (3 weeks)
