@@ -32,11 +32,11 @@ This was suggested by [Joel](https://github.com/jnothman) in the issue [#1848](h
 
 **Motivation:**
 
-Cross Validation and Model Selection related modules have grown over time via many great contributions. These need a clean up and assembly into a toplevel module `model_selection` to group together related algorithms to enhance usability. For instance, `grid_search.py` contains `RandomizedSearchCV` which is a not quite appropriate structure as pointed out in the above issue.
+Cross Validation and Model Selection related modules have grown over time via many great contributions. These need a clean up and assembly into a toplevel module `model_selection`, to group together related algorithms which will enhance their usability. For instance, `grid_search.py` contains `RandomizedSearchCV` which is not a quite appropriate structure as pointed out in the above issue.
 
 **Goal:**
 
-The goal is to group together related algorithms / classes / functions into below structure (taken from [Joel](https://github.com/jnothman)'s [comment at #1848](https://github.com/scikit-learn/scikit-learn/issues/1848#issuecomment-34628680 "Joel's proposed structure of the model_selection module.")):
+The goal is to group together related algorithms / classes / functions into the below structure which is taken from [Joel](https://github.com/jnothman)'s [comment at PR #1848](https://github.com/scikit-learn/scikit-learn/issues/1848#issuecomment-34628680 "Joel's proposed structure of the model_selection module."):
 
 ```
 sklearn/
@@ -50,7 +50,7 @@ sklearn/
 
 **Implementation:**
 
-This should probably be trivial, and would involve moving all the classes/functions of `learning_curve.py`, `cross_validation.py` and `grid_search.py` into respective files as shown above and providing a clean module level import path as discussed in [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module") and also support the current import structure, for backward compatibility, while issuing a deprecation warnings for those who attempt to use the same.
+This should probably be trivial, and would involve moving all the classes/functions of `learning_curve.py`, `cross_validation.py` and `grid_search.py` into the respective files as shown above and providing a clean module level import path as discussed in [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module") and also support the current import structure, for backward compatibility, while issuing a deprecation warnings for those who attempt to use the same.
 
 I am planning to salvage PR [#4254](https://github.com/scikit-learn/scikit-learn/issues/4254 "[WIP] Clean up of &#96;cross_validation&#96; et al. and &#96;model_selection&#96; refactoring"), for the same.
 
@@ -72,7 +72,7 @@ Search algorithms to optimize and fine tune the model, currently work only with 
 
 **Goal:**
 
-The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t mutliple metrics without having to redo the same manually repeating the search for every single metric)
+The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t mutliple metrics without having to manually repeat the search individually w.r.t every single metric)
 
 **Implementation:**
 
@@ -84,7 +84,7 @@ This is a major work requiring a clean design and a lot of discussions regarding
 
 There are a few other things that need to be discussed and consolidated before coding them up. Thanks to [Vlad](https://github.com/vene) for pointing the same out, I should probably allocate enough time for API discussions. 
 
-Few suggestions were to consider using [masked arrays](http://docs.scipy.org/doc/numpy/reference/maskedarray.html), Pandas, a better dict of arrays and a dedicated class to handle the output. This needs to be discussed with the other developers and consolidated into a nice solution, now that we would be supporting multiple metrics.
+On the issue of how the output should be handled, people had suggested using [masked arrays](http://docs.scipy.org/doc/numpy/reference/maskedarray.html), Pandas, a better dict of arrays and a dedicated class to handle the output. This needs to be discussed with the other developers and consolidated into a nice solution, now that we would be supporting multiple metrics.
 
 Before such a discussion, I should also acquaint myself well with the current situation, the ideas proposed in [#1020](https://github.com/scikit-learn/scikit-learn/issues/1020 "Better access / visualization of grid search results"), where [Andreas](https://github.com/amueller) explores goals on how to better present the output of search algorithms, [#1034](https://github.com/scikit-learn/scikit-learn/issues/1034 "WIP Grid search convenience class") where he attempts to fix the same by introducing a new class to handle the output and [#1842](https://github.com/scikit-learn/scikit-learn/issues/1842 "ENH method to index ParameterGrid points by parameter values") where [Joel](https://githhub.com/jnothman) explores another way to solve [#1020](https://github.com/scikit-learn/scikit-learn/issues/1020 "Better access / visualization of grid search results") by introducing a method to index the parameter grid.
 
@@ -110,7 +110,7 @@ To be frank I am a bit fuzzy with the various options here, as I have not looked
 Since this also involves API discussion, I would probably require around a months time to complete this.
 
 
-In parallel while the above discussions take place, I would also be working on finishing up, if not already done, the `sample_weight` support to all the metrics - Refer [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115 "[MRG] Adding sample_weight support to matthews_corrcoef metric."), [#4067](https://github.com/scikit-learn/scikit-learn/pull/4067 "[WIP]Sample weight support to hamming loss"), [#4087](https://github.com/scikit-learn/scikit-learn/pull/4087 "[MRG] support sample_weight in silhouette_score")
+In parallel, while the above discussions take place, I would also be working on finishing up, if not already done, the `sample_weight` support to all the metrics - Refer [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115 "[MRG] Adding sample_weight support to matthews_corrcoef metric."), [#4067](https://github.com/scikit-learn/scikit-learn/pull/4067 "[WIP]Sample weight support to hamming loss"), [#4087](https://github.com/scikit-learn/scikit-learn/pull/4087 "[MRG] support sample_weight in silhouette_score").
 
 **Estimated completion date:** June 30th
 
@@ -147,13 +147,13 @@ I need to have a thorough understanding of CV since my entire GSoC proposal revo
 
 **Motivation:**
 
-1. The current contributors guide could be more exhaustive and help new contributors who often get stuck with minor git issues and also others in general as a quick reference guide for complex rebase techniques. This should also be helpful in code reviews as core devs can quickly point to this instead of wasting their time over correcting minor mistakes like code formatting etc.
-2. Docstring is the first place people look for when they get stuck with a particular module, it would definitely be helpful to them if we add a minimal example for each model as a quick reference.
+* The current contributors guide could be more exhaustive and help new contributors who often get stuck with minor git issues and also others in general as a quick reference guide for complex rebase techniques. This should also be helpful in code reviews as core devs can quickly point to this instead of wasting their time over correcting minor mistakes like code formatting etc.
+* Docstring is the first place people look for when they get stuck with a particular module, it would definitely be helpful to them if we add a minimal example for each model as a quick reference.
 
 **Goal:**
 
-1. I've suggested [at this wiki page]() the new structure of the contributors guide. The goal would be to fill up all the sections of the suggested tree of headings. Refer - [#3912](https://github.com/scikit-learn/scikit-learn/issues/3912 "Improve guide to contributing")
-2. To add `Examples:` section for as many models as possible. - Refer - [#3846](https://github.com/scikit-learn/scikit-learn/pull/3846 "Add examples to class docs")
+* I've suggested [at this wiki page]() the new structure of the contributors guide. The goal would be to fill up all the sections of the suggested tree of headings. Refer - [#3912](https://github.com/scikit-learn/scikit-learn/issues/3912 "Improve guide to contributing")
+* To add `Examples:` section for as many models as possible. - Refer - [#3846](https://github.com/scikit-learn/scikit-learn/pull/3846 "Add examples to class docs")
 
 **Implementation:**
 
