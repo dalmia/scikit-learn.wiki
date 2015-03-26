@@ -32,7 +32,7 @@ Each transformer will also have a `metric_` attribute to get an instance of `Dis
 Similarity learning:
 
     ml = LMNNSimilarity()
-    sc = SpectralClustering()
+    sc = SpectralClustering(affinity="precomputed")
     pl = Pipeline( ('ml', ml), ('sc', sc) )
     pl.fit(X_train, y_train)
     pl.predict(X_test)
