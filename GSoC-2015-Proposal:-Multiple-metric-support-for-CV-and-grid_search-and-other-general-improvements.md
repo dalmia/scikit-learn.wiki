@@ -98,56 +98,84 @@ I believe this can be completed, with full time involvement, by May end.
 
 **Motivation:**
 
+For scorers that allow a `sample_weight` method, this 
+
 **Goal:**
-Support delegating `sample_weight` and `sample_group` to the scorers.
+Support delegating `sample_weight` and related parameters to the scorers.
 
 **Implementation:**
 
 [Noel Dawe](https://github.com/ndawe) has neatly done this and has also got the same reviewed with positive feedback from core devs at PR [#1574](https://github.com/scikit-learn/scikit-learn/issues/1574 "[WIP] sample_weight support") and [Vlad](https://github.com/vene) at PR [#3524](https://github.com/scikit-learn/scikit-learn/issues/3524 "[WIP] scorer_params and sample_weight support") has put forth ideas which provide mechanisms to allow `sample_group` to be used in scorers.
 
-To be frank I am a bit fuzzy with the various options here, as I have not looked into the same very well, hence I'll start working towards this deliverable by raising a new thread for the same and initiating discussion on the possible approaches to cleanly extend `sample_weight` (and possibly `sample_group` also) support to grid search.
+To be frank I am a bit fuzzy with the various options here, as I have not looked into the same very well, but I beleive the following ideas were attempted/suggested :
 
-Since this also involves API discussion, I would probably require around a months time to complete this.
+* Simply supporting `sample_weight` alone at the top level `GridSearchCV` itself.
+* Adding `fit_params` and `scorer_params` to allow multiple much more flexibility and also provide a way to support `sample_group`.
 
+Hence I'll start working towards this deliverable by raising a new thread for the same and initiating discussion on the API front and later proceed with the evaluation and implementation.
 
-In parallel, while the above discussions take place, I would also be working on finishing up, if not already done, the `sample_weight` support to all the metrics - Refer [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115 "[MRG] Adding sample_weight support to matthews_corrcoef metric."), [#4067](https://github.com/scikit-learn/scikit-learn/pull/4067 "[WIP]Sample weight support to hamming loss"), [#4087](https://github.com/scikit-learn/scikit-learn/pull/4087 "[MRG] support sample_weight in silhouette_score").
+Since this also involves API discussion, I would take around 3 weeks for the same.
 
-**Estimated completion date:** June 30th
+**Estimated completion date:** June 20th
 
-**5. out-of-core grid search and cross validation**
+**5a. out-of-core grid search and cross validation**
 
 **Motivation:**
-For huge data sets, having such out of core algorithms, which work using numpy's mem mapped arrays could be invaluable tool for a data scientist.
+For huge data sets, having such out of core algorithms, wherever `partial_fit` is supported, could be an invaluable tool for a data scientist working with huge data sets.
+
 Though such a goal may not be realized, it is worth exploring options and initiating discussions to perhaps realize the goal in the near future.
 
-TODO
+**Goal:**
+To implement API changes to allow out of the core CV for estimators supporting `partial_fit` method.
+
+**Implmentation:**
+
+So far [Joel](https://www.github.com/jnothman) has [suggested here](https://github.com/scikit-learn/scikit-learn/pull/4294#issuecomment-83269134), that CV iterators be made to return `sample_weights` to help with large mem mapped numpy arrays. This will also help in OOC CV by using `sample_weights` instead of selecting the samples via the indices.
+
+More discussion is needed before deciding on how such OOC CV will be supported in scikit-learn.
 
 **Estimated completion date:** July 31st
 
-**6. Participate in project wide bug fixes/code reviews along the way.**
+**5b. Generalized grid search and early stopping**
 
-I am planning to tackle at the least one bug fix, however minor it may be, unrelated to the scheduled work for that week to help improve our codebase.
+There is a detailed discussion here at [#1626]().
+
+I intend to work on the same in parallel with 5a, assuming major part of both 5a and 5b involves discussions. In any case discussions as well as work towards deliverables 5a and 5b, would probably be mutually exclusive.
+
+**Estimated completion date:** July 31st
+
+**6 Introducing additional CV strategies for non trivial cv tasks**
+
+Recently (as on March 27th) `DisjointKFold` was proposed in PR [#4444](https://github.com/scikit-learn/scikit-learn "Added subject independent KFold").
+
+[Olivier](https://github.com/ogrisel) suggests including a similar one that is a blend of `ShuffleSplit` and `LeavePLabelOut`.
+
+I would like to include more such CV strategies that can help in non trivial cv tasks for our advanced users.
 
 **7. Make an extensive Cross Validation tutorial.**
 
-Thanks to [Olivier](https://github.com/ogrisel) for suggesting the same.
-
 **Motivation:**
-Like [Vlad](https://github.com/vene) notes cross validation is an important tool for every one and our users could benefit from an exhaustive CV tutorial that included best practices
-
-`TODO` add technical stuff that make up the tut.
+Cross Validation is an important tool for every one and our users could benefit from an exhaustive CV tutorial.
 
 **Goal:**
-To forge an exhaustive CV tutorial that could help users use scikit-learns CV tools effectively. Thanks to [Olivier](https://github.com/ogrisel) for suggesting this.
+To forge an exhaustive CV tutorial that could help users use scikit-learns CV tools effectively.
 
 **Implementation:**
 I need to have a thorough understanding of CV since my entire GSoC proposal revolves around the same. This deliverable, I hope, will help me understand more on cross validation along with its intricasies and all the trivial as well as non trivial CV usecases. Hence I will do this in parallel with the main work, investing 5 hours per week for the same.
 
-**8. Improve docstring, examples and documentation.**
+The following sections as suggested by [Olivier](https://github.com/ogrisel) should be added along with others that I may frame based on discussions with my mentors on the go.
+
+* Selection of the CV strategy. There is also a [technical paper highlighting the same](http://arxiv.org/abs/0907.4728).
+* On using stratified CV iterators for [dichotomous](http://en.wikipedia.org/wiki/Dichotomous) classification tasks.
+* How to check if the IID criterion is not broken.
+
+There are just a few of the topics that could be included. I'll add more after an exhaustive survey of available texts on CV.
+
+**8. Improve docstring, examples and contributor documentation.**
 
 **Motivation:**
 
-* The current contributors guide could be more exhaustive and help new contributors who often get stuck with minor git issues and also others in general as a quick reference guide for complex rebase techniques. This should also be helpful in code reviews as core devs can quickly point to this instead of wasting their time over correcting minor mistakes like code formatting etc.
+* The current contributors guide could be more exhaustive and help new contributors who often get stuck with similar git or other minor issues related to conventions / code formatting etc. In general it should serve as a quick reference guide for most version control / convention / code formatting related issues. This should also be helpful in code reviews as core devs can quickly point to this instead of correcting minor mistakes like code formatting etc.
 * Docstring is the first place people look for when they get stuck with a particular module, it would definitely be helpful to them if we add a minimal example for each model as a quick reference.
 
 **Goal:**
@@ -163,6 +191,12 @@ For [#3846](https://github.com/scikit-learn/scikit-learn/issues/3846 "Add exampl
 
 Put together both the goals of this deliverable should take less than 1 hour per day.
 
+**9. Participate in project wide bug fixes/code reviews along the way.**
+
+I am planning to tackle at the least one bug fix, however minor it may be, unrelated to the scheduled work for that week to help bring minor improvements across our codebase.
+
+
+
 ###Timeline
 
 I have my exams on April 9th, 22nd and 25th and hence won't be able to fully devote my time in the month of April alone.
@@ -173,21 +207,25 @@ I have my exams on April 9th, 22nd and 25th and hence won't be able to fully dev
 
 **April 17 - April 30:** 2. Group together, cleanup and organize model evaluation and optimization modules.
 
-**May 1 - May 31:** 3. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
+**May 1 - May 31:** 3a. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
 
-**June 1 - July 30:** 4. Extend `sample_weight` and `sample_group`(?) support to grid search.
+**June 1 - June 10:** 3b. Implement a clean way to present the output of search algorithms
 
-**July 1 - July 30:**
+**June 10 - June 20:** 4. Extend `sample_weight` and `sample_group`(?) support to grid search et al.
 
-**July 20 - July 31:** 
+**June 20 - July 31:** 5a. out-of-core grid search and cross validation.
 
-**August 1 - August 31:** 
+**July 20 - July 31:** 5b. (In parallel) generalized cross validation and early stopping support.
+
+**August 1 - August 10:** 6. Introduce more CV strategies
+
+**August 10 - August 21:** Complete any left overs, and bring the CV tutorial to a good shape.
 
 ####<u>Auxillary Timeline</u></br></br>
 
 **May 1 - Aug 25:** 7. Forge a nice tutorial on CV + add more examples.
 
-**May 1 - Aug 25:** 9. Work on #3912 and 1 example per day for #3846.
+**May 1 - Aug 25:** 8. Work on #3912 and 1 example per day for #3846.
 
 ####My availability during GSoC
 
@@ -199,21 +237,21 @@ As long as I am awake I'll be mostly online on [gitter](https://gitter.im/ragv) 
 
 ####<u>PERSONAL INFORMATION</u>:
 </br>
-**NAME:** RAGHAV RV</br>
-**EMAIL:** ragvrv@gmail.com</br>
-**TELEPHONE:** +91 9176370278</br>
-**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]</br>
-**IRC NICKNAME:** ragv</br>
-**GITHUB HANDLE:** ragv</br>
-**BLOG:** http://rvraghav93.blogspot.com</br>
+**NAME:** RAGHAV RV</br></br>
+**EMAIL:** ragvrv@gmail.com</br></br>
+**TELEPHONE:** +91 9176370278</br></br>
+**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]</br></br>
+**IRC NICKNAME:** ragv</br></br>
+**GITHUB HANDLE:** ragv</br></br>
+**BLOG:** http://rvraghav93.blogspot.com</br></br>
 **BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default</br>
 
 ####<u>UNIVERSITY INFORMATION</u>:
 </br>
-**UNIVERSITY NAME:** ANNA UNIVERSITY</br>
-**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING</br>
-**DEGREE:** BACHELOR OF ENGINEERING</br>
-**MAJOR:** ELECTRONICS AND COMMUNICATIONS</br>
+**UNIVERSITY NAME:** ANNA UNIVERSITY</br></br>
+**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING</br></br>
+**DEGREE:** BACHELOR OF ENGINEERING</br></br>
+**MAJOR:** ELECTRONICS AND COMMUNICATIONS</br></br>
 **GRADUATION YEAR:** 2015</br>
 
 ####<u>ABOUT ME</u>:</br></br>
