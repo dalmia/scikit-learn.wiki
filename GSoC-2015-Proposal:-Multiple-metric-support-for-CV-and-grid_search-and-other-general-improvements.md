@@ -285,7 +285,7 @@ I started with machine learning around September of 2014 and have contributed to
 
 I have made bug fixes at quite a few places and hence am quite well versed with our API.
 
-####<u>My Contributions to scikit-learn (Including only the significant ones)</u></br></br>
+####<u>My Contributions to scikit-learn</br></br>
 
 * [#3891](https://github.com/scikit-learn/scikit-learn/pull/3891 "Decision function for the OneVsOneClassifier") - (merged) - Decision function for the `OneVsOneClassifier`
 * [#4295](https://github.com/scikit-learn/scikit-learn/pull/4295 "Scaling scores to (-0.5, 0.5) instead of [-0.4, 0.4]") - (merged) - Scaling scores to `(-0.5, 0.5)` instead of `[-0.4, 0.4]`
