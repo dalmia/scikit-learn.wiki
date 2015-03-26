@@ -152,7 +152,7 @@ I need to have a thorough understanding of CV since my entire GSoC proposal revo
 
 **Goal:**
 
-* I've suggested [at this wiki page]() the new structure of the contributors guide. The goal would be to fill up all the sections of the suggested tree of headings. Refer - [#3912](https://github.com/scikit-learn/scikit-learn/issues/3912 "Improve guide to contributing")
+* I've suggested [at this wiki page](https://github.com/scikit-learn/scikit-learn/wiki/Contributors-Guide) the new structure of the contributors guide. The goal would be to fill up all the sections of the suggested tree of headings. Refer - [#3912](https://github.com/scikit-learn/scikit-learn/issues/3912 "Improve guide to contributing")
 * To add `Examples:` section for as many models as possible. - Refer - [#3846](https://github.com/scikit-learn/scikit-learn/pull/3846 "Add examples to class docs")
 
 **Implementation:**
