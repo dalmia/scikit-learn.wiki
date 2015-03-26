@@ -87,9 +87,9 @@ Issue to get started : https://github.com/scikit-learn/scikit-learn/issues/4202
 
 **Possible candidate:** Artem Sobolev (Barmaley-exe)
 
-**Proposal:** [Wiki Page Link](https://github.com/scikit-learn/scikit-learn/wiki/%5BWIP%5D-GSoC-2015-Proposal:-Metric-Learning-module)
+**Proposal:** [Wiki Page Link](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-Metric-Learning-module)
 
-**Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with KNNs and as transformers. Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
+**Goal:** add some of metric learning algorithms (like NCA, ITML, LMNN) to be used with as transformers to facilitate distance-based methods (like KNN or some of clustering methods). Brian Kulis has a [survey](http://web.cse.ohio-state.edu/~kulis/pubs/ftml_metric_learning.pdf) and a [tutorial](http://www.slideshare.net/zukun/metric-learning-icml2010-tutorial) on metric learning, that seem to be a good place to start.
 
 
 ## Improve the cross-decomposition module
