@@ -63,7 +63,7 @@ The iterative self-learning method [1] [2] will be used to implement a meta-esti
 Also, I propose on implementing the following algorithm in addition to improving existing graph-based ones.
 
 * Transductive SVM [3]
-* More algorithms will be added upon discussion with the community..
+* More algorithms will be added upon discussion with the community.
 
 **Timeline:**
 
