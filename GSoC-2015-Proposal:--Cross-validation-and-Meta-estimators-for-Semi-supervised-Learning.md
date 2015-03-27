@@ -20,19 +20,19 @@ KDD Cup 2013 - Author-Paper Identification Challenge (Track 1) 6th/554
 
 ## Project Proposal
 ### Abstract
-Though being the de facto statistical machine learning library for Python, scikit-learn’s capabilities on semi-supervised learning are still not fully established.
+Though being the de facto statistical machine learning library for Python, `scikit-learn`’s capabilities on semi-supervised learning are still not fully established.
 
-The goal of this project is to provide new algorithm implementations for the sklearn.semi_supervised subpackage, improve existing ones and enable it to interact smoothly and correctly with other components. We particularly want to support cross validation for semi-supervised learning.
+The goal of this project is to provide new algorithm implementations for the `sklearn.semi_supervised` subpackage, improve existing ones and enable it to interact smoothly and correctly with other components. We particularly want to support cross validation for semi-supervised learning.
 
 ### Details
 
-At this moment if someone wants to do semi-supervised learning task using scikit-learn, he or she will find that only two graph-based methods, called "LabelPropagation" and "LabelSpreading" respectively, are available in the sklearn.semi_supervised subpackage.
+At this moment if someone wants to do semi-supervised learning task using `scikit-learn`, he or she will find that only two graph-based methods, called `LabelPropagation` and `LabelSpreading` respectively, are available in the `sklearn.semi_supervised` subpackage.
 
 This subpackage looks like deserted compared to others and huge improvement is possible. I decompose the task into three parts.
 
 #### Cross Validation for Semi-supervised Learning
 
-Currently the sklearn.cross_validation module is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
+Currently the `sklearn.cross_validation` module is unaware of unlabeled data. When splitting the dataset, it blindly puts unlabeled data into testing set, which is meaningless and also confuses the scoring function.
 
 We have to modify the current cross validation infrastructure to make it work correctly for semi-supervised algorithms (including newly added ones) and try to maintain backward compatibility (existing code for cross validation on supervised learning can run without modification).
 
@@ -48,25 +48,25 @@ I'll actively participate in the discussion in April and give my suggestions rel
 
 There's still room for improvement on the existing implementations. For example, documentation and a closed form version presented in [2] which surpasses the current iterative framework.
 
-"LabelPropagation" and "LabelSpreading", as stated in the documentation, were implemented according to a book chapter [3], which has different parameter notations and settings compared to the original papers.
+`LabelPropagation` and `LabelSpreading`, as stated in the documentation, were implemented according to a book chapter [3], which has different parameter notations and settings compared to the original papers.
 
 I'm already working on clarifying this in the documentation as well as adjusting the parameter settings to make them conform to the original meanings.
 
 Also the current implementation requires that unlabeled data have a pseudo label "-1", we may change this after the new cross validation API has been forged.
 
-Besides that, "LabelSpreading" (may be a name invented by the authors of [3]) corresponds to the iterative framework in [2]. But [2] clearly recommends a closed form solution it gives and only uses iterative framework as an intermediate step of proof. [3] doesn't emphasize this point because it just intends to give an introduction to different label propagation algorithms on a similarity graph.
+Besides that, `LabelSpreading` (may be a name invented by the authors of [3]) corresponds to the iterative framework in [2]. But [2] clearly recommends a closed form solution it gives and only uses iterative framework as an intermediate step of proof. [3] doesn't emphasize this point because it just intends to give an introduction to different label propagation algorithms on a similarity graph.
 
 I'll implement the previously neglected closed form solution as it is expected to be much faster and more elegant.
 
 #### New Algorithm Implementations for Semi-supervised Learning
 
-I plan to implement two or three new algorithms for sklearn.semi_supervised.
+I plan to implement two or three new algorithms for `sklearn.semi_supervised`.
 
 One example in the idea page is the “self-taught learning” algorithm as specified in [1]. It’s generally a semi-supervised algorithm because it uses both labeled and unlabeled data for training and tests on unseen data, though the authors emphasize that labeled and unlabeled data don’t necessarily share the same distribution. So this algorithm is quite useful when only random unlabeled data can be obtained. In this situation label propagation won't work.
 
 Besides that, my personal preferences are the family of semi-supervised SVMs (S3VMs), like the semi-supervised SVM (Bennett & Demiriz, 1999), the transductive SVM (TSVM) (Joachims, 1999), and the Laplacian SVM (Belkin et al., 2006). It's a very popular type of algorithms in the semi-supervised learning field. I think users will be very happy to be able to run them using scikit-learn.
 
-We may have to implement S3VMs from scratch because the current basis of sklearn.svm, libSVM, doesn't directly provide an SVM formulation for the objective functions of S3VMs. Also, S3VMs' objective functions are non-convex, which are different from SVM's.
+We may have to implement S3VMs from scratch because the current basis of `sklearn.svm`, `libSVM`, doesn't directly provide an SVM formulation for the objective functions of S3VMs. Also, S3VMs' objective functions are non-convex, which are different from SVM's.
 
 Other nice candidates are generative models like semi-supervised naive Bayes.
 
