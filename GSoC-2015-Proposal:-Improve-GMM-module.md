@@ -1,37 +1,5 @@
-# Student Information
-
-**Name** Wei Xue
-
-**Email** xuewei4d@gmail.com
-
-**Time Zone** Eastern Daylight Time (UTC -4:00)
-
-**IRC handle including network** WeiXue@irc.freenode.net
-
-**Source control username** Github: xuewei4d
-
-**Instant Messaging information** GTalk: xuewei4d@gmail.com
-
-**Blog** http://xuewei4d.github.io
-
-## Student Background
-I am a PhD student in School of Computing and Information Sciences, Florida International University, US. My main research interests are Machine Learning, Text Mining. I have passed several machine learning related courses in class Machine Learning, Graphical Models, Computer Vision. I also received certifications of two MOOC courses, [Convex Optimization](http://online.stanford.edu/course/convex-optimization-winter-2014), [Machine Learning Techniques](https://www.coursera.org/course/ntumltwo). In these course projects, I used Python and Matlab to solve convex optimization problems and implemented prototypes of Bagging, AdaBoost, CART, RandomForest and Neural Networks. I have been using Python as my primary programming language for 3 years. In the research projects, I programmed crawlers to collect user comments from travel websites, processed text data with scikit-learn, and built topic models with C++. I also have experience of implementing Gibbs sampling for Dirichlet process Gaussian mixture models on Matlab.
-
-# University Information
-**University** Florida International University
-
-**Major** Computer Science
-
-**Current Year and Expected Graduation date** 3rd year, expected to graduate on May, 2016
-
-**Degree** PhD in pursuit
-
-# Project Proposal Information
-
-**Proposal Title** scikit-learn: Improve GMM module
-
 ## Abstract
-Current GMM, VBGMM and DPGMM implementations in scikit-learn have many problems. They suffer from interface incompatibility, potential bugs and incomplete testing. In this project, I propose to clean up APIs of GMM, re-implement the updating functions of VBGMM and DPGMM based on well-acknowledged literature, and pass various test cases. p
+Current GMM, VBGMM and DPGMM implementations in scikit-learn have many problems. They suffer from interface incompatibility, potential bugs and incomplete testing. In this project, I propose to clean up APIs of GMM, re-implement the updating functions of VBGMM and DPGMM based on well-acknowledged literature, and pass various test cases.
 
 This proposal is organized as follows. **Model Introduction** section gives a brief overview of Gaussian mixture model, variational Bayesian Gaussian mixture model and Dirichlet process Gaussian mixture model. Next, **Motivation** section states the existing problems in the scikit-learn. **Plan** section outlines the details solving these problems in my GSoC participation. 
 
@@ -66,9 +34,9 @@ GMM, VBGMM and DPGMM are very popular in various machine learning applications [
 To save GMM, VBGMM and DPGMM modules from the danger of decay, I present the following detailed plan in this GSoC program.
 
 ### Documentation 
-The large part of documentation for these modules is mathematical derivations. The textbook PRML [14] gives detailed updating equations for Gaussian mixture model and variational inference, except some derivation steps for updating functions are skipped. Blei's paper [13] gives the updating functions of variational inference for Dirichlet process mixtures with exponential distributions. Gaussian distribution is one of exponential distributions, but the specific updating equations should be derived. Existing documents concerning [derivation for VBGMM DPGMM](http://scikit-learn.org/dev/modules/dp-derivation.html#the-updates) are not consistent with research literature. It might be the cause of incorrect algorithm output. I will document the  updating equations for all models in detail. The goal of this part is to guarantee derivations correct, clean and easy to understand.
+The derivations of the updating rules of three modules are critical for implementation. The textbook PRML [14] gives detailed updating equations for Gaussian mixture model and variational inference, except some derivation steps for updating functions are skipped. Blei's paper [13] gives the updating functions of variational inference for Dirichlet process mixtures with exponential distributions. Gaussian distribution is one of exponential distributions, but the specific updating equations should be derived. Existing documents concerning [derivation for VBGMM DPGMM](http://scikit-learn.org/dev/modules/dp-derivation.html#the-updates) are not consistent with research literature. As far as I know, it has not been thoroughly investigated since the initial implementation [26]. It might be the cause of incorrect algorithm output. I will document the updating equations for all models in detail. The goal of this part is to guarantee derivations correct, clean and easy to understand.
 
-Other documentation including docstrings, examples will also be updated with the convention of scikit-learn. Several IPython Notebooks will also demonstrate how to use these three models with intuitive pictures.
+Other documentation such as docstrings and examples will also be updated with the convention of scikit-learn. Several IPython Notebooks will also demonstrate how to use these three models with intuitive pictures.
 
 ### Design Interface 
 The API inconsistency needs to be resolved at the very first place for all of three classes. The discussion in [Issue 2473](https://github.com/scikit-learn/scikit-learn/issues/2473), [Issue 3813](https://github.com/scikit-learn/scikit-learn/issues/3813), [Issue 4062](https://github.com/scikit-learn/scikit-learn/issues/4062) and [Issue 4429](https://github.com/scikit-learn/scikit-learn/issues/4429) shed light on new interface. In this stage, after group discussion, I will nail down a clean and consistent interface shared by GMM, VBGMM and DPGMM. KDE, another density estimator, should also be taken into account.
@@ -90,23 +58,25 @@ The problems reported in VBGMM and DPGMM are the tip of an iceberg. The current 
 - Fix the emerged bugs and refactor problematic methods
 - Better initialization strategy [Optional] [15]
 
-### Testing
-As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointed out, there are some potential bugs in the current implementation. It cannot pass toy tests. Moreover, the test cases have not even been done for VBGMM and DPGMM. In this part, each feature is accompanied by a comprehensive set of testing. The test data sets include, for example, random generated toy examples, Iris data set, Old Faithful data set. The test cases consists of the following several parts.
+### Test
+As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointed out, there are some potential bugs in the current implementation. It cannot pass toy tests. Moreover, the test cases have not even been done for VBGMM and DPGMM. In this part, each feature is accompanied by a comprehensive set of testing. The test data sets include, for example, random generated toy examples, Iris data set, Old Faithful data set. The testing part consists of the following several parts.
 
-- Test help functions and class methods in modules
-- Test friendly exception message
+- Discuss the reasonable testing methods for variational inference, since it is difficult to test the correctness of nondeterministic algorithm like MCMC.
+- Unit test with the updating functions in E-step and M-step
+- Integration test with the convergence in terms of log-likelihood, numerical stability [22]
 - Benchmark with regards to n_samples, n_features, n_components, n_iterations, tolerance and four covariance type. 
     + Plot the likelihood (or lower-bound) against the above variables
     + Use the model as a classifier to test accuracy, recall and f1-score
-- Do profiling on memory usage and runtime. If acceleration is considered, compare the improved against current implementation in terms of performance
+- Do profiling on memory usage and runtime to find out the bottleneck. Improve and compare it against current implementation in terms of performance.
 
 ## Time line
-* Week 1 
-    - Derivate mathematical equations
+* Week 1, 2
+    - Derivate the updating rules of models
+    - Discuss on the testing methods for variational inference
+    - Discuss on the consistent interface
+* Week 3, 4
+    - Clean the API of GMM and fix bugs
     - Improve documents and examples for GMM
-* Week 2, 3, 4
-    - Discuss the consistent interface
-    - Clean the API of GMM
     - Test and Documentation
 * Week 5, 6, 7, 8
     - Debug and implement VBGMM 
@@ -140,9 +110,10 @@ As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointe
 16. Hastie, Trevor, et al. The elements of statistical learning. Vol. 2. No. 1. New York: springer, 2009.
 17. [mclust](http://www.stat.washington.edu/mclust/). An R package for normal mixture modeling via EM, model-based clustering, classification, and density estimation. 
 18. [Matlab gmdistribution](http://www.mathworks.com/help/stats/gmdistribution-class.html)
-19. [BayesPy (Python)](http://www.bayespy.org)
-20. [Variational Dirichlet Process Gaussian Mixture Model (Matlab)](https://sites.google.com/site/kenichikurihara/academic-software/variational-dirichlet-process-gaussian-mixture-model)
+19. [BayesPy](http://www.bayespy.org) (A Python implementation)
+20. [Variational Dirichlet Process Gaussian Mixture Model](https://sites.google.com/site/kenichikurihara/academic-software/variational-dirichlet-process-gaussian-mixture-model) (A Matlab implementation)
 21. [Wikipedia Mixture Model](http://en.wikipedia.org/wiki/Mixture_model)
+22. [PR 116 Variational infinite gmm](https://github.com/scikit-learn/scikit-learn/pull/116) (The initial PR of VBGMM and DPGMM)
 
 
 ## Past Work
