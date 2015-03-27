@@ -67,7 +67,7 @@ As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointe
 
 - Discuss the reasonable testing methods for variational inference, since it is difficult to test the correctness of nondeterministic algorithm like MCMC.
 - Unit test with the updating functions in E-step and M-step
-- Integration test with numerical stability [22], the convergence in terms of log-likelihood
+- Integration test with numerical stability [22] and the convergence in terms of log-likelihood. There are some recent discussion about the problems of variational inference in NIPS workshop [[NIPS 2014 Workshop](https://sites.google.com/site/variationalworkshop/)]. I will do some research on these.
 - Benchmark with regards to n_samples, n_features, n_components, n_iterations, tolerance and four covariance type. 
     + Plot the likelihood (or lower-bound) against some of the above variables
     + Use the model as a classifier to test accuracy, recall and f1-score
@@ -118,6 +118,7 @@ As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointe
 20. [Variational Dirichlet Process Gaussian Mixture Model](https://sites.google.com/site/kenichikurihara/academic-software/variational-dirichlet-process-gaussian-mixture-model) (A Matlab implementation)
 21. [Wikipedia Mixture Model](http://en.wikipedia.org/wiki/Mixture_model)
 22. [PR 116 Variational infinite gmm](https://github.com/scikit-learn/scikit-learn/pull/116) (The initial PR of VBGMM and DPGMM)
+23. [NIPS 2014 Workshop](https://sites.google.com/site/variationalworkshop/)
 
 
 ## Past Work
