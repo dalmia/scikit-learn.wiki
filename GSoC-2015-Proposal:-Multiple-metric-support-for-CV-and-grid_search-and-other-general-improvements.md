@@ -72,7 +72,7 @@ Search algorithms to optimize and fine tune the model, currently work only with 
 
 **Goal:**
 
-The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t mutliple metrics without having to manually repeat the search individually w.r.t every single metric)
+The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t multiple metrics without having to manually repeat the search individually w.r.t every single metric)
 
 **Implementation:**
 
@@ -108,7 +108,7 @@ Support delegating `sample_weight` (and related parameters(?)) to the scorers.
 
 [Noel Dawe](https://github.com/ndawe) has attempted this has also got the same reviewed with positive feedback from core devs at PR [#1574](https://github.com/scikit-learn/scikit-learn/issues/1574 "[WIP] sample_weight support") and [Vlad](https://github.com/vene) at PR [#3524](https://github.com/scikit-learn/scikit-learn/issues/3524 "[WIP] scorer_params and sample_weight support") has put forth ideas which provide mechanisms to allow multiple parameters to be neatly passed to the scorer.
 
-To be frank I am a bit fuzzy with the various options here, as I have not looked into the same very well, but I beleive the following ideas were attempted/suggested :
+To be frank I am a bit fuzzy with the various options here, as I have not looked into the same very well, but I believe the following ideas were attempted/suggested :
 
 * Simply supporting `sample_weight` alone at the top level `GridSearchCV` itself.
 * Adding `fit_params` and `scorer_params` to allow multiple such estimator / scorer parameters which add flexibility and also provide a way to support `sample_group`.
@@ -123,7 +123,7 @@ Since this also involves API discussion, I would take around 3 weeks for the sam
 
 There is a detailed discussion here at [#1626](https://github.com/scikit-learn/scikit-learn/issues/1626 "API Proposal: Genearlized Cross-Validation and Early Stopping.")
 
-The basic idea behind generalized cv is that estimators should provide a nice functionality for tuning its multiple parameters. This should work seamlessly with grid search. Such a setup will help build the estimator specific cv functionality inside the estimator itself and the more generalized stuff into our gridsearch module which should ideally work together with the estimators CV functionality.
+The basic idea behind generalized cv is that estimators should provide a nice functionality for tuning its multiple parameters. This should work seamlessly with grid search. Such a setup will help build the estimator specific cv functionality inside the estimator itself and the more generalized stuff into our grid search module which should ideally work together with the estimators CV functionality.
 
 This involves heavy discussions and exchange of multiple ideas as this is a major API change which would involve touching several estimators and the grid search module as well. As [Andreas](https://github.com/amueller) and [Olivier](https://github.com/ogrisel) note, this is probably not easy and might not get fully implemented. But this should at the least kindle enough discussion and attempt at implementing the end goal. This should pave way for a full fledged implementation perhaps in the near future.
 
@@ -142,13 +142,13 @@ I would like to include more such CV strategies that can help in non trivial cv 
 **7. Make an extensive Cross Validation tutorial.**
 
 **Motivation:**
-Cross Validation is an important tool for every one and our users could benefit from an exhaustive CV tutorial.
+Cross Validation is an important tool for everyone and our users could benefit from an exhaustive CV tutorial.
 
 **Goal:**
 To forge an exhaustive CV tutorial that could help users use scikit-learns CV tools effectively.
 
 **Implementation:**
-I need to have a thorough understanding of CV since my entire GSoC proposal revolves around the same. This deliverable, I hope, will help me understand more on cross validation along with its intricasies and all the trivial as well as non trivial CV usecases. Hence I will do this in parallel with the main work, investing 5 hours per week for the same.
+I need to have a thorough understanding of CV since my entire GSoC proposal revolves around the same. This deliverable, I hope, will help me understand more on cross validation along with its intricacies and all the trivial as well as non trivial CV usecases. Hence I will do this in parallel with the main work, investing 5 hours per week for the same.
 
 The following sections as suggested by [Olivier](https://github.com/ogrisel) should be added along with others that I may frame based on discussions with my mentors on the go.
 
@@ -206,7 +206,7 @@ I have my exams on April 9th, 22nd and 25th and hence won't be able to fully dev
 
 **August 10 - August 21:** Complete any left overs, and bring the CV tutorial to a good shape.
 
-####<u>Auxillary Timeline</u></br></br>
+####<u>Auxiliary Timeline</u></br></br>
 
 **May 1 - Aug 25:** 7. Forge a nice tutorial on CV + add more examples.
 
