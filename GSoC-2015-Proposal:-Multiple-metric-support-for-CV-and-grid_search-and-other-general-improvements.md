@@ -94,23 +94,24 @@ This would involve 1 week to discuss what needs to be done further upon Mathieu'
 
 I believe this can be completed, with full time involvement, by May end.
 
-**4. sample_weight support in grid_search cross_validation, learning_curve and rfe.**
+**4. sample_weight support in grid_search et al.**
 
 **Motivation:**
 
-For scorers that allow a `sample_weight` method, this 
+Currently custom scorers which take in the`sample_weight` cannot be effectively used in grid search which does not support
+delegating the `sample_weight` parameter. This could hamper usability and hence needs to be fixed.
 
 **Goal:**
-Support delegating `sample_weight` and related parameters to the scorers.
+Support delegating `sample_weight` (and related parameters(?)) to the scorers.
 
 **Implementation:**
 
-[Noel Dawe](https://github.com/ndawe) has neatly done this and has also got the same reviewed with positive feedback from core devs at PR [#1574](https://github.com/scikit-learn/scikit-learn/issues/1574 "[WIP] sample_weight support") and [Vlad](https://github.com/vene) at PR [#3524](https://github.com/scikit-learn/scikit-learn/issues/3524 "[WIP] scorer_params and sample_weight support") has put forth ideas which provide mechanisms to allow `sample_group` to be used in scorers.
+[Noel Dawe](https://github.com/ndawe) has attempted this has also got the same reviewed with positive feedback from core devs at PR [#1574](https://github.com/scikit-learn/scikit-learn/issues/1574 "[WIP] sample_weight support") and [Vlad](https://github.com/vene) at PR [#3524](https://github.com/scikit-learn/scikit-learn/issues/3524 "[WIP] scorer_params and sample_weight support") has put forth ideas which provide mechanisms to allow multiple parameters to be neatly passed to the scorer.
 
 To be frank I am a bit fuzzy with the various options here, as I have not looked into the same very well, but I beleive the following ideas were attempted/suggested :
 
 * Simply supporting `sample_weight` alone at the top level `GridSearchCV` itself.
-* Adding `fit_params` and `scorer_params` to allow multiple much more flexibility and also provide a way to support `sample_group`.
+* Adding `fit_params` and `scorer_params` to allow multiple such estimator / scorer parameters which add flexibility and also provide a way to support `sample_group`.
 
 Hence I'll start working towards this deliverable by raising a new thread for the same and initiating discussion on the API front and later proceed with the evaluation and implementation.
 
@@ -118,29 +119,13 @@ Since this also involves API discussion, I would take around 3 weeks for the sam
 
 **Estimated completion date:** June 20th
 
-**5a. out-of-core grid search and cross validation**
+**5. Generalized grid search and early stopping**
 
-**Motivation:**
-For huge data sets, having such out of core algorithms, wherever `partial_fit` is supported, could be an invaluable tool for a data scientist working with huge data sets.
+There is a detailed discussion here at [#1626](https://github.com/scikit-learn/scikit-learn/issues/1626 "API Proposal: Genearlized Cross-Validation and Early Stopping.")
 
-Though such a goal may not be realized, it is worth exploring options and initiating discussions to perhaps realize the goal in the near future.
+The basic idea behind generalized cv is that estimators should provide a nice functionality for tuning its multiple parameters. This should work seamlessly with grid search. Such a setup will help build the estimator specific cv functionality inside the estimator itself and the more generalized stuff into our gridsearch module which should ideally work together with the estimators CV functionality.
 
-**Goal:**
-To implement API changes to allow out of the core CV for estimators supporting `partial_fit` method.
-
-**Implmentation:**
-
-So far [Joel](https://www.github.com/jnothman) has [suggested here](https://github.com/scikit-learn/scikit-learn/pull/4294#issuecomment-83269134), that CV iterators be made to return `sample_weights` to help with large mem mapped numpy arrays. This will also help in OOC CV by using `sample_weights` instead of selecting the samples via the indices.
-
-More discussion is needed before deciding on how such OOC CV will be supported in scikit-learn.
-
-**Estimated completion date:** July 31st
-
-**5b. Generalized grid search and early stopping**
-
-There is a detailed discussion here at [#1626]().
-
-I intend to work on the same in parallel with 5a, assuming major part of both 5a and 5b involves discussions. In any case discussions as well as work towards deliverables 5a and 5b, would probably be mutually exclusive.
+This involves heavy discussions and exchange of multiple ideas as this is a major API change which would involve touching several estimators and the grid search module as well. As [Andreas](https://github.com/amueller) and [Olivier](https://github.com/ogrisel) note, this is probably not easy and might not get fully implemented. But this should at the least kindle enough discussion and attempt at implementing the end goal. This should pave way for a full fledged implementation perhaps in the near future.
 
 **Estimated completion date:** July 31st
 
@@ -151,6 +136,8 @@ Recently (as on March 27th) `DisjointKFold` was proposed in PR [#4444](https://g
 [Olivier](https://github.com/ogrisel) suggests including a similar one that is a blend of `ShuffleSplit` and `LeavePLabelOut`.
 
 I would like to include more such CV strategies that can help in non trivial cv tasks for our advanced users.
+
+**Estimated completion date:** August 10th
 
 **7. Make an extensive Cross Validation tutorial.**
 
@@ -213,9 +200,7 @@ I have my exams on April 9th, 22nd and 25th and hence won't be able to fully dev
 
 **June 10 - June 20:** 4. Extend `sample_weight` and `sample_group`(?) support to grid search et al.
 
-**June 20 - July 31:** 5a. out-of-core grid search and cross validation.
-
-**July 20 - July 31:** 5b. (In parallel) generalized cross validation and early stopping support.
+**July 20 - July 31:** 5 Generalized cross validation and early stopping support.
 
 **August 1 - August 10:** 6. Introduce more CV strategies
 
@@ -237,33 +222,33 @@ As long as I am awake I'll be mostly online on [gitter](https://gitter.im/ragv) 
 
 ####<u>PERSONAL INFORMATION</u>:
 </br>
-**NAME:** RAGHAV RV
+**NAME:** RAGHAV RV</br>
 
-**EMAIL:** ragvrv@gmail.com
+**EMAIL:** ragvrv@gmail.com</br>
 
-**TELEPHONE:** +91 9176370278
+**TELEPHONE:** +91 9176370278</br>
 
-**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]
+**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]</br>
 
-**IRC NICKNAME:** ragv
+**IRC NICKNAME:** ragv</br>
 
-**GITHUB HANDLE:** ragv
+**GITHUB HANDLE:** ragv</br>
 
-**BLOG:** http://rvraghav93.blogspot.com
+**BLOG:** http://rvraghav93.blogspot.com</br>
 
-**BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default
+**BLOG FEED URL:** http://rvraghav93.blogspot.com/feeds/posts/default</br>
 
 ####<u>UNIVERSITY INFORMATION</u>:
 </br>
-**UNIVERSITY NAME:** ANNA UNIVERSITY
+**UNIVERSITY NAME:** ANNA UNIVERSITY</br>
 
-**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING
+**COLLEGE NAME:** SRI VENKATESWARA COLLEGE OF ENGINEERING</br>
 
-**DEGREE:** BACHELOR OF ENGINEERING
+**DEGREE:** BACHELOR OF ENGINEERING</br>
 
-**MAJOR:** ELECTRONICS AND COMMUNICATIONS
+**MAJOR:** ELECTRONICS AND COMMUNICATIONS</br>
 
-**GRADUATION YEAR:** 2015</br>
+**GRADUATION YEAR:** 2015</br></br>
 
 ####<u>ABOUT ME</u>:</br></br>
 
@@ -285,7 +270,7 @@ I started with machine learning around September of 2014 and have contributed to
 
 I have made bug fixes at quite a few places and hence am quite well versed with our API.
 
-####<u>My Contributions to scikit-learn</br></br>
+####<u>My Contributions to scikit-learn</u></br></br>
 
 * [#3891](https://github.com/scikit-learn/scikit-learn/pull/3891 "Decision function for the OneVsOneClassifier") - (merged) - Decision function for the `OneVsOneClassifier`
 * [#4295](https://github.com/scikit-learn/scikit-learn/pull/4295 "Scaling scores to (-0.5, 0.5) instead of [-0.4, 0.4]") - (merged) - Scaling scores to `(-0.5, 0.5)` instead of `[-0.4, 0.4]`
