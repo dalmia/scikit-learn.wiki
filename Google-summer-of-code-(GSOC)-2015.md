@@ -146,9 +146,9 @@ See #1850 and #2759.
 
 **Possible mentor:** Andreas Mueller
 
-**Possible candidate:** Boyuan Deng (bryandeng)
+**Possible candidate:** Boyuan Deng (bryandeng), Vinayak Mehta (vortex-ape)
 
-**Link to proposal:** [proposal](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:--Cross-validation-and-Meta-estimators-for-Semi-supervised-Learning)
+**Link to proposal:** [Boyuan's proposal](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:--Cross-validation-and-Meta-estimators-for-Semi-supervised-Learning), [Vinayak's proposal](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-Proposal:-scikit-learn:-Cross-validation-and-Meta-estimators-for-Semi-supervised-learning)
 
 **Goal:** Improve support for semi-supervised learning, implement a meta-estimator for self-taught learning.
 
