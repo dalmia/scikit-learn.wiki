@@ -1,14 +1,18 @@
+# Project Proposal Information
+
+**Proposal Title** scikit-learn: Improve GMM module
+
 ## Abstract
-Current GMM, VBGMM and DPGMM implementations in scikit-learn have many problems. They suffer from interface incompatibility, potential bugs and incomplete testing. In this project, I propose to clean up APIs of GMM, re-implement the updating functions of VBGMM and DPGMM based on well-acknowledged literature, and pass various test cases.
+Current implementation of Gaussian mixture model (GMM), variational Bayesian Gaussian mixture model (VBGMM) and Dirichlet process Gaussian mixture model (DPGMM) in scikit-learn have many problems. They suffer from interface incompatibility, incorrect model training and incompleteness of testing. In this project, I propose to clean up APIs of GMM, re-implement the updating functions of VBGMM and DPGMM based on well-acknowledged literature, and pass various test cases.
 
 This proposal is organized as follows. **Model Introduction** section gives a brief overview of Gaussian mixture model, variational Bayesian Gaussian mixture model and Dirichlet process Gaussian mixture model. Next, **Motivation** section states the existing problems in the scikit-learn. **Plan** section outlines the details solving these problems in my GSoC participation. 
 
 ## Model Introduction
-Gaussian mixture model (GMM) is a popular unsupervised clustering method. GMM corresponds a linear combination of several Gaussian distributions to represent the probability distribution of observations. In the classic GMM, with the prefix number of Gaussian component, a set of parameters should be estimated to represent the distribution of the training data. It includes means, covariances and the coefficients of the linear combination. Expectation Maximization (EM) is usually used to find the maximum likelihood parameters of the mixture model. In each iteration, E-step estimates the conditional distribution of the latent variables.  M-step finds the model parameters that maximize the likelihood. 
+Gaussian mixture model (GMM) is a popular unsupervised clustering method. GMM corresponds a linear combination of several Gaussian distributions to represent the probability distribution of observations. In GMM, with the prefix number of Gaussian component, a set of parameters should be estimated to represent the distribution of the training data. It includes means, covariances and the coefficients of the linear combination. Expectation Maximization (EM) is usually used to find the maximum likelihood parameters of the mixture model. In each iteration, E-step estimates the conditional distribution of the latent variables.  M-step finds the model parameters that maximize the likelihood. 
 
 In variational Bayesian Gaussian mixture model (VBGMM), M-step is generalized into full Bayesian estimation, where the parameters are represented by the posterior distribution, instead of only single value like in maximum-likelihood estimation [14, 15].
 
-On the other hand, Dirichlet process Gaussian mixture model (DPGMM) allows a mixture of infinite Gaussian distributions. It uses Dirichlet process as a nonparametric prior of the distribution parameters, and the number of components could vary according to the data. Therefore, one does not have to preset the number of components ahead of time. The simplest way to infer DPGMM is Monte-Carlo Markov chain (MCMC), but it is generally slow to converge. In Blei's paper [13], truncated variational inference is proposed, which has better convergence time. 
+On the other hand, Dirichlet process Gaussian mixture model (DPGMM) allows a mixture of infinite Gaussian distributions. It uses Dirichlet process as a nonparametric prior of the distribution parameters, and the number of components could vary according to the data. Therefore, one does not have to preset the number of components ahead of time. The simplest way to infer DPGMM is Monte-Carlo Markov chain (MCMC), but it is generally slow to converge. In Blei's paper [13], truncated variational inference is proposed, which converges faster than MCMC. 
 
 ## Motivation
 GMM, VBGMM and DPGMM are very popular in various machine learning applications [21]. However, in scikit-learn, the implementation suffers from so many problems, which prohibits the widely use of these models. Every year since 2012 **Improve GMM** topic is in scikit-learn's GSoC To-do list.
@@ -24,7 +28,7 @@ GMM, VBGMM and DPGMM are very popular in various machine learning applications [
     - [Issue 1764 DPGMM - _update_concentrations fail implementation](https://github.com/scikit-learn/scikit-learn/issues/1764) A bug when updating ```gamma_```. It has been fixed.
     - [Issue 2454 Scaling kills DPGMM](https://github.com/scikit-learn/scikit-learn/issues/2454) DPGMM and VBGMM returns incorrect parameter estimations even on simple toy data set.
     - [Issue 4267 Density doesn't normalize in VBGMM and DPGMM](https://github.com/scikit-learn/scikit-learn/issues/4267) The ```score_samples``` method of GMM, VBGMM and DPGMM returns the probability density at given values, however the integration of these values does not equal to 1.
-    - [Issue 4429 incorrect estimated means lead to non positive definite covariance in GMM](https://github.com/scikit-learn/scikit-learn/issues/4429) Users might set ```params``` that broke GMM algorithms.
+    - [Issue 4429 incorrect estimated means lead to non positive definite covariance in GMM](https://github.com/scikit-learn/scikit-learn/issues/4429) Users might set ```params``` that broke GMM training.
 * Documentation
     - [VBGMM DPGMM derivation](http://scikit-learn.org/dev/modules/dp-derivation.html#the-updates) The derivations in these pages are not consistent with the text book such as PRML[14] and MLAPP[15].
 * Testing
@@ -39,10 +43,10 @@ The derivations of the updating rules of three modules are critical for implemen
 Other documentation such as docstrings and examples will also be updated with the convention of scikit-learn. Several IPython Notebooks will also demonstrate how to use these three models with intuitive pictures.
 
 ### Design Interface 
-The API inconsistency needs to be resolved at the very first place for all of three classes. The discussion in [Issue 2473](https://github.com/scikit-learn/scikit-learn/issues/2473), [Issue 3813](https://github.com/scikit-learn/scikit-learn/issues/3813), [Issue 4062](https://github.com/scikit-learn/scikit-learn/issues/4062) and [Issue 4429](https://github.com/scikit-learn/scikit-learn/issues/4429) shed light on new interface. In this stage, after group discussion, I will nail down a clean and consistent interface shared by GMM, VBGMM and DPGMM. KDE, another density estimator, should also be taken into account.
+The API inconsistency needs to be resolved at the very first place for all of three classes. The discussion in [Issue 2473](https://github.com/scikit-learn/scikit-learn/issues/2473), [Issue 3813](https://github.com/scikit-learn/scikit-learn/issues/3813), [Issue 4062](https://github.com/scikit-learn/scikit-learn/issues/4062) and [Issue 4429](https://github.com/scikit-learn/scikit-learn/issues/4429) shed light on new interface. In this stage, I will discuss this issue with group, and nail down a clean and consistent interface shared by GMM, VBGMM and DPGMM. KDE, another density estimator, should also be taken into account.
 
 ### Refurbish GMM
-Based on the discussion of previous issues, the main problem in GMM lies in the interface. This part probably consists the following prospective tasks
+Based on the discussion of previous issues, the main problem in GMM lies in the interface. This part probably consists the following possible prospective sub-tasks.
 
 - Rename GMM to GaussianMixture in order to make it consistent with naming convention
 - Implement ```DensityEstimatorMixin``` which supports ```density``` method and ```score``` method. ```density``` returns the PDF of input X. ```score``` returns the sum of log likelihood of input X.
@@ -51,7 +55,7 @@ Based on the discussion of previous issues, the main problem in GMM lies in the 
 - Add new parameter estimation method, maximum a posterior (MAP) [Optional] [15]
 
 ### Re-implement updating methods in VBGMM and DPGMM
-The problems reported in VBGMM and DPGMM are the tip of an iceberg. The current  evidence is pointing to the nonstandard updating equations. There would be some uncertainty on this part, because this stage depends on the mathematical derivation and intensive testing. The tasks generally are
+The problems reported about VBGMM and DPGMM are the tip of an iceberg. The current  evidence is pointing to the nonstandard updating equations. There would be some uncertainty on this part, because this stage depends on the mathematical derivation and intensive testing. The sub-tasks are
 
 - Reshape the interface
 - Check the parameter updating methods against the settled mathematical derivations. Find out why existing implementation fails on simple cases
@@ -59,13 +63,13 @@ The problems reported in VBGMM and DPGMM are the tip of an iceberg. The current 
 - Better initialization strategy [Optional] [15]
 
 ### Test
-As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointed out, there are some potential bugs in the current implementation. It cannot pass toy tests. Moreover, the test cases have not even been done for VBGMM and DPGMM. In this part, each feature is accompanied by a comprehensive set of testing. The test data sets include, for example, random generated toy examples, Iris data set, Old Faithful data set. The testing part consists of the following several parts.
+As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointed out, there are some potential bugs in the current implementation. It cannot pass toy tests. Moreover, the test cases have not even been done for VBGMM and DPGMM. In this part, each feature will be accompanied by a comprehensive set of testing. The test data sets include, for example, random generated toy examples, Iris data set, Old Faithful data set. The testing part consists of the following several parts.
 
 - Discuss the reasonable testing methods for variational inference, since it is difficult to test the correctness of nondeterministic algorithm like MCMC.
 - Unit test with the updating functions in E-step and M-step
-- Integration test with the convergence in terms of log-likelihood, numerical stability [22]
+- Integration test with numerical stability [22], the convergence in terms of log-likelihood
 - Benchmark with regards to n_samples, n_features, n_components, n_iterations, tolerance and four covariance type. 
-    + Plot the likelihood (or lower-bound) against the above variables
+    + Plot the likelihood (or lower-bound) against some of the above variables
     + Use the model as a classifier to test accuracy, recall and f1-score
 - Do profiling on memory usage and runtime to find out the bottleneck. Improve and compare it against current implementation in terms of performance.
 
