@@ -21,6 +21,7 @@ We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), A
 * Michael (@eickenberg, chunk and cherry pick old ridge regression refactoring  PR)
 * Loïc (@lesteve)
 * Tim Head (@betatim)
+* Joseph
 
 **Suggested tasks**
 
