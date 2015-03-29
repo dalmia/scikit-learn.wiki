@@ -22,6 +22,7 @@ We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), A
 * Loïc (@lesteve)
 * Tim Head (@betatim)
 * Joseph
+* Eugene Ndiaye
 
 **Suggested tasks**
 
