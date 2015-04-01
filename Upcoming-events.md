@@ -28,6 +28,7 @@ We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), A
 * Jair (@jmontoyam, new contributor)
 * Konstantin Shmelkov
 * Denis (@dengemann, update ICA pull request; misc fixes)
+* Olivier Grisel (@ogrisel, review some `[MRG]`-level PRs) 
 
 **Suggested tasks**
 
