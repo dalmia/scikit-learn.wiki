@@ -6,6 +6,9 @@ Sprint @ Pydata Paris
 ======================
 
 We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), April 2nd. Venue: C48, Télécom Paris, 46 rue Barrault.
+
+We start at 9:15am !
+
 **Registration is mandatory. You will not be able to enter the building otherwise.**
 
 **People present:** (please also indicate what you would like to work on)
