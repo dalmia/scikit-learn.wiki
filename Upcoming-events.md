@@ -5,7 +5,7 @@ Sprint planning
 Sprint @ Pydata Paris
 ======================
 
-We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), April 2nd. Venue: C48, Télécom Paris, 46 rue Barrault.
+We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), April 2nd. Venue: C48, Télécom Paris, 46 rue Barrault. Le sprint est sponsorisé par Rakuten.
 
 We start at 9:15am !
 
