@@ -2,6 +2,7 @@ This page is to collate issues related to Pipelines and other meta-estimator API
 
 ## General meta-estimator issues
 ### Duck-typing and methods ([#1805](https://github.com/scikit-learn/scikit-learn/issues/1805), [#2019](https://github.com/scikit-learn/scikit-learn/issues/2019))
+**FIXED**
 
 `hasattr` may be used to check an estimator supports a particular functionality (e.g. `fit_transform`, `predict_proba`). In meta-estimators this is conditioned on the presence of that method on a sub-estimator. This behaviour can be ensured using magic methods (`__getattr__` or `__getattribute__`) or using descriptors (e.g. `property`): when these raise `AttributeError`, `hasattr` returns false.
 
