@@ -72,7 +72,7 @@ The current implementation in LabelPropagation encodes unlabelled data with a `-
 
 **Implementing a Meta Estimator for semi-supervised learning**
 
-The iterative self-training method will be used to implement a meta-estimator, SelfTrain (temporary name) which can change any estimator into a semi-supervised one. [2]
+The iterative self-training method will be used to implement a meta-estimator, `SelfTrain` (temporary name) which can change any estimator into a semi-supervised one. [2]
 
 The classical iterative self-training algorithm [3] is as follows:
 
@@ -88,7 +88,7 @@ Repeat till convergence:
 
 This meta-estimator will be available in the semi_supervised module and have the same API as other meta-estimators such as the AdaBoostClassifier and BaggingClassifier.
 
-Basic public methods of SelfTrain will include:
+Basic public methods of `SelfTrain` will include:
 
 * init(estimator = est, params = params): To initialize  the meta-estimator with the given estimator and other parameters.
 
@@ -96,16 +96,16 @@ Basic public methods of SelfTrain will include:
 
 **Implementation of new algorithms for semi-supervised learning**
 
-* Transductive SVMs: Formally, since the objective function of TSVM is not convex, it makes the functions difficult to optimize directly. I may have to implement this from scratch using either [4] which describes the application of convex-concave programming to this problem, where they optimize the objective function directly or [5] which uses an approximation. The authors appear to have had some success with [5]. [6]
+* **Transductive SVMs**: Formally, since the objective function of TSVM is not convex, it makes the functions difficult to optimize directly. I may have to implement this from scratch using either [4] which describes the application of convex-concave programming to this problem, where they optimize the objective function directly or [5] which uses an approximation. The authors appear to have had some success with [5]. [6]
 
 
-* Naive Bayes using Expectation Maximization: I will work on integrating an existing PR[7] which implements this algorithms, into the semi_supervised module. A paper on this is also available[8].
+* **Naive Bayes using Expectation Maximization**: I will work on integrating an existing PR[7] which implements this algorithms, into the semi_supervised module. A paper on this is also available[8].
 
 
-* Manifold Regularization: Manifold Regularization is a family of learning algorithms based on a new form of regularization with which both labeled and unlabeled data can be incorporated into a general purpose learner. [9] [10]
+* **Manifold Regularization**: Manifold Regularization is a family of learning algorithms based on a new form of regularization with which both labeled and unlabeled data can be incorporated into a general purpose learner. [9] [10]
 
 
-* Recursive Neural Tensor Network: This method increases classification accuracy for positive/negative classification by a good margin, as described in this paper.[11]
+* **Recursive Neural Tensor Network**: This method increases classification accuracy for positive/negative classification by a good margin, as described in this paper.[11]
 
 More algorithms will be added upon discussion with the community.
 
