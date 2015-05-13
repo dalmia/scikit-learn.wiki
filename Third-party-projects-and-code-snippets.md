@@ -21,6 +21,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [sklearn-theano](https://github.com/sklearn-theano/sklearn-theano) Scikit-learn compatible tools using theano
 * [Sparse Filtering](https://github.com/jmetzen/sparse-filtering) Unsupervised feature learning based on sparse-filtering
 * [Kernel Regression](https://github.com/jmetzen/kernel_regression) Implementation of Nadaraya-Watson kernel regression with automatic bandwidth selection
+* [Extreme Learning Machines](https://github.com/dclambert/Python-ELM) Implementation of ELM (random layer + ridge) with a scikit-learn compatible interface.
 
 #### Application-specific projects
 
