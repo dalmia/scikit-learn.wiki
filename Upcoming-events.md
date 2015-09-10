@@ -5,33 +5,10 @@ Sprint planning
 Sprint @ Pydata Paris
 ======================
 
-We will be holding a sprint at [Pydata Paris](http://pydataparis.joinux.org/), April 2nd. Venue: C48, Télécom Paris, 46 rue Barrault. Le sprint est sponsorisé par Rakuten.
+We will be holding a sprint in Paris, October 19th to 24th.
 
-We start at 9:15am !
-
-**Registration is mandatory. You will not be able to enter the building otherwise.**
-
-**People present:** (please also indicate what you would like to work on)
-
-* Nelle
-* Gilles
-* Gael
-* Alex
-* Vincent
-* Lowik
-* David
-* Robin
-* Michael (@eickenberg, chunk and cherry pick old ridge regression refactoring  PR)
-* Loïc (@lesteve)
-* Danilo (@banilo)
-* Tim Head (@betatim)
-* Joseph
-* Eugene Ndiaye
-* Tim V-G
-* Jair (@jmontoyam, new contributor)
-* Konstantin Shmelkov
-* Denis (@dengemann, update ICA pull request; misc fixes)
-* Olivier Grisel (@ogrisel, review some `[MRG]`-level PRs) 
+**People present:** (please also indicate if you need funding, accomodation and what you would like to work on)
+ 
 
 **Suggested tasks**
 
