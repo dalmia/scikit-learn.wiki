@@ -2,7 +2,7 @@
 Sprint planning
 ================
 
-Sprint @ Pydata Paris
+Sprint @ Paris
 ======================
 
 We will be holding a sprint in Paris, October 19th to 24th.
