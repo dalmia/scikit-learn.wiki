@@ -9,9 +9,9 @@ We will be holding a sprint in Paris, October 19th to 24th.
 
 **People present:** (please also indicate if you need funding, accommodation and what you would like to work on)
  
-Alex Gramfort, no funding needed
-RagV, no funding needed
-Tom Dupré, no funding needed
+- Alex Gramfort, no funding needed
+- RagV, no funding needed
+- Tom Dupré, no funding needed
 
 **Suggested tasks**
 
