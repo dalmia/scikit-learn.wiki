@@ -12,6 +12,7 @@ We will be holding a sprint in Paris, October 19th to 24th.
 - Alex Gramfort, no funding needed
 - RagV, no funding needed
 - Tom Dupré, no funding needed
+- Andreas Mueller, no funding needed. I plan to work on API, grid searches, bug fixes, reviews.
 
 **Suggested tasks**
 
