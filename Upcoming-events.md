@@ -5,7 +5,7 @@ Sprint planning
 Sprint @ Paris
 ======================
 
-We will be holding a sprint in Paris, October 19th to 24th.
+We will be holding a sprint in Paris, October 19th to 23rd
 
 **People present:** (please also indicate if you need funding, accommodation and what you would like to work on)
  
