@@ -13,7 +13,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - RagV, no funding needed
 - Tom Dupré, no funding needed
 - Andreas Mueller, no funding needed. I plan to work on API, grid searches, bug fixes, reviews.
-
+- Tejas Nikumbh, funding needed for travel and stay. I would be a new contributor.
 **Suggested tasks**
 
 The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labelled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
