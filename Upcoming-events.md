@@ -16,7 +16,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Tejas Nikumbh, funding needed for travel and stay. I would be a new contributor.
 - Arthur Mensch, no funding needed
 - Fabian Pedregosa, no funding needed. I can provide accommodation for 1 person (Paris 13th, metro Glaciere). I'd like to work on stochastic methods (e.g. SAG) or group Lasso or model selection.
-- Shraddha Barke, New Contributor. Funding needed for travel and 
+- Shraddha Barke, New Contributor. Funding needed for travel and stay
 
 **Suggested tasks**
 
