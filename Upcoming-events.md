@@ -15,7 +15,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Andreas Mueller, no funding needed. Staying with the rest would be nice, though. I plan to work on API, grid searches, bug fixes, reviews.
 - Tejas Nikumbh, funding needed for travel and stay. I would be a new contributor.
 - Arthur Mensch, no funding needed
-- Fabian Pedregosa, no funding needed. I can provide accommodation for 1 person. I'd like to work on stochastic methods (e.g. SAG) or group Lasso.
+- Fabian Pedregosa, no funding needed. I can provide accommodation for 1 person (Paris 13th, metro Glaciere). I'd like to work on stochastic methods (e.g. SAG) or group Lasso.
 
 **Suggested tasks**
 
