@@ -24,6 +24,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [Extreme Learning Machines](https://github.com/dclambert/Python-ELM) Implementation of ELM (random layer + ridge) with a scikit-learn compatible interface.
 * [gplearn](https://github.com/trevorstephens/gplearn) Genetic Programming for symbolic regression tasks.
 * [auto-sklearn](https://github.com/automl/auto-sklearn) Drop-in replacement for a scikit-learn estimator that performs automatic model and parameter selection
+* [fastFM](https://github.com/ibayer/fastFM) Fast factorization machine implementation compatible with scikit-learn
 
 #### Application-specific projects
 
