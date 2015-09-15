@@ -20,6 +20,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Manoj, would need funding and acco. Can work on clustering and linear models, reviews and bug fixes.
 - Olivier Grisel, no funding needed.
 - Giorgio Patrini, no funding needed. 
+- Djalel Benbouzid, no funding needed.
 
 **Suggested tasks**
 
