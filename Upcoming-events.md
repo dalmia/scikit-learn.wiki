@@ -21,6 +21,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Olivier Grisel, no funding needed.
 - Giorgio Patrini, no funding needed. 
 - Djalel Benbouzid, no funding needed.
+- Prosper Burq, new contributor, no funding needed. I'll be there for the first three days.
 
 **Suggested tasks**
 
