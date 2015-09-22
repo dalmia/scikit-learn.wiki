@@ -24,6 +24,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Prosper Burq, new contributor, no funding needed. I'll be there for the first three days.
 - Maryan Morel, new contributor, no funding needed. I'll be there for the first three days.
 - Martin Bompaire, new contributor, no funding needed. I'll be there for the first three days.
+- Loïc Estève, no funding needed.
 
 **Suggested tasks**
 
