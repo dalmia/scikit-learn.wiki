@@ -10,7 +10,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 **People present:** (please also indicate if you need funding, accommodation and what you would like to work on)
  
 - Alex Gramfort, no funding needed
-- RagV, no funding needed
+- Raghav R V, no funding needed. Will work on the grid search with Andy.
 - Tom Dupré, no funding needed
 - Andreas Mueller, no funding needed. Staying with the rest would be nice, though. I plan to work on API, grid searches, bug fixes, reviews.
 - Tejas Nikumbh, funding needed for travel and stay. I would be a new contributor.
