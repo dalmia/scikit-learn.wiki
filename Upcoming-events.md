@@ -26,7 +26,8 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Martin Bompaire, new contributor, no funding needed. I'll be there for the first three days.
 - Loïc Estève, no funding needed.
 - Vighnesh Birodkar, funding needed for travel and stay. I can work on bug fixes.
-- Arnaud Joly, a priori no funding needed (will work on tree based methods, metrics and multi-label tasks). 
+- Arnaud Joly, a priori no funding needed (will work on tree based methods, metrics and multi-label tasks).
+- Gaël Varoquaux, no funding needed (will work on API and meta-estimators).
 
 **Suggested tasks**
 
