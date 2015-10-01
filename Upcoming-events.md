@@ -28,6 +28,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Vighnesh Birodkar, funding needed for travel and stay. I can work on bug fixes.
 - Arnaud Joly, a priori no funding needed (will work on tree based methods, metrics and multi-label tasks).
 - Gaël Varoquaux, no funding needed (will work on API and meta-estimators).
+- Alexandre Abraham, no funding needed. I'll be there for one or two days to revive an old PR.
 
 **Suggested tasks**
 
