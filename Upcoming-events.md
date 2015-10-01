@@ -29,6 +29,8 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Arnaud Joly, a priori no funding needed (will work on tree based methods, metrics and multi-label tasks).
 - Gaël Varoquaux, no funding needed (will work on API and meta-estimators).
 - Alexandre Abraham, no funding needed. I'll be there for one or two days to revive an old PR.
+- Kyle Kastner, no funding needed for travel or stay. Bug fixes, reviews, testing of GP and one or two new ideas.
+- Johanna Hansen, no funding needed for travel or stay. New contributor.
 
 **Suggested tasks**
 
