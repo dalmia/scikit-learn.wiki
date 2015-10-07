@@ -31,6 +31,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Alexandre Abraham, no funding needed. I'll be there for one or two days to revive an old PR.
 - Kyle Kastner, no funding needed for travel or stay. Bug fixes, reviews, testing of GP and one or two new ideas.
 - Johanna Hansen, no funding needed for travel or stay. New contributor.
+- Kamalakar Dadi, no funding needed. New contributor. I will work on easy labelled issues.
 
 **Suggested tasks**
 
