@@ -34,6 +34,7 @@ We will be holding a sprint in Paris, October 19th to 23rd
 - Kamalakar Dadi, no funding needed. New contributor. I will work on easy labelled issues.
 - Perrine Letellier, no funding needed. New contributor. I'll be there for the first three days.
 - Thomas Moreau, no funding needed. New contribution.
+- Arnaud Rachez, no funding needed. New contributor.
 
 **Suggested tasks**
 
