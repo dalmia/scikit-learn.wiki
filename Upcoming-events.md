@@ -12,6 +12,7 @@ We will be holding a sprint in Paris, October 19th to 23rd.
 The sprint will be hosted by Critéo
 at
 32 Rue Blanche, 75009 Paris, France
+http://www.criteo.com/fr/
 
 Attendees should present themselves at the lobby and then directed towards the meeting room (CritEvent for the first 4 days, and the Boardroom for the last).
 Food & drinks will be provided throughout the entire event by Critéo.
