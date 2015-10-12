@@ -6,12 +6,21 @@ Sprint @ Paris
 ======================
 
 We will be holding a sprint in Paris, October 19th to 23rd.
+
+**Venue**
+
 The sprint will be hosted by Critéo
 at
 32 Rue Blanche, 75009 Paris, France
 
 Attendees should present themselves at the lobby and then directed towards the meeting room (CritEvent for the first 4 days, and the Boardroom for the last).
 Food & drinks will be provided throughout the entire event by Critéo.
+
+**Social event:** We will go for drinks Wednesday, 7pm at Roy's pub 
+73, rue Blanche
+Paris 75009
+http://www.royspub.com/
+
 
 **People present:** (please also indicate if you need funding, accommodation and what you would like to work on)
  
