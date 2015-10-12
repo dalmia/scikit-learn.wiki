@@ -21,7 +21,7 @@ Food & drinks will be provided throughout the entire event by Critéo.
 - Andreas Mueller, no funding needed. Staying with the rest would be nice, though. I plan to work on API, grid searches, bug fixes, reviews.
 - Tejas Nikumbh, funding needed for travel and stay. I would be a new contributor.
 - Arthur Mensch, no funding needed
-- Fabian Pedregosa, no funding needed. ~~I can provide accommodation for 1 person (Paris 13th, metro Glaciere), reach me at f@bianp.net if you are interested~~ I'll host Andreas Mueller. I'd like to work on gaussian process for hyperparameter optimization (https://github.com/scikit-learn/scikit-learn/pull/5185).
+- Fabian Pedregosa, no funding needed. ~~I can provide accommodation for 1 person (Paris 13th, metro Glaciere), reach me at f@bianp.net if you are interested~~ I'll host Andreas Mueller. I'd like to work on [gaussian process for hyperparameter optimization](https://github.com/scikit-learn/scikit-learn/pull/5185).
 - Shraddha Barke, New Contributor. Funding needed for travel and stay
 - Manoj, would need funding and acco. Can work on clustering and linear models, reviews and bug fixes.
 - Olivier Grisel, no funding needed.
