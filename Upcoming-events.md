@@ -51,6 +51,7 @@ http://www.royspub.com/
 - Perrine Letellier, no funding needed. New contributor. I'll be there for the first three days.
 - Thomas Moreau, no funding needed. New contribution.
 - Arnaud Rachez, no funding needed. New contributor.
+- Michael Eickenberg, no funding needed.
 
 **Suggested tasks**
 
