@@ -52,6 +52,7 @@ http://www.royspub.com/
 - Thomas Moreau, no funding needed. New contribution.
 - Arnaud Rachez, no funding needed. New contributor.
 - Michael Eickenberg, no funding needed.
+- Nicolas Goix, no funding needed. I will work on IsolationForest and LocalOutlierFactor PR.
 
 **Suggested tasks**
 
