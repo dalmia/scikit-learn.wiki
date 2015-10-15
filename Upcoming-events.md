@@ -33,7 +33,6 @@ http://www.royspub.com/
 - Arthur Mensch, no funding needed
 - Fabian Pedregosa, no funding needed. ~~I can provide accommodation for 1 person (Paris 13th, metro Glaciere), reach me at f@bianp.net if you are interested~~ I'll host Andreas Mueller. I'd like to work on [gaussian process for hyperparameter optimization](https://github.com/scikit-learn/scikit-learn/pull/5185).
 - Shraddha Barke, New Contributor. Funding needed for travel and stay
-- Manoj, would need funding and acco. Can work on clustering and linear models, reviews and bug fixes.
 - Olivier Grisel, no funding needed.
 - Giorgio Patrini, no funding needed. 
 - Djalel Benbouzid, no funding needed.
