@@ -53,6 +53,7 @@ http://www.royspub.com/
 - Michael Eickenberg, no funding needed.
 - Nicolas Goix, no funding needed. I will work on IsolationForest and LocalOutlierFactor PR.
 - Anna Korba, new contributor, no funding needed.
+- Charles Truong, no funding needed, new contributor.
 
 **Suggested tasks**
 
