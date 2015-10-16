@@ -16,11 +16,7 @@
 
   * Change the version number hardcoded in web page: doc/documentation.rst, and update the news on doc/index.rst
 
-  * Change the version number in 
-
-    * doc/conf.py
-
-    * ``sklearn/__init__.py``
+  * Change the version number in ``sklearn/__init__.py`` that should be reused in ``doc/conf.py``
 
   * check on python 2.6, 2.7, 3
 
