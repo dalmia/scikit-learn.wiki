@@ -15,7 +15,7 @@ at
 http://www.criteo.com/fr/
 
 Attendees should present themselves at the lobby and then directed towards the meeting room (CritEvent for the first 4 days, and the Boardroom for the last).
-Food & drinks will be provided throughout the entire event by Critéo.
+Food & drinks will be provided throughout the entire event by Criteo.
 
 **Social event:** We will go for drinks Wednesday, 7pm at Roy's pub 
 73, rue Blanche
