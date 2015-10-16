@@ -16,9 +16,9 @@
 
   * Change the version number hardcoded in web page: doc/documentation.rst, and update the news on doc/index.rst
 
-  * Change the version number in ``sklearn/__init__.py`` that should be reused in ``doc/conf.py``
+  * Change the version number in ``sklearn/__init__.py``.
 
-  * check on python 2.6, 2.7, 3
+  * check on python 2.6, 2.7, 3.4, 3.5
 
   * Tag X.X branch as X.X. (use 'git tag -a' to annotate the tag, it make downstream packager's life easier)
 
@@ -37,11 +37,9 @@
 
   * untar and test it
 
-  * upload packet and website to sourceforge (see doc/README).
+  * upload package to sourceforge, Set the default download to the new release.
 
-  * using sftp make 'stable' link to the new release.
-
-  * Set the default download to the new release.
+  * Build the docs and push them to the https://github.com/scikit-learn/scikit-learn.github.io repo under ``stable/``
 
   * Upload both the tarball and the wheel packages to PyPi with ``python setup.py upload_all`` (you might need to ``python setup.py register`` first)
   
