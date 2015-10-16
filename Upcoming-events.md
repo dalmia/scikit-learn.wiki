@@ -55,6 +55,7 @@ http://www.royspub.com/
 - Anna Korba, new contributor, no funding needed.
 - Charles Truong, no funding needed, new contributor.
 - Massil Achab, no funding needed, new contributor.
+- Alexandre Abadie, no funding needed, new contributor.
 
 **Suggested tasks**
 
