@@ -57,6 +57,7 @@ http://www.royspub.com/
 - Massil Achab, no funding needed, new contributor.
 - Alexandre Abadie, no funding needed, new contributor.
 - Pierre Houssin, no funding needed, new contributor.
+- Aina Frau Pascual, no funding needed, new contributor.
 
 **Suggested tasks**
 
