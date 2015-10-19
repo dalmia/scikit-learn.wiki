@@ -56,6 +56,7 @@ http://www.royspub.com/
 - Charles Truong, no funding needed, new contributor.
 - Massil Achab, no funding needed, new contributor.
 - Alexandre Abadie, no funding needed, new contributor.
+- Pierre Houssin, no funding needed, new contributor.
 
 **Suggested tasks**
 
