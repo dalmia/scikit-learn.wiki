@@ -58,6 +58,7 @@ http://www.royspub.com/
 - Alexandre Abadie, no funding needed, new contributor.
 - Pierre Houssin, no funding needed, new contributor.
 - Aina Frau Pascual, no funding needed, new contributor.
+- Elvis Dohmatob, no funding needed, new contributor. Available from october 21.
 
 **Suggested tasks**
 
