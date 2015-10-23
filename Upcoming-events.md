@@ -7,6 +7,8 @@ Sprint @ Paris
 
 We will be holding a sprint in Paris, October 19th to 23rd.
 
+Olivier Grisel phone number: +33 6 88 59 78 91
+
 **Venue**
 
 The sprint will be hosted by Critéo
