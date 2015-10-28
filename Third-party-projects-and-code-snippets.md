@@ -26,6 +26,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [auto-sklearn](https://github.com/automl/auto-sklearn) Drop-in replacement for a scikit-learn estimator that performs automatic model and parameter selection
 * [fastFM](https://github.com/ibayer/fastFM) Fast factorization machine implementation compatible with scikit-learn
 * [kmodes](https://github.com/nicodv/kmodes) k-modes clustering algorithm for categorical data, and several of its variations
+* [sklearn-deap](https://github.com/rsteca/sklearn-deap) Use evolutionary algorithms instead of gridsearch in scikit-learn. 
 
 #### Application-specific projects
 
