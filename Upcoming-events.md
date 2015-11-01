@@ -11,7 +11,7 @@ We will be holding a one-day sprint after ODSC-West in San Francisco on Monday, 
 
 The sprint will be hosted by Galvanize
 at
-44 Tehama Street , San Francisco, CA (map)
+44 Tehama Street , San Francisco, CA
 http://www.galvanize.com/
 
 **Registration**
