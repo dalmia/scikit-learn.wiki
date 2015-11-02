@@ -25,6 +25,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [gplearn](https://github.com/trevorstephens/gplearn) Genetic Programming for symbolic regression tasks.
 * [auto-sklearn](https://github.com/automl/auto-sklearn) Drop-in replacement for a scikit-learn estimator that performs automatic model and parameter selection
 * [fastFM](https://github.com/ibayer/fastFM) Fast factorization machine implementation compatible with scikit-learn
+* [pyFM](https://github.com/coreylynch/pyFM) Another implementation of FMs in Python
 * [kmodes](https://github.com/nicodv/kmodes) k-modes clustering algorithm for categorical data, and several of its variations
 * [sklearn-deap](https://github.com/rsteca/sklearn-deap) Use evolutionary algorithms instead of gridsearch in scikit-learn. 
 
