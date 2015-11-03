@@ -14,7 +14,12 @@
 
   * Create a new branch X.X. Next step for both branches separately (once for master, once for the release branch)
 
-  * Change the version number hardcoded in web page: doc/documentation.rst, and update the news on doc/index.rst. Change the links on doc/documentation.rst to "other versions"
+
+  * Change the version number hardcoded in web page: doc/documentation.rst, and change the links on doc/documentation.rst to "other versions".
+
+  * Change the links inside the menu bar in ``doc/themes/scikit-learn/layout.html``
+
+  * Update the news on doc/index.rst.
 
   * Change the version number in ``sklearn/__init__.py``.
 
