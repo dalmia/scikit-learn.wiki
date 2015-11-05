@@ -32,7 +32,6 @@ Working notes on implementation issues
 
 [[Pipeline et al. design issues]]
 
-[[Consistency-Brigade]] (things that need to be fixed for consistency)
 
 Google summer of code (GSOC)
 -------------------------------
