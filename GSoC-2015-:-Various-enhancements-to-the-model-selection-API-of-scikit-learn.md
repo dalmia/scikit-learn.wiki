@@ -8,6 +8,10 @@
 
 ####1. Make CV iterators data independent and provide a clean API w/ deprecations.
 </br>
+
+**Status:**
+Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
+
 **Motivation:**
 
 Cross Validation is an important tool to avoid over fitting the model. scikit-learn has a nice set of tools to split the data into train, test set based on various strategies. However, currently the CV iterator objects are data dependent, in the sense that they are initialized with data dependent parameters like `y`, `labels` etc. and restrict usability, especially if one wishes to use the generator objects for multiple datasets.
@@ -24,12 +28,13 @@ This essentially attempts to separate the data dependent parameters from the `__
 
 Also at the end, all the examples which directly use CV also need to be modified to conform to/showcase the new API.
 
-**Status:**
-Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
-
 
 ####2. Group together, clean up and organize model evaluation and optimization modules.
 </br>
+
+**Status:**
+Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
+
 This was suggested by [Joel](https://github.com/jnothman) in the issue [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module").
 
 **Motivation:**
@@ -63,9 +68,6 @@ To keep the diff reviewable (as this was a problem previously), I would like to 
 One important note for this deliverable is that, this needs to be done in the month of April itself as quite a few other GSoC projects/PRs involve touching `cross_validation.py` et al. and with this as WIP it would be really difficult to keep all of our works synchronized (since we will be disintegrating the code to multiple files, a clean git rebase is impossible, as git would be blind to our refactoring. Only manual update would work, which may be error prone.)
 
 Also, both of the above goals involve touching most of the code of grid search, cross validation et al., which should give me a good understanding of their design and working. This, I believe, will help me a little in adding the multiple metric support to grid search as cleanly as possible.
-
-**Status:**
-Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
 
 **3. Multiple metric support to enhance scikit-learn's CV objects.**
 
