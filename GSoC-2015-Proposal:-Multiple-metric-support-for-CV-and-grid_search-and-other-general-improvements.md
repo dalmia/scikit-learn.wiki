@@ -16,6 +16,9 @@ Cross Validation is an important tool to avoid over fitting the model. scikit-le
 
 The goal here is to make these generator objects data independent and provide a clean API like estimators enjoy currently.
 
+**Status:**
+Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
+
 **Implementation:**
 
 I have already started work on the same, building upon Ignacio Rosi's work at [#3340](https://github.com/scikit-learn/scikit-learn/pull/3340 "[WIP] Data independent CV and model_selection module"). Refer PR [#4294](https://github.com/scikit-learn/scikit-learn/issues/4294 "[WIP] Make CV iterators data independent.").
@@ -23,8 +26,6 @@ I have already started work on the same, building upon Ignacio Rosi's work at [#
 This essentially attempts to separate the data dependent parameters from the `__init__` and providing a clean API using the `split(X, y=None)` method. This needs to be done without breaking the existing functionality to allow backward compatibility with previous version(s).
 
 Also at the end, all the examples which directly use CV also need to be modified to conform to/showcase the new API.
-
-**Tentative date of completion:** April 20th
 
 ####2. Group together, clean up and organize model evaluation and optimization modules.
 </br>
@@ -34,7 +35,7 @@ This was suggested by [Joel](https://github.com/jnothman) in the issue [#1848](h
 
 Cross Validation and Model Selection related modules have grown over time via many great contributions. These need a clean up and assembly into a toplevel module `model_selection`, to group together related algorithms which will enhance their usability. For instance, `grid_search.py` contains `RandomizedSearchCV` which is not a quite appropriate structure as pointed out in the above issue.
 
-**Goal:**
+**Goal:** (Note that there were slight changes in the organization and naming)
 
 The goal is to group together related algorithms / classes / functions into the below structure which is taken from [Joel](https://github.com/jnothman)'s [comment at PR #1848](https://github.com/scikit-learn/scikit-learn/issues/1848#issuecomment-34628680 "Joel's proposed structure of the model_selection module."):
 
@@ -56,13 +57,14 @@ I am planning to salvage PR [#4254](https://github.com/scikit-learn/scikit-learn
 
 To keep the diff reviewable (as this was a problem previously), I would like to do this, if possible via 3 different PRs one each for `grid_search.py`, `learning_curve.py` and `cross_validation.py`.
 
-**Tentative date of completion:** April 30th
-
 **SIDE NOTE**:
 
 One important note for this deliverable is that, this needs to be done in the month of April itself as quite a few other GSoC projects/PRs involve touching `cross_validation.py` et al. and with this as WIP it would be really difficult to keep all of our works synchronized (since we will be disintegrating the code to multiple files, a clean git rebase is impossible, as git would be blind to our refactoring. Only manual update would work, which may be error prone.)
 
 Also, both of the above goals involve touching most of the code of grid search, cross validation et al., which should give me a good understanding of their design and working. This, I believe, will help me a little in adding the multiple metric support to grid search as cleanly as possible.
+
+**Status:**
+Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
 
 **3. Multiple metric support to enhance scikit-learn's CV objects.**
 
@@ -180,43 +182,7 @@ Put together both the goals of this deliverable should take less than 1 hour per
 
 **9. Participate in project wide bug fixes/code reviews along the way.**
 
-I am planning to tackle at the least one bug fix, however minor it may be, unrelated to the scheduled work for that week to help bring minor improvements across our codebase.
-
-
-
-###Timeline
-
-I have my exams on April 9th, 22nd and 25th and hence won't be able to fully devote my time in the month of April alone.
-
-####<u>Main Timeline</u></br></br>
-
-**April 1 - April 20**: 1. Make CV iterators data independent and provide a clean API w/adequate deprecations.
-
-**April 17 - April 30:** 2. Group together, cleanup and organize model evaluation and optimization modules.
-
-**May 1 - May 31:** 3a. Multiple metric support to enhance scikit-learn's hyper param grid_search/CV modules.
-
-**June 1 - June 10:** 3b. Implement a clean way to present the output of search algorithms
-
-**June 10 - June 20:** 4. Extend `sample_weight` and `sample_group`(?) support to grid search et al.
-
-**July 20 - July 31:** 5 Generalized cross validation and early stopping support.
-
-**August 1 - August 10:** 6. Introduce more CV strategies
-
-**August 10 - August 21:** Complete any left overs, and bring the CV tutorial to a good shape.
-
-####<u>Auxiliary Timeline</u></br></br>
-
-**May 1 - Aug 25:** 7. Forge a nice tutorial on CV + add more examples.
-
-**May 1 - Aug 25:** 8. Work on #3912 and 1 example per day for #3846.
-
-####My availability during GSoC
-
-I will be working full-time on this project, as my undergrad exam gets over by late April. I will be able to easily devote at least 8 x 7 hours per week.
-
-As long as I am awake I'll be mostly online on [gitter](https://gitter.im/ragv) / ragvrv@gmail.com and will respond within one day max.
+I am planning to tackle at the least one bug fix, however minor it may be, unrelated to the scheduled work for that week to help bring minor improvements across our code-base.
 
 ###STUDENT INFORMATION:
 
@@ -224,15 +190,15 @@ As long as I am awake I'll be mostly online on [gitter](https://gitter.im/ragv) 
 </br>
 **NAME:** RAGHAV RV</br>
 
-**EMAIL:** ragvrv@gmail.com</br>
+**EMAIL:** rvraghav93@gmail.com</br>
 
 **TELEPHONE:** +91 9176370278</br>
 
-**TIME ZONE:** GMT + 5:30 [ CHENNAI / INDIA ]</br>
+**TIME ZONE:** GMT + 1:00 [ Paris / France ]</br>
 
-**IRC NICKNAME:** ragv</br>
+**IRC NICKNAME:** rvraghav93</br>
 
-**GITHUB HANDLE:** ragv</br>
+**GITHUB HANDLE:** rvraghav93</br>
 
 **BLOG:** http://rvraghav93.blogspot.com</br>
 
