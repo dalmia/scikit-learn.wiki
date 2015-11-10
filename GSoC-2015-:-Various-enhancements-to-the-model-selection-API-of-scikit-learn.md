@@ -16,9 +16,6 @@ Cross Validation is an important tool to avoid over fitting the model. scikit-le
 
 The goal here is to make these generator objects data independent and provide a clean API like estimators enjoy currently.
 
-**Status:**
-Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
-
 **Implementation:**
 
 I have already started work on the same, building upon Ignacio Rosi's work at [#3340](https://github.com/scikit-learn/scikit-learn/pull/3340 "[WIP] Data independent CV and model_selection module"). Refer PR [#4294](https://github.com/scikit-learn/scikit-learn/issues/4294 "[WIP] Make CV iterators data independent.").
@@ -26,6 +23,10 @@ I have already started work on the same, building upon Ignacio Rosi's work at [#
 This essentially attempts to separate the data dependent parameters from the `__init__` and providing a clean API using the `split(X, y=None)` method. This needs to be done without breaking the existing functionality to allow backward compatibility with previous version(s).
 
 Also at the end, all the examples which directly use CV also need to be modified to conform to/showcase the new API.
+
+**Status:**
+Done and merged in [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294)
+
 
 ####2. Group together, clean up and organize model evaluation and optimization modules.
 </br>
