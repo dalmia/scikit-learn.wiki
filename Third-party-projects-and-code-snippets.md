@@ -28,6 +28,7 @@ This page references projects and code snippets (gists) which are compatible wit
 * [pyFM](https://github.com/coreylynch/pyFM) Another implementation of FMs in Python
 * [kmodes](https://github.com/nicodv/kmodes) k-modes clustering algorithm for categorical data, and several of its variations
 * [sklearn-deap](https://github.com/rsteca/sklearn-deap) Use evolutionary algorithms instead of gridsearch in scikit-learn. 
+* [gp-extras](https://github.com/jmetzen/gp_extras) Additional kernels that can be used in scikit-learn's GaussianProcessRegressor
 
 #### Application-specific projects
 
