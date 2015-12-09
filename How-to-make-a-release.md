@@ -17,6 +17,8 @@
 
   * Change the version number hardcoded in web page: doc/documentation.rst, and change the links on doc/documentation.rst to "other versions".
 
+  * add the previous stable to doc/support.rst
+
   * Change the links inside the menu bar in ``doc/themes/scikit-learn/layout.html``
 
   * Update the news on doc/index.rst.
