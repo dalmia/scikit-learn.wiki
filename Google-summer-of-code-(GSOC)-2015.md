@@ -34,7 +34,7 @@ the quality of your application, here are a few advice:
    - Blog for your GSoC project.
    - Contribute at least one patch to the project
 
-  I'd add the the patch should be somewhat substantial, not just fixing
+  I'd add the patch should be somewhat substantial, not just fixing
   typos.
 
   To contribute patch, please have a look at the [contribution guide]
