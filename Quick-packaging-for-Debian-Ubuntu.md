@@ -10,8 +10,6 @@ scikit-learn packages are available in recent distributions of Debian and Ubuntu
 
 2. Fetch the latest scikit-learn tarball, or even checkout the bleeding edge from GitHub. Enter the toplevel source directory, then issue
 
-        python setup.py --command-packages=stdeb.command bdist_deb
+        python setup.py --command-packages=stdeb.command sdist_dsc --depends python-numpy,python-scipy bdist_deb
 
 Now, you'll find a directory `deb_dist` under the toplevel dir, which contains a file `python-scikit-learn_0.10-1_amd64.deb` (or similar). There's your `.deb`, ready for installation with a command like `sudo dpkg- i`.
-
-A word of warning: this `.deb` will not formally require Numpy or SciPy, but scikit-learn will still not run without those packages, so make sure you have them installed on any machine where you use the `.deb`.
