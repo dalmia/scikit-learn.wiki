@@ -62,8 +62,10 @@ Gaël
 
 **Disclaimer**: This list of topics is currently being updated from last year's, and some information (like the names of possible mentors) is not definitive. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) with any questions.
 
+## Adding fused types to Cython files
 
-Possible mentors
-=====================
+Possible mentors: Manoj Kumar, Raghav RV
 
-Here are people that have said that they might be available for mentoring:
+Possible candidate:  
+Application Link: 
+
