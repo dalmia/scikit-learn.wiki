@@ -69,3 +69,4 @@ Possible mentors: Manoj Kumar, Raghav RV
 Possible candidate:  
 Application Link: 
 
+We have removed Cython files from the repo since https://github.com/scikit-learn/scikit-learn/pull/5492 and generate it for every build. This provides a good opportunity to NOT blow up the memory usage by using `float32` types. 
