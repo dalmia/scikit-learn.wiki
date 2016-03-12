@@ -72,7 +72,9 @@ Application Link:
 We have removed Cython files from the repo since https://github.com/scikit-learn/scikit-learn/pull/5492 and re-generate it for every build. This provides a good opportunity to NOT blow up the memory usage by refactoring the functions in the ".pyx" files to use [Fused Cython types](http://docs.cython.org/src/userguide/fusedtypes.html). This will allow `float32` and `int32` dtypes where data is being explicitly cast into `float64` and `int64`. This is obviously a project that affects the codebase extensively and hence the student must provide a detailed proposal as to which specific parts to touch (SGD, Coordinate descent etc) and the proposed line of attack for the summer.
 
 Related issues:
+
 https://github.com/scikit-learn/scikit-learn/issues/5776
+
 https://github.com/scikit-learn/scikit-learn/issues/5464
 
 A good starting point would be to review the existing Pull Request for KMeans (https://github.com/scikit-learn/scikit-learn/pull/6430) and implement fused-types for sparse functions (https://github.com/scikit-learn/scikit-learn/pull/5932)
