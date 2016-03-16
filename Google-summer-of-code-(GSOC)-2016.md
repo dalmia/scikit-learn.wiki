@@ -64,8 +64,7 @@ Gaël
 
 ## Adding fused types to Cython files
 
-Possible mentors: Manoj Kumar, Raghav RV
-
+Possible mentors: Manoj Kumar, Raghav RV, Joel Nothman
 Possible candidate:  
 Application Link: 
 
