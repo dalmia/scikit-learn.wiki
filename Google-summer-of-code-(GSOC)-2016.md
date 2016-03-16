@@ -69,7 +69,9 @@ Possible mentors: Manoj Kumar, Raghav RV, Joel Nothman
 Possible candidate:  
 Application Link: 
 
-We have removed Cython files from the repo since https://github.com/scikit-learn/scikit-learn/pull/5492 and re-generate it for every build. This provides a good opportunity to NOT blow up the memory usage by refactoring the functions in the ".pyx" files to use [Fused Cython types](http://docs.cython.org/src/userguide/fusedtypes.html). This will allow `float32` and `int32` dtypes where data is being explicitly cast into `float64` and `int64`. This is obviously a project that affects the codebase extensively and hence the student must provide a detailed proposal as to which specific parts to touch (SGD, Coordinate descent etc) and the proposed line of attack for the summer.
+We have removed Cython files from the repo since https://github.com/scikit-learn/scikit-learn/pull/5492 and re-generate it for every build. This provides a good opportunity to NOT blow up the memory usage by refactoring the functions in the ".pyx" files to use [Fused Cython types](http://docs.cython.org/src/userguide/fusedtypes.html). This will allow `float32` and `int32` dtypes where data is being explicitly cast into `float64` and `int64`.
+
+This is obviously a project that affects the codebase extensively and hence the student must provide a detailed proposal as to which specific parts to touch (SGD, Coordinate descent etc) and the proposed line of attack for the summer. The project requires much less knowledge of machine learning than previous scikit-learn projects; it is an engineering project. The student should expect to make judicious decisions about where fused type support is most urgently needed and where it provides little benefit; the student should anticipate that writing elegant tests for the enhanced functionality is a major part of their contribution.
 
 Related issues:
 
