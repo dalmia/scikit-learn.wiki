@@ -60,7 +60,7 @@ Gaël
 
 # A list of topics for a Google summer of code (GSOC) 2016
 
-**Disclaimer**: This list of topics is currently being updated from last year's, and some information (like the names of possible mentors) is not definitive. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) with any questions.
+**Disclaimer**: We are planning to take up to 2 students this time for GSoC 2016. The 1st idea is adding fused type support to Cython and the second one is a free idea. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) with any questions.
 
 ## Adding fused types to Cython files
 
@@ -81,3 +81,23 @@ https://github.com/scikit-learn/scikit-learn/issues/5464
 
 A good starting point would be to review the existing Pull Request for KMeans (https://github.com/scikit-learn/scikit-learn/pull/6430) and implement fused-types for sparse functions (https://github.com/scikit-learn/scikit-learn/pull/5932)
 
+
+## Propose your own idea
+
+You are expected to go through **existing** issues/PRs and **stalled works** in a particular theme of your choice and build a solid work plan and definitive goals that you think is possible for you to finish up within the given time slot.
+
+Please **don't** propose a new feature as we already have a lot of work/PRs in the pipeline.
+
+An impressive proposal would be one which takes up for instance a moderately sized project (need not be a really difficult project, simple tractable ones are preferred) that has been stalled and to define clear goals/milestones and an **achievable** timeline for the milestones.
+
+Some ideas for this include (Please **don't** restrict yourself to the very much incomplete list of projects, if these do not interest you) -
+
+* Adding post pruning support to decision trees. ()
+* Matrix factorization with missing values - (https://github.com/scikit-learn/scikit-learn/pull/4237)
+
+*NOTE* Brownie points for making a good pass at stalled works and picking the one that you think is most likely to be included (based on previous discussions) and more importantly the one that you think is possible for you within the GSoC time frame.
+
+Possible mentors: Raghav RV and Jacob Schreiber
+
+Possible candidate:  
+Application Link: 
