@@ -64,10 +64,10 @@ Gaël
 
 ## Adding fused types to Cython files
 
-Possible mentors: Manoj Kumar, Raghav RV, Joel Nothman
+**Possible mentors:** Manoj Kumar, Raghav RV, Joel Nothman
 
-Possible candidate:  
-Application Link: 
+**Possible candidate:**  
+**Application Link:**
 
 We have removed Cython files from the repo since https://github.com/scikit-learn/scikit-learn/pull/5492 and re-generate it for every build. This provides a good opportunity to NOT blow up the memory usage by refactoring the functions in the ".pyx" files to use [Fused Cython types](http://docs.cython.org/src/userguide/fusedtypes.html). This will allow `float32` and `int32` dtypes where data is being explicitly cast into `float64` and `int64`.
 
@@ -84,6 +84,11 @@ A good starting point would be to review the existing Pull Request for KMeans (h
 
 ## Propose your own idea
 
+**Possible mentors:** Raghav RV and Jacob Schreiber
+
+**Possible candidate:**
+**Application Link:** 
+
 You are expected to go through **existing** issues/PRs and **stalled works** in a particular theme of your choice and build a solid work plan and definitive goals that you think is possible for you to finish up within the given time slot.
 
 Please **don't** propose a new feature as we already have a lot of work/PRs in the pipeline.
@@ -95,9 +100,5 @@ Some ideas for this include (Please **don't** restrict yourself to the very much
 * Adding post pruning support to decision trees. ()
 * Matrix factorization with missing values - (https://github.com/scikit-learn/scikit-learn/pull/4237)
 
-*NOTE* Brownie points for making a good pass at stalled works and picking the one that you think is most likely to be included (based on previous discussions) and more importantly the one that you think is possible for you within the GSoC time frame.
+**NOTE** Brownie points for making a good pass at stalled works and picking the one that you think is most likely to be included (based on previous discussions) and more importantly the one that you think is possible for you within the GSoC time frame.
 
-Possible mentors: Raghav RV and Jacob Schreiber
-
-Possible candidate:  
-Application Link: 
