@@ -86,8 +86,9 @@ A good starting point would be to review the existing Pull Request for KMeans (h
 
 **Possible mentors:** Raghav RV and Jacob Schreiber
 
-**Possible candidate:**
-**Application Link:** 
+**Possible candidate: Nelson Liu**  
+**Application Link:**
+[[Nelson Liu] GSoC 2016 Project Proposal: Addition of various enhancements to the tree module by completing stalled pull requests.](https://github.com/scikit-learn/scikit-learn/wiki/%5BNelson-Liu%5D-GSoC-2016-Project-Proposal:-Addition-of-various-enhancements-to-the-tree-module-by-completing-stalled-pull-requests.) 
 
 You are expected to go through **existing** issues/PRs and **stalled works** in a particular theme of your choice and build a solid work plan and definitive goals that you think is possible for you to finish up within the given time slot.
 
