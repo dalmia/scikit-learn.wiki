@@ -87,7 +87,7 @@ A good starting point would be to review the existing Pull Request for KMeans (h
 
 **Possible mentors:** Raghav RV and Jacob Schreiber
 
-**Possible candidate:** Nelson Liu 
+**Possible candidate:** Nelson Liu (nelson-liu)
 
 **Application Link:**
 [[Nelson Liu] GSoC 2016 Project Proposal: Addition of various enhancements to the tree module by completing stalled pull requests.](https://github.com/scikit-learn/scikit-learn/wiki/%5BNelson-Liu%5D-GSoC-2016-Project-Proposal:-Addition-of-various-enhancements-to-the-tree-module-by-completing-stalled-pull-requests.) 
