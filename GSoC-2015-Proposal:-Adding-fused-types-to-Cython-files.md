@@ -1,0 +1,181 @@
+## Proposal Title
+
+scikit-learn: Adding fused types to Cython files
+
+## Sub-organization
+ 
+scikit-learn
+
+## Abstract
+
+Current implementation of many algorithms including Stochastic Gradient Descent, Coordinate Descent, etc. only allow input with `float64` and `int64` dtypes due to the adoption of [Cython fused types](http://docs.cython.org/src/userguide/fusedtypes.html) may result in explosion of the generated C code. However, since scikit-learn has removed Cython files from the repo and re-generate it from every build, it provides a good chance to refactor the ".pyx" files by introducing Cython fused types. This will allow those algorithms to support `float32` and `int32` dtypes data, which is currently casted into `float64` and `int64` respectively, and therefore reduce the waste of memory space.
+
+## Plan
+
+#### 1. Cluster & Sparse Function Utils
+**Motivation:** 
+
+Clustering of sparse data is fairly common when we are dealing with text data. However, sparse function utils and lots of clustering algorithms in scikit-learn don't support `float32` now and will convert input data into `float64` internally, which means it is not visible to user. If we introduce Cython fused type here, we may solve potential memory waste issue.
+
+**Goal:** 
+
+Make sparse function utils and clustering algorithms support Cython fused type.
+
+**Implementation plan:** 
+
+According to [#6430](https://github.com/scikit-learn/scikit-learn/pull/6430), `sparsefuncs_fast.pyx` need to be modified first so that otehr classes can handle sparse data `float32` input as `float32` internally. Also, I will add test for other classes that used functions defined in `sparsefuncs_fast.pyx` to make sure it work. After enhancing sparse functions utils in scikit-learn, I will refactor KMeans/MiniBatchKMeans and modify `_hierarchical.pyx` to make these commonly used cluster algorithms also support Cython fused types. I've already started to work on this issue with PR [#6539](https://github.com/scikit-learn/scikit-learn/pull/6539).
+
+**Main Related Files:**
+
+```
+sklearn/
+  utils/
+	sparsefuncs_fast.pyx
+  cluster/
+	k_means_.py
+  	_k_means.pyx
+  	hierarchical.py
+  	_hierarchical.pyx
+``` 
+
+
+#### 2. SGD
+**Motivation:** 
+
+Stochastic Gradient Descent (SGD) is a simple yet very efficient approach to discriminative learning of linear classifiers under convex loss functions such as (linear) Support Vector Machines and Logistic Regression. In scikit-learn, however, current implementation of `SGDClassifier` and `SGDRegressor` doesn't allow user to specify the dtype they want to use and may cause MemoryError when user want to train the model since it will try to copy input data into `np.float64`. (See [#5776](https://github.com/scikit-learn/scikit-learn/issues/5776))
+
+**Implementation plan:** 
+
+I'll start by modifying base classes in `sgd_fast.pyx` including `LossFunction`, `Classification`, and `Regression`, then I'll make several loss functions such as `Hinge` and `Log` also support Cython fused type. Finally, I'll refactor `stochastic_gradient.py` make it accept both `float32` and `float64` input.
+
+**Goal:**
+
+Make SGD algorithms and SGD related learning methods support Cython fused types.
+
+**Main Related Files:**
+
+```
+sklearn/
+  linear_model/
+	stochastic_gradient.py
+	sgd_fast.pyx
+``` 
+
+#### 3. CD
+**Motivation:**
+
+Coordinate descent (CD) is a non-derivative optimization algorithm that does line search along one coordinate direction at the current point in each iteration in order to find a local minimum of a function. Nonetheless, current implementation of `ElasticNet` and `Lasso`in scikit-learn constrains the input to be `float64`, which is a waste of space. (See [#5464](https://github.com/scikit-learn/scikit-learn/issues/5464))
+
+**Implementation plan:** 
+
+I'll first modify multiple functions related to `enet_coordinate_descent` in `cd_fast.pyx`, then I'll refactor `coordinate_descent.py` to make several learning methods defined in it such as `ElasticNet` and `Lasso` also support Cython fused type and therefore accept both `float32` and `float64` input.
+
+**Goal:** 
+
+Make CD and CD related learning methods support Cython fused types.
+
+
+**Main Related Files:**
+
+```
+sklearn/
+  linear_model/
+	coordinate_descent.py
+	cd_fast.pyx
+``` 
+
+#### 4. Neighbor Trees
+**Motivation:** 
+
+neighbors module in scikit-learn provides functionality for neighbors-based learning methods. The principle behind these methods is to find a predefined number of training samples closest in distance to the new test data point, and predict the label from them. Neighbors-based methods simply “remember” all of its training data and may leverage on 
+fast indexing structure such as a Ball Tree or KD Tree to accelerate predicting procedure. Whereas Ball Tree and KD Tree work well currently but it only support `np.float64`, which would cause a waste of memory as same quality results should be obtainable with `float32`.
+
+**Goal:** 
+
+Make neighbors trees and related neighbors-based learning methods support Cython fused types.
+
+**Implementation plan:** 
+
+I'll introduce Cython fused type into functions defined in `ball_tree.pyx` and `kd_tree.pyx` to make it support both `float64` and `float32`. Then I'll modify `dist_metrics.pyx` to make it also 
+adopt Cython fused type.
+
+**Main Related Files:**
+
+```
+sklearn/
+  neighbors/
+	ball_tree.pyx
+	kd_tree.pyx
+	dist_metrics.pyx
+``` 
+
+## Time line
+* **Warm up (April 22, 2016 - May 22, 2016)**
+	- Complete [#6351 Add TimeSeriesCV and HomogeneousTimeSeriesCV](https://github.com/scikit-learn/scikit-learn/pull/6351)
+	- Complete [#6540 Add ensemble selection algorithm](https://github.com/scikit-learn/scikit-learn/pull/6540)
+* **Week 1-3(May 23, 2016 - June 13, 2016)**
+	- Modify `sparsefuncs_fast.pyx` to make it handle sparse float32
+	- Refactor KMeans/MiniBatchKMeans to handle sparse float32
+	- Make other cluster algorithms support fused type
+	- Add test for cluster
+	- Add test for classes use functions in `sparsefuncs_fast.pyx`
+* **Week 4-6(June 14, 2016 - July 4, 2016)**
+    - Make SGD related learning methods support fused type
+    - Add test for SGD related learning methods   
+* **Week 7-9(July 5, 2016 - July 25, 2016)**
+    - Make CD related learning methods support fused type
+    - Add test for CD related learning methods
+* **Week 10-12(July 26, 2016 - August 15, 2016)**
+    - Make neighbors trees support fused type
+    - Add test for neighbors trees
+* **Week 13(August 16, 2016 - August 23, 2016)**
+    - Documentation
+    - Add test for remaining code
+    - Wrap up
+
+## References
+1. [#5492 Removing generated C files, adding build cache to Travis](https://github.com/scikit-learn/scikit-learn/pull/5492)
+2. [#5776 Working with float32 data](https://github.com/scikit-learn/scikit-learn/issues/5776)
+3. [#5464 Coordinate descent should work on float32 data (in addition to float64 data)](https://github.com/scikit-learn/scikit-learn/issues/5464)
+4. [#6430 Allows KMeans/MiniBatchKMeans to use float32 internally by using cython fused types](https://github.com/scikit-learn/scikit-learn/pull/6430)
+5. [#5932 Allow float32 to pass through with copy](https://github.com/scikit-learn/scikit-learn/pull/5932)
+6. [#6539 Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
+7. [#5973 Add fused type to Cython files](https://github.com/scikit-learn/scikit-learn/issues/5973)
+
+
+## Student Information:
+
+###1.  Personal Information:
+
+* **Name**: Yen-Chen Lin
+
+* **Alternate Names:** Yen
+
+* **Email:** yenchenlin1994@gmail.com
+
+* **Telephone:** +886 905136913
+
+* **Time Zone:** GMT/UTC+8
+
+* **Blog:** [http://www.yclin.me/](http://www.yclin.me/)
+
+### 2. University Information
+
+* **University:** National Tsing Hua University
+
+* **Major:** Computer Science
+
+* **Current Year:** 4th year
+
+* **Expected Graduation date:** 2016
+
+* **Degree:** Bachelor
+
+### 3. About Me
+
+I am [Yen-Chen Lin](https://www.linkedin.com/in/yen-chen-lin-12b10b95?trk=nav_responsive_tab_profile_pic), and I'm a final year undergraduate at the [National Tsing Hua University](http://www.nthu.edu.tw/english/), Taiwan, studying in Computer Science.
+I started doing Machine Learning / Computer Vision research one year ago and have published a workshop paper in CVPR. 
+
+In addition to my research experience, I also build interesting side projects such as [DeepLearningFlappyBird](https://github.com/yenchenlin1994/DeepLearningFlappyBird) and work as an contract iOS developer for a startup called [Forest](http://www.forestapp.cc/).
+
+I started to use scikit-learn around September of 2014 and have started to contribute to scikit-learn since Jan 2016 in the form of minor bug fixes / documentation improvements etc.
