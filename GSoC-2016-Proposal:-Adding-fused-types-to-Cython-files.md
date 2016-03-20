@@ -12,6 +12,8 @@ Current implementation of many algorithms including Stochastic Gradient Descent,
 
 ## Plan
 
+module in scikit-learn that I plan to add fused types in order are listed below:
+
 #### 1. Cluster & Sparse Function Utils
 **Motivation:** 
 
