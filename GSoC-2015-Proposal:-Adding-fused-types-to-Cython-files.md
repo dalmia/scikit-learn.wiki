@@ -147,29 +147,29 @@ sklearn/
 
 ###1.  Personal Information:
 
-* **Name**: Yen-Chen Lin
+**Name**: Yen-Chen Lin
 
-* **Alternate Names:** Yen
+**Alternate Names:** Yen
 
-* **Email:** yenchenlin1994@gmail.com
+**Email:** yenchenlin1994@gmail.com
 
-* **Telephone:** +886 905136913
+**Telephone:** +886 905136913
 
-* **Time Zone:** GMT/UTC+8
+**Time Zone:** GMT/UTC+8
 
-* **Blog:** [http://www.yclin.me/](http://www.yclin.me/)
+**Blog:** [http://www.yclin.me/](http://www.yclin.me/)
 
 ### 2. University Information
 
-* **University:** National Tsing Hua University
+**University:** National Tsing Hua University
 
-* **Major:** Computer Science
+**Major:** Computer Science
 
-* **Current Year:** 4th year
+**Current Year:** 4th year
 
-* **Expected Graduation date:** 2016
+**Expected Graduation date:** 2016
 
-* **Degree:** Bachelor
+**Degree:** Bachelor
 
 ### 3. About Me
 
