@@ -100,7 +100,7 @@ You are expected to go through **existing** issues/PRs and **stalled works** in 
 
 Please **don't** propose a new feature as we already have a lot of work/PRs in the pipeline.
 
-Please note that Multiple Metric Support and Sample weight support are not up for grabs as I'm intending to continue the work on the same.
+Please note that Multiple Metric Support and Sample weight support are not up for grabs as I (Raghav R V) intend to continue the work on the same.
 
 An impressive proposal would be one which takes up for instance a moderately sized project (need not be a really difficult project, simple tractable ones are preferred) that has been stalled and to define clear goals/milestones and an **achievable** timeline for the milestones.
 
