@@ -180,4 +180,4 @@ I started doing Machine Learning / Computer Vision research one year ago and hav
 
 In addition to my research experience, I also build interesting side projects such as [DeepLearningFlappyBird](https://github.com/yenchenlin1994/DeepLearningFlappyBird) and work as an contract iOS developer for a startup called [Forest](http://www.forestapp.cc/).
 
-I started to use scikit-learn around September of 2014 and have started to contribute to scikit-learn since Jan 2016 in the form of minor bug fixes / documentation improvements etc.
+I started to use scikit-learn around September of 2014 and have started to contribute to scikit-learn since Jan 2016 by improving documentation and fixing minor bugs etc.
