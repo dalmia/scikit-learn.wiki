@@ -66,7 +66,7 @@ Gaël
 
 **Possible mentors:** Manoj Kumar, Raghav RV, Joel Nothman
 
-**Possible candidate: Yen-Chen Lin**  
+**Possible candidate:** Yen-Chen Lin (yenchenlin1994) 
 **Application Link:** [Yen's proposal](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2016-Proposal:-Adding-fused-types-to-Cython-files)
 
 We have removed Cython files from the repo since https://github.com/scikit-learn/scikit-learn/pull/5492 and re-generate it for every build. This provides a good opportunity to NOT blow up the memory usage by refactoring the functions in the ".pyx" files to use [Fused Cython types](http://docs.cython.org/src/userguide/fusedtypes.html). This will allow `float32` and `int32` dtypes where data is being explicitly cast into `float64` and `int64`.
