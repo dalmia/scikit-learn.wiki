@@ -66,7 +66,7 @@ Gaël
 
 **Possible mentors:** Manoj Kumar, Raghav RV, Joel Nothman
 
-**Possible candidate:** Yen-Chen Lin (yenchenlin1994) 
+**Possible candidate:** Yen-Chen Lin ([yenchenlin1994](https://github.com/yenchenlin1994))
 
 **Application Link:** [Yen's proposal](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2016-Proposal:-Adding-fused-types-to-Cython-files)
 
@@ -87,7 +87,7 @@ A good starting point would be to review the existing Pull Request for KMeans (h
 
 **Possible mentors:** Raghav RV and Jacob Schreiber
 
-**Possible candidate:** Nelson Liu (nelson-liu)
+**Possible candidate:** Nelson Liu ([nelson-liu](https://github.com/nelson-liu))
 
 **Application Link:**
 [[Nelson Liu] GSoC 2016 Project Proposal: Addition of various enhancements to the tree module by completing stalled pull requests.](https://github.com/scikit-learn/scikit-learn/wiki/%5BNelson-Liu%5D-GSoC-2016-Project-Proposal:-Addition-of-various-enhancements-to-the-tree-module-by-completing-stalled-pull-requests.) 
