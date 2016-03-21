@@ -167,6 +167,17 @@ and [#6230](https://github.com/scikit-learn/scikit-learn/pull/6230).
 
 I'll graduate in June and will work as a research assistant from September, therefore I can work full time for Google Summer of Code program.
 
+
+## References
+
+1. [#5492 Removing generated C files, adding build cache to Travis](https://github.com/scikit-learn/scikit-learn/pull/5492)
+2. [#5776 Working with float32 data](https://github.com/scikit-learn/scikit-learn/issues/5776)
+3. [#5464 Coordinate descent should work on float32 data (in addition to float64 data)](https://github.com/scikit-learn/scikit-learn/issues/5464)
+4. [#6430 Allows KMeans/MiniBatchKMeans to use float32 internally by using cython fused types](https://github.com/scikit-learn/scikit-learn/pull/6430)
+5. [#5932 Allow float32 to pass through with copy](https://github.com/scikit-learn/scikit-learn/pull/5932)
+6. [#6539 Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
+7. [#5973 Add fused type to Cython files](https://github.com/scikit-learn/scikit-learn/issues/5973)
+
 ## Student Information:
 
 ###1.  Personal Information:
@@ -203,13 +214,3 @@ I started doing Machine Learning / Computer Vision research one year ago and hav
 In addition to my research experience, I also build interesting side projects such as [DeepLearningFlappyBird](https://github.com/yenchenlin1994/DeepLearningFlappyBird) which is featured on [Hacker News](https://news.ycombinator.com/item?id=11296439), and work as an contract iOS developer for a startup called [Forest](http://www.forestapp.cc/).
 
 I started to use scikit-learn around September of 2014 and have started to contribute to scikit-learn since January 2016 by improving documentation and fixing minor bugs etc.
-
-## References
-
-1. [#5492 Removing generated C files, adding build cache to Travis](https://github.com/scikit-learn/scikit-learn/pull/5492)
-2. [#5776 Working with float32 data](https://github.com/scikit-learn/scikit-learn/issues/5776)
-3. [#5464 Coordinate descent should work on float32 data (in addition to float64 data)](https://github.com/scikit-learn/scikit-learn/issues/5464)
-4. [#6430 Allows KMeans/MiniBatchKMeans to use float32 internally by using cython fused types](https://github.com/scikit-learn/scikit-learn/pull/6430)
-5. [#5932 Allow float32 to pass through with copy](https://github.com/scikit-learn/scikit-learn/pull/5932)
-6. [#6539 Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
-7. [#5973 Add fused type to Cython files](https://github.com/scikit-learn/scikit-learn/issues/5973)
