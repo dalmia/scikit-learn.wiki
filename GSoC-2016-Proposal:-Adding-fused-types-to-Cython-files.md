@@ -113,6 +113,7 @@ sklearn/
 	ball_tree.pyx
 	kd_tree.pyx
 	dist_metrics.pyx
+        typedefs.pyx
 ``` 
 
 ## Time Line
