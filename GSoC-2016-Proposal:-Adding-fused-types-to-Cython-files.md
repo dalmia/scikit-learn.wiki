@@ -165,7 +165,7 @@ and [#6230](https://github.com/scikit-learn/scikit-learn/pull/6230).
 
 ## Other Commitments
 
-I'll graduate in June and will work as a research assistant from September, therefore I can work full time for Google Summer of Code program.
+I'll graduate in June and will work as a research assistant from September, therefore I can work full time for Google Summer of Code program with scikit-learn.
 
 
 ## References
