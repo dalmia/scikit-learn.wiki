@@ -134,8 +134,57 @@ sklearn/
 	kd_tree.pyx
 	dist_metrics.pyx
 	typedefs.pyx
+``` 
 
+#### 6. Online_LDA
+**Motivation:** 
 
+The neighbors module in scikit-learn provides functionality for neighbors-based learning methods. The principle behind these methods is to find a predefined number of training samples closest in distance to the new test data point, and predict the label from them. Neighbors-based methods simply “remember” all of its training data and may leverage a 
+fast indexing structure such as a Ball Tree or KD Tree to accelerate the predicting procedure. Ball Tree and KD Tree currently work well, but they only support `np.float64`; this is a waste of memory as same quality results should be obtainable with `float32`.
+
+**Goal:** 
+
+Make neighbors trees and related neighbors-based learning methods support Cython fused types.
+
+**Implementation Plan:** 
+
+I'll introduce Cython fused types into functions defined in `ball_tree.pyx` and `kd_tree.pyx` to make them support both `float64` and `float32`. Then I'll modify `dist_metrics.pyx` to make it also 
+adopt Cython fused types.
+
+**Main Related Files:**
+
+```
+sklearn/
+  neighbors/
+	ball_tree.pyx
+	kd_tree.pyx
+	dist_metrics.pyx
+	typedefs.pyx
+``` 
+
+#### 7. SVM
+**Motivation:** 
+
+The neighbors module in scikit-learn provides functionality for neighbors-based learning methods. The principle behind these methods is to find a predefined number of training samples closest in distance to the new test data point, and predict the label from them. Neighbors-based methods simply “remember” all of its training data and may leverage a 
+fast indexing structure such as a Ball Tree or KD Tree to accelerate the predicting procedure. Ball Tree and KD Tree currently work well, but they only support `np.float64`; this is a waste of memory as same quality results should be obtainable with `float32`.
+
+**Goal:** 
+
+Make neighbors trees and related neighbors-based learning methods support Cython fused types.
+
+**Implementation Plan:** 
+
+I'll introduce Cython fused types into functions defined in `ball_tree.pyx` and `kd_tree.pyx` to make them support both `float64` and `float32`. Then I'll modify `dist_metrics.pyx` to make it also 
+adopt Cython fused types.
+
+**Main Related Files:**
+
+```
+sklearn/
+      svm/
+	liblinear.pyx
+	libsvm.pyx
+	libsvm_sparse.pyx
 ``` 
 
 ## Time Line
