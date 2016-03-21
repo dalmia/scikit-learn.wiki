@@ -139,15 +139,15 @@ sklearn/
 #### 6. Online_LDA
 **Motivation:** 
 
-
+[TODO]
 
 **Goal:** 
 
-
+[TODO]
 
 **Implementation Plan:** 
 
-
+[TODO]
 
 **Main Related Files:**
 
@@ -160,15 +160,18 @@ sklearn/
 #### 7. SVM
 **Motivation:** 
 
-
+[TODO]
 
 **Goal:** 
+
+[TODO]
+
 
 Make svm related learning models support Cython fused types.
 
 **Implementation Plan:** 
 
-
+[TODO]
 
 **Main Related Files:**
 
