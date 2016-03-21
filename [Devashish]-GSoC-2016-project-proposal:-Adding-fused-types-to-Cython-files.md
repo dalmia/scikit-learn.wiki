@@ -87,3 +87,12 @@ I have been contributing to this organisation since December 2015 and have contr
     - __Week 12 - np.inf__: Continue contributing.
 
 * __Other commitments__: Other than the above mentioned period where I will be having exams, I have no commitments. I will be able to put in at least the required minimum of 40 hours a week. If for some reason my code does not get merged into master, I will continue work beyond the summer to ensure that it becomes mergeable.
+
+## References
+* http://docs.cython.org/src/userguide/fusedtypes.html
+* http://docs.cython.org/src/tutorial/numpy.html
+* https://github.com/scikit-learn/scikit-learn/issues/5464
+* https://github.com/scikit-learn/scikit-learn/issues/5776
+* https://github.com/scikit-learn/scikit-learn/issues/5973
+* https://github.com/scikit-learn/scikit-learn/pull/6430
+* https://github.com/scikit-learn/scikit-learn/pull/6539
