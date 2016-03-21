@@ -181,7 +181,7 @@ adopt Cython fused types.
 
 ```
 sklearn/
-      svm/
+  svm/
 	liblinear.pyx
 	libsvm.pyx
 	libsvm_sparse.pyx
