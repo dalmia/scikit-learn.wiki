@@ -8,7 +8,9 @@ scikit-learn
 
 ## Abstract
 
-The current implementation of many algorithms, such as Stochastic Gradient Descent, Coordinate Descent, etc. only allow input with `float64` and `int64` dtypes due to the adoption of [Cython fused types](http://docs.cython.org/src/userguide/fusedtypes.html) may result in explosion of the generated C code. However, since scikit-learn has removed Cython files from the repo and re-generate them from every build, it provides a good chance to refactor the ".pyx" files by introducing Cython fused types. This will allow those algorithms to support `float32` and `int32` dtypes data, which is currently casted into `float64` and `int64` respectively, and therefore reduce the waste of memory space.
+The current implementation of many algorithms, such as Stochastic Gradient Descent, Coordinate Descent, etc. only allow input with `float64` and `int64` dtypes due to the adoption of [Cython fused types](http://docs.cython.org/src/userguide/fusedtypes.html) may result in explosion of the generated C code. However, since scikit-learn has removed Cython files from the repo and re-generate them from every build, it provides a good chance to refactor some of the ".pyx" files by introducing Cython fused types. This will allow those algorithms to support `float32` and `int32` dtypes data, which is currently casted into `float64` and `int64` respectively, and therefore reduce the waste of memory space.
+
+## Cython Fused Types Introduction 
 
 ## Plan
 
@@ -23,7 +25,7 @@ Clustering of sparse data is fairly common when we are dealing with text data. H
 
 Make sparse function utils and clustering algorithms support Cython fused types.
 
-**Implementation plan:** 
+**Implementation Plan:** 
 
 According to [#6430](https://github.com/scikit-learn/scikit-learn/pull/6430), `sparsefuncs_fast.pyx` need to be modified first so that other classes can handle input sparse data in the `float32` dtype as `float32` internally. Also, I will add test for other classes that used functions defined in `sparsefuncs_fast.pyx` to make sure they work. After enhancing sparse functions utils in scikit-learn, I will refactor KMeans/MiniBatchKMeans and modify `_hierarchical.pyx` to make these commonly used cluster algorithms also support Cython fused types. I've already started to work on this issue with PR [#6539](https://github.com/scikit-learn/scikit-learn/pull/6539).
 
@@ -46,7 +48,7 @@ sklearn/
 
 Stochastic Gradient Descent (SGD) is a simple yet very efficient approach to discriminative learning of linear classifiers under convex loss functions such as (linear) Support Vector Machines and Logistic Regression. In scikit-learn, however, the current implementation of `SGDClassifier` and `SGDRegressor` doesn't allow the user to specify the dtype they want to use and may cause a MemoryError when the user wants to train the model since it will try to copy input data into `np.float64`. (See [#5776](https://github.com/scikit-learn/scikit-learn/issues/5776))
 
-**Implementation plan:** 
+**Implementation Plan:** 
 
 I'll start by modifying base classes in `sgd_fast.pyx` including `LossFunction`, `Classification`, and `Regression`, then I'll make several loss functions such as `Hinge` and `Log` also support Cython fused types. Finally, I'll refactor `stochastic_gradient.py` make it accept both `float32` and `float64` input.
 
@@ -68,7 +70,7 @@ sklearn/
 
 Coordinate descent (CD) is a non-derivative optimization algorithm that does line search along one coordinate direction at the current point in each iteration in order to find a local minimum of a function. Nonetheless, the current implementation of `ElasticNet` and `Lasso`in scikit-learn constrains the input to be `float64`, which is a waste of space. (See [#5464](https://github.com/scikit-learn/scikit-learn/issues/5464))
 
-**Implementation plan:** 
+**Implementation Plan:** 
 
 I'll first modify multiple functions related to `enet_coordinate_descent` in `cd_fast.pyx`, then I'll refactor `coordinate_descent.py` to make several learning methods defined in it such as `ElasticNet` and `Lasso` also support Cython fused types and therefore accept both `float32` and `float64` input.
 
@@ -96,7 +98,7 @@ fast indexing structure such as a Ball Tree or KD Tree to accelerate the predict
 
 Make neighbors trees and related neighbors-based learning methods support Cython fused types.
 
-**Implementation plan:** 
+**Implementation Plan:** 
 
 I'll introduce Cython fused types into functions defined in `ball_tree.pyx` and `kd_tree.pyx` to make them support both `float64` and `float32`. Then I'll modify `dist_metrics.pyx` to make it also 
 adopt Cython fused types.
@@ -111,7 +113,8 @@ sklearn/
 	dist_metrics.pyx
 ``` 
 
-## Time line
+## Time Line
+
 * **Warm up (April 22, 2016 - May 22, 2016)**
     - Complete [#6351 Add TimeSeriesCV and HomogeneousTimeSeriesCV](https://github.com/scikit-learn/scikit-learn/pull/6351)
     - Complete [#6540 Add ensemble selection algorithm](https://github.com/scikit-learn/scikit-learn/pull/6540)
@@ -136,6 +139,7 @@ sklearn/
     - Wrap up
 
 ## References
+
 1. [#5492 Removing generated C files, adding build cache to Travis](https://github.com/scikit-learn/scikit-learn/pull/5492)
 2. [#5776 Working with float32 data](https://github.com/scikit-learn/scikit-learn/issues/5776)
 3. [#5464 Coordinate descent should work on float32 data (in addition to float64 data)](https://github.com/scikit-learn/scikit-learn/issues/5464)
