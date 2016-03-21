@@ -12,6 +12,8 @@ The current implementation of many algorithms, such as Stochastic Gradient Desce
 
 ## Cython Fused Types Introduction 
 
+Cython fused types allow programmer to have one type definition that can refer to multiple types. This allows programmer to write a single static-typed cython algorithm that can operate on values of multiple types. Thus fused types allow generic programming and are akin to templates in C++ or generics in languages like Java / C#.
+
 ## Plan
 
 Modules in scikit-learn that I plan to add fused types are listed below:
