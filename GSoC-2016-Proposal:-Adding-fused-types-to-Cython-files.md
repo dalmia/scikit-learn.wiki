@@ -144,6 +144,28 @@ sklearn/
 6. [#6539 Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
 7. [#5973 Add fused type to Cython files](https://github.com/scikit-learn/scikit-learn/issues/5973)
 
+## Past Works
+
+1. (Open) [#6539 [MRG] Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
+2. (Open) [#6540 [WIP] Add ensemble selection algorithm](https://github.com/scikit-learn/scikit-learn/pull/6540)
+3. (Open) [#6395 [MRG+1] Make dump_svmlight_file support sparse y (fixes #6301)](https://github.com/scikit-learn/scikit-learn/pull/6395)
+4. (Open) [#6351 [WIP] Add TimeSeriesCV and HomogeneousTimeSeriesCV](https://github.com/scikit-learn/scikit-learn/pull/6351)
+5. (Open) [#6435 [MRG] Make GradientBoostingClassifier error message more informative (fixes 6433)](https://github.com/scikit-learn/scikit-learn/pull/6435)
+6. (Open) [#6344 [MRG] DOC Add LabelKFold in _BaseKFold's docstring](https://github.com/scikit-learn/scikit-learn/pull/6344)
+7. (Open) [#6317 Example document_clustering.py has broken](https://github.com/scikit-learn/scikit-learn/issues/6317)
+6. (Merged) Several bug fixes / documentation improvements including [#6458](https://github.com/scikit-learn/scikit-learn/pull/6458), [#6453](https://github.com/scikit-learn/scikit-learn/pull/6453), [#6426](https://github.com/scikit-learn/scikit-learn/pull/6426), [#6393](https://github.com/scikit-learn/scikit-learn/pull/6393),
+[#6391](https://github.com/scikit-learn/scikit-learn/pull/6391),
+[#6384](https://github.com/scikit-learn/scikit-learn/pull/6384),
+[#6371](https://github.com/scikit-learn/scikit-learn/pull/6371),
+[#6349](https://github.com/scikit-learn/scikit-learn/pull/6349),
+[#6339](https://github.com/scikit-learn/scikit-learn/pull/6339),
+[#6327](https://github.com/scikit-learn/scikit-learn/pull/6327),
+[#6293](https://github.com/scikit-learn/scikit-learn/pull/6293),
+[#6292](https://github.com/scikit-learn/scikit-learn/pull/6292),
+[#6285](https://github.com/scikit-learn/scikit-learn/pull/6285),
+[#6267](https://github.com/scikit-learn/scikit-learn/pull/6267),
+[#6264](https://github.com/scikit-learn/scikit-learn/pull/6264),
+and [#6230](https://github.com/scikit-learn/scikit-learn/pull/6230).
 
 ## Student Information:
 
