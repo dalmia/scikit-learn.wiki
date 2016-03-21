@@ -147,7 +147,7 @@ Make LDA in scikit-learn support Cython fused types.
 
 **Implementation Plan:** 
 
-I'll replace original `float64` arguments defined in `_online_lda.pyx` with Cython fused types in order to make it support `float32` and prevent potential memory issue. Also, I'll add tests to guarantee this class works for both `float32` and `float64`.
+I'll replace original `float64_t` arguments defined in `_online_lda.pyx` with Cython fused types in order to make it support `float32` and prevent potential memory issue. Also, I'll add tests to guarantee this class works for both `float32` and `float64`.
 
 **Main Related Files:**
 
