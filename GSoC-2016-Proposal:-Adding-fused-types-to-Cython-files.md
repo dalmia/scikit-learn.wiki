@@ -206,6 +206,6 @@ and [#6230](https://github.com/scikit-learn/scikit-learn/pull/6230).
 I am [Yen-Chen Lin](https://www.linkedin.com/in/yen-chen-lin-12b10b95?trk=nav_responsive_tab_profile_pic), and I'm a final year undergraduate at the [National Tsing Hua University](http://www.nthu.edu.tw/english/), Taiwan, studying Computer Science.
 I started doing Machine Learning / Computer Vision research one year ago and have published a workshop paper in CVPR. 
 
-In addition to my research experience, I also build interesting side projects such as [DeepLearningFlappyBird](https://github.com/yenchenlin1994/DeepLearningFlappyBird) and work as an contract iOS developer for a startup called [Forest](http://www.forestapp.cc/).
+In addition to my research experience, I also build interesting side projects such as [DeepLearningFlappyBird](https://github.com/yenchenlin1994/DeepLearningFlappyBird) which is featured on [The Hacker News](https://news.ycombinator.com/item?id=11296439), and work as an contract iOS developer for a startup called [Forest](http://www.forestapp.cc/).
 
 I started to use scikit-learn around September of 2014 and have started to contribute to scikit-learn since January 2016 by improving documentation and fixing minor bugs etc.
