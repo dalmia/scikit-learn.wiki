@@ -163,6 +163,10 @@ sklearn/
 [#6264](https://github.com/scikit-learn/scikit-learn/pull/6264),
 and [#6230](https://github.com/scikit-learn/scikit-learn/pull/6230).
 
+## Other Commitments
+
+I'll graduate in June and will work as a research assistant from September, therefore I can work full time for Google Summer of Code program.
+
 ## Student Information:
 
 ###1.  Personal Information:
@@ -199,10 +203,6 @@ I started doing Machine Learning / Computer Vision research one year ago and hav
 In addition to my research experience, I also build interesting side projects such as [DeepLearningFlappyBird](https://github.com/yenchenlin1994/DeepLearningFlappyBird) which is featured on [Hacker News](https://news.ycombinator.com/item?id=11296439), and work as an contract iOS developer for a startup called [Forest](http://www.forestapp.cc/).
 
 I started to use scikit-learn around September of 2014 and have started to contribute to scikit-learn since January 2016 by improving documentation and fixing minor bugs etc.
-
-### Other Commitments
-
-I'll graduate in June and will work as a research assistant from September, therefore I can work full time for Google Summer of Code program.
 
 ## References
 
