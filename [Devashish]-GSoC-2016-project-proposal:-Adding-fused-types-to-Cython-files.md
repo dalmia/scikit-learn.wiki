@@ -13,7 +13,7 @@ My name is Devashish Deshpande. I'm a third year undergraduate student of BITS P
 ## Experience with scikit-learn
 I have been contributing to this organisation since December 2015 and have contributed a few patches and bug fixes. I have also reviewed other PRs made by fellow contributors whenever possible. Following are my contributions:
 
-1. https://github.com/scikit-learn/scikit-learn/pull/6221 - [MRG+1] - LabelBinarizer single label case now works for sparse and dense case.
+1. https://github.com/scikit-learn/scikit-learn/pull/6221 - (merged) - LabelBinarizer single label case now works for sparse and dense case.
 2. https://github.com/scikit-learn/scikit-learn/pull/6176 - [MRG] - Added rebasing and squashing section to contributing.rst.
 3. https://github.com/scikit-learn/scikit-learn/pull/6404 - (merged) - Added memory workaround to DBSCAN doc.
 4. https://github.com/scikit-learn/scikit-learn/pull/6229 - (merged) - LabelEncoder now works for 0-D arrays.
