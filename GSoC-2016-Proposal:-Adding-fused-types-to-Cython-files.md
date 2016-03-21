@@ -178,8 +178,8 @@ sklearn/
     - Make neighbors trees support fused type
     - Add test for neighbors trees
 * **Week 13(August 16, 2016 - August 23, 2016)**
-    - Documentation
-    - Add test for remaining code
+    - Make LDA support fused type
+    - Add test
     - Wrap up
 
 ## Past Works
