@@ -1,5 +1,5 @@
 [tex'd pdf version here](http://nelsonliu.me/files/nelson-liu-scikit-learn-gsoc.pdf)  
-To provide feedback, please either email me at nfliu [at] uw.edu or edit this wiki page, I'll be reviewing diffs. Thanks for looking!
+To provide feedback, please either email me at nfliu [at] uw.edu or edit this wiki page and then notify me by email, I'll be reviewing diffs. Thanks for looking!
 Introduction
 ============
 
