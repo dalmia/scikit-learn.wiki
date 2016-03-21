@@ -136,53 +136,6 @@ sklearn/
 	typedefs.pyx
 ``` 
 
-#### 6. Online_LDA
-**Motivation:** 
-
-[TODO]
-
-**Goal:** 
-
-[TODO]
-
-**Implementation Plan:** 
-
-[TODO]
-
-**Main Related Files:**
-
-```
-sklearn/
-  decomposition/
-	_online_lda.pyx
-``` 
-
-#### 7. SVM
-**Motivation:** 
-
-[TODO]
-
-**Goal:** 
-
-[TODO]
-
-
-Make svm related learning models support Cython fused types.
-
-**Implementation Plan:** 
-
-[TODO]
-
-**Main Related Files:**
-
-```
-sklearn/
-   svm/
-	liblinear.pyx
-	libsvm.pyx
-	libsvm_sparse.pyx
-``` 
-
 ## Time Line
 
 * **Warm up (April 22, 2016 - May 22, 2016)**
