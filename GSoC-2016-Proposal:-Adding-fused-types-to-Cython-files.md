@@ -18,6 +18,27 @@ Cython fused types allow programmer to have one type definition that can refer t
 
 Modules in scikit-learn that I plan to add fused types are listed below:
 
+#### 1. Sparse Function Utils
+**Motivation:** 
+
+Dealing with sparse data is fairly common when we are anlyzing large datasets. However, sparse function utils in scikit-learn don't support `float32` now and will convert input data into `float64` internally, which means it is not visible to user. If we introduce Cython fused types here, we may solve a potential memory waste issue.
+
+**Goal:** 
+
+Make sparse function utils support Cython fused types.
+
+**Implementation Plan:** 
+
+According to [#6430](https://github.com/scikit-learn/scikit-learn/pull/6430), `sparsefuncs_fast.pyx` need to be modified first so that other classes can handle input sparse data in the `float32` dtype as `float32` internally. Also, I will add test for other classes that used functions defined in `sparsefuncs_fast.pyx` to make sure those classes still work well. I've already started to work on this issue with PR [#6539](https://github.com/scikit-learn/scikit-learn/pull/6539).
+
+**Main Related Files:**
+
+```
+sklearn/
+  utils/
+	sparsefuncs_fast.pyx
+``` 
+
 #### 1. Cluster & Sparse Function Utils
 **Motivation:** 
 
