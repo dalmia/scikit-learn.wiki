@@ -39,25 +39,24 @@ sklearn/
 	sparsefuncs_fast.pyx
 ``` 
 
-#### 1. Cluster & Sparse Function Utils
+#### 2. Cluster
+
 **Motivation:** 
 
-Clustering of sparse data is fairly common when we are dealing with text data. However, sparse function utils and lots of clustering algorithms in scikit-learn don't support `float32` now and will convert input data into `float64` internally, which means it is not visible to user. If we introduce Cython fused types here, we may solve a potential memory waste issue.
+Clustering is the task of grouping a set of objects in such a way that objects in the same group (called a cluster) are more similar to each other than to those in other groups (clusters). This common technique is used in many fields, including image analysis and  unsupervised document classification. However, lots of clustering algorithms in scikit-learn need to  convert `float32` input data into `float64` first before fitting step, which may cause memory issue.
 
 **Goal:** 
 
-Make sparse function utils and clustering algorithms support Cython fused types.
+Make clustering algorithms support Cython fused types.
 
 **Implementation Plan:** 
 
-According to [#6430](https://github.com/scikit-learn/scikit-learn/pull/6430), `sparsefuncs_fast.pyx` need to be modified first so that other classes can handle input sparse data in the `float32` dtype as `float32` internally. Also, I will add test for other classes that used functions defined in `sparsefuncs_fast.pyx` to make sure those classes still work well. After enhancing sparse functions utils in scikit-learn, I will refactor KMeans/MiniBatchKMeans and modify `_hierarchical.pyx` to make these commonly used cluster algorithms also support Cython fused types. I've already started to work on this issue with PR [#6539](https://github.com/scikit-learn/scikit-learn/pull/6539).
+ After enhancing sparse functions utils in scikit-learn, I will refactor KMeans/MiniBatchKMeans and modify `_hierarchical.pyx` to make these commonly used cluster algorithms also support Cython fused types. Also, I'll modify `test_k_means.py` and `test_hierarchical.py` to check it actually works
 
 **Main Related Files:**
 
 ```
 sklearn/
-  utils/
-	sparsefuncs_fast.pyx
   cluster/
 	k_means_.py
   	_k_means.pyx
@@ -66,7 +65,7 @@ sklearn/
 ``` 
 
 
-#### 2. SGD
+#### 3. SGD
 **Motivation:** 
 
 Stochastic Gradient Descent (SGD) is a simple yet very efficient approach to discriminative learning of linear classifiers under convex loss functions such as (linear) Support Vector Machines and Logistic Regression. In scikit-learn, however, the current implementation of `SGDClassifier` and `SGDRegressor` doesn't allow the user to specify the dtype they want to use and may cause a MemoryError when the user wants to train the model since it will try to copy input data into `np.float64`. (See [#5776](https://github.com/scikit-learn/scikit-learn/issues/5776))
@@ -88,7 +87,7 @@ sklearn/
 	sgd_fast.pyx
 ``` 
 
-#### 3. CD
+#### 4. CD
 **Motivation:**
 
 Coordinate descent (CD) is a non-derivative optimization algorithm that does line search along one coordinate direction at the current point in each iteration in order to find a local minimum of a function. Nonetheless, the current implementation of `ElasticNet` and `Lasso`in scikit-learn constrains the input to be `float64`, which is a waste of space. (See [#5464](https://github.com/scikit-learn/scikit-learn/issues/5464))
@@ -111,7 +110,7 @@ sklearn/
 	cd_fast.pyx
 ``` 
 
-#### 4. Neighbor Trees
+#### 5. Neighbor Trees
 **Motivation:** 
 
 The neighbors module in scikit-learn provides functionality for neighbors-based learning methods. The principle behind these methods is to find a predefined number of training samples closest in distance to the new test data point, and predict the label from them. Neighbors-based methods simply “remember” all of its training data and may leverage a 
