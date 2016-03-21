@@ -29,7 +29,7 @@ Make sparse function utils and clustering algorithms support Cython fused types.
 
 **Implementation Plan:** 
 
-According to [#6430](https://github.com/scikit-learn/scikit-learn/pull/6430), `sparsefuncs_fast.pyx` need to be modified first so that other classes can handle input sparse data in the `float32` dtype as `float32` internally. Also, I will add test for other classes that used functions defined in `sparsefuncs_fast.pyx` to make sure they work. After enhancing sparse functions utils in scikit-learn, I will refactor KMeans/MiniBatchKMeans and modify `_hierarchical.pyx` to make these commonly used cluster algorithms also support Cython fused types. I've already started to work on this issue with PR [#6539](https://github.com/scikit-learn/scikit-learn/pull/6539).
+According to [#6430](https://github.com/scikit-learn/scikit-learn/pull/6430), `sparsefuncs_fast.pyx` need to be modified first so that other classes can handle input sparse data in the `float32` dtype as `float32` internally. Also, I will add test for other classes that used functions defined in `sparsefuncs_fast.pyx` to make sure those classes still work well. After enhancing sparse functions utils in scikit-learn, I will refactor KMeans/MiniBatchKMeans and modify `_hierarchical.pyx` to make these commonly used cluster algorithms also support Cython fused types. I've already started to work on this issue with PR [#6539](https://github.com/scikit-learn/scikit-learn/pull/6539).
 
 **Main Related Files:**
 
