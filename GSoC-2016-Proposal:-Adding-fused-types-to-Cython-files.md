@@ -136,6 +136,27 @@ sklearn/
 	typedefs.pyx
 ``` 
 
+#### 6. LDA
+**Motivation:** 
+
+Latent Dirichlet allocation (LDA) is a generative statistical model which represents documents as mixtures of topics that spit out words with certain probabilities. It is also an example of a topic model and is very popular for topic discovery. In practice, it is very common to face sparse data when we are dealing with documents and texts. Therefore, it would be really useful if we LDA in scikit-learn can handle both `floa32` and `float64` input.
+
+**Goal:** 
+
+Make LDA in scikit-learn support Cython fused types.
+
+**Implementation Plan:** 
+
+I'll replace original `float64` arguments defined in `_online_lda.pyx` with Cython fused types in order to make it support `float32` and prevent potential memory issue. Also, I'll add tests to guarantee this class works for both `float32` and `float64`.
+
+**Main Related Files:**
+
+```
+sklearn/
+  decomposition/
+	_online_lda.pyx
+``` 
+
 ## Time Line
 
 * **Warm up (April 22, 2016 - May 22, 2016)**
