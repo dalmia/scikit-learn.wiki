@@ -106,8 +106,8 @@ Make SAG and SAG related learning methods support Cython fused types.
 ```
 sklearn/
   linear_model/
-	coordinate_descent.py
-	cd_fast.pyx
+	sag.py
+	sag_fast.pyx
 ``` 
 
 #### 5. CD
