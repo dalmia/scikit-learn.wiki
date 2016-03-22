@@ -16,7 +16,7 @@ Cython fused types allow programmer to have one type definition that can refer t
 
 ## Plan
 
-Functionalities in scikit-learn that I plan to add fused types are listed below:
+Functions in scikit-learn that I plan to add fused types are listed below:
 
 #### 1. Sparse Function Utils
 **Motivation:** 
