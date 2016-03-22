@@ -202,8 +202,8 @@ sklearn/
     - Make SGD related learning methods support fused type
     - Add test for SGD related learning methods   
 * **Week 6-7 (July 27, 2016 - July 10, 2016)**
-    - Make SGD related learning methods support fused type
-    - Add test for SGD related learning methods  
+    - Make SAG related learning methods support fused type
+    - Add test for SAG related learning methods  
 * **Week 8-9 (July 11, 2016 - July 24, 2016)**
     - Make CD related learning methods support fused type
     - Add test for CD related learning methods
