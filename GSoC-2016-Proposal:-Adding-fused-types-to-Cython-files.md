@@ -16,7 +16,7 @@ Cython fused types allow programmer to have one type definition that can refer t
 
 ## Plan
 
-Modules in scikit-learn that I plan to add fused types are listed below:
+Files in scikit-learn that I plan to add fused types are listed below:
 
 #### 1. Sparse Function Utils
 **Motivation:** 
@@ -87,10 +87,33 @@ sklearn/
 	sgd_fast.pyx
 ``` 
 
-#### 4. CD
+#### 4. SAG
 **Motivation:**
 
-Coordinate descent (CD) is a non-derivative optimization algorithm that does line search along one coordinate direction at the current point in each iteration in order to find a local minimum of a function. Nonetheless, the current implementation of `ElasticNet` and `Lasso`in scikit-learn constrains the input to be `float64`, which is a waste of space. (See [#5464](https://github.com/scikit-learn/scikit-learn/issues/5464))
+Stochastic Average Gradient (SAG) is another variant of SGD with an averaging strategy, and it is useful for classification with a logistic loss. Like SGD, SAG in scikit-learn will try to copy input data into `np.float64` internally.
+
+**Implementation Plan:** 
+
+I'll first modify classes and functions defined in `sag_fast.pyx` such as `MultinomialLogLoss`, and `_multinomial_grad_loss_all_samples`. Then, I'll refactor `sag.py` to make learning methods defined in it such as to support Cython fused types and therefore be able to handle both `float32` and `float64` input.
+
+**Goal:** 
+
+Make CD and CD related learning methods support Cython fused types.
+
+
+**Main Related Files:**
+
+```
+sklearn/
+  linear_model/
+	coordinate_descent.py
+	cd_fast.pyx
+``` 
+
+#### 5. CD
+**Motivation:**
+
+Coordinate Descent (CD) is a non-derivative optimization algorithm that does line search along one coordinate direction at the current point in each iteration in order to find a local minimum of a function. Nonetheless, the current implementation of `ElasticNet` and `Lasso`in scikit-learn constrains the input to be `float64`, which is a waste of space. (See [#5464](https://github.com/scikit-learn/scikit-learn/issues/5464))
 
 **Implementation Plan:** 
 
@@ -110,7 +133,7 @@ sklearn/
 	cd_fast.pyx
 ``` 
 
-#### 5. Neighbor Trees
+#### 6. Neighbor Trees
 **Motivation:** 
 
 The neighbors module in scikit-learn provides functionality for neighbors-based learning methods. The principle behind these methods is to find a predefined number of training samples closest in distance to the new test data point, and predict the label from them. Neighbors-based methods simply “remember” all of its training data and may leverage a 
@@ -136,7 +159,7 @@ sklearn/
 	typedefs.pyx
 ``` 
 
-#### 6. LDA
+#### 7. LDA
 **Motivation:** 
 
 Latent Dirichlet allocation (LDA) is a generative statistical model which represents documents as mixtures of topics that spit out words with certain probabilities. It is also an example of a topic model and is very popular for topic discovery. In practice, document and text datasets tends to be really large. Therefore, it would be really useful if we LDA in scikit-learn can handle both `floa32` and `float64` input.
