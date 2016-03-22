@@ -98,7 +98,7 @@ I'll first modify classes and functions defined in `sag_fast.pyx` such as `Multi
 
 **Goal:** 
 
-Make CD and CD related learning methods support Cython fused types.
+Make SAG and SAG related learning methods support Cython fused types.
 
 
 **Main Related Files:**
