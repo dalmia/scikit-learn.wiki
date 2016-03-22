@@ -192,22 +192,22 @@ sklearn/
 * **Warm up (April 22, 2016 - May 22, 2016)**
     - Complete [#6351 Add TimeSeriesCV and HomogeneousTimeSeriesCV](https://github.com/scikit-learn/scikit-learn/pull/6351)
     - Complete [#6540 Add ensemble selection algorithm](https://github.com/scikit-learn/scikit-learn/pull/6540)
-* **Week 1-3(May 23, 2016 - June 13, 2016)**
+* **Week 1-3 (May 23, 2016 - June 13, 2016)**
     - Modify `sparsefuncs_fast.pyx` to make it handle sparse float32
     - Refactor KMeans/MiniBatchKMeans to handle sparse float32
     - Make other cluster algorithms support fused type
     - Add test for cluster
     - Add test for classes use functions in `sparsefuncs_fast.pyx`
-* **Week 4-6(June 14, 2016 - July 4, 2016)**
+* **Week 4-6 (June 14, 2016 - July 4, 2016)**
     - Make SGD related learning methods support fused type
     - Add test for SGD related learning methods   
-* **Week 7-9(July 5, 2016 - July 25, 2016)**
+* **Week 7-9 (July 5, 2016 - July 25, 2016)**
     - Make CD related learning methods support fused type
     - Add test for CD related learning methods
-* **Week 10-12(July 26, 2016 - August 15, 2016)**
+* **Week 10-12 (July 26, 2016 - August 15, 2016)**
     - Make neighbors trees support fused type
     - Add test for neighbors trees
-* **Week 13(August 16, 2016 - August 23, 2016)**
+* **Week 13 (August 16, 2016 - August 23, 2016)**
     - Make LDA support fused type
     - Add test
     - Wrap up
