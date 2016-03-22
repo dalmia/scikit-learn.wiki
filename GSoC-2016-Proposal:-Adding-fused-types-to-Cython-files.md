@@ -180,7 +180,7 @@ sklearn/
 	_online_lda.pyx
 ``` 
 
-#### **Sidenotes
+#### **Notes
 
 1. **svm** module is not included in this plan since it is highly relevant with the source cpp code. However, I'll make it adopt Cython fused types after GSoC program if scikit-learn comminity think it is important.
 
