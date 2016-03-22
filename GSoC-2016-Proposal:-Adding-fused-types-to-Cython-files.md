@@ -159,7 +159,10 @@ sklearn/
 
 #### **Sidenotes
 
-1. **SVM** is not included in this plan since it is highly relevant with the source cpp code. However, I'll make it adopt Cython fused types after GSoC program if scikit-learn comminity think it is important.
+1. **svm** module is not included in this plan since it is highly relevant with the source cpp code. However, I'll make it adopt Cython fused types after GSoC program if scikit-learn comminity think it is important.
+
+2. **tree** module is not included in this plan since it always convert training input samples to `float32`. See comments [here](https://github.com/scikit-learn/scikit-learn/blob/master/sklearn/tree/tree.py#L120-L121)
+
 
 ## Time Line
 
