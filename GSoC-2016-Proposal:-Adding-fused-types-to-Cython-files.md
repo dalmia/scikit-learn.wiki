@@ -139,7 +139,7 @@ sklearn/
 #### 6. LDA
 **Motivation:** 
 
-Latent Dirichlet allocation (LDA) is a generative statistical model which represents documents as mixtures of topics that spit out words with certain probabilities. It is also an example of a topic model and is very popular for topic discovery. In practice, it is very common to face sparse data when we are dealing with documents and texts. Therefore, it would be really useful if we LDA in scikit-learn can handle both `floa32` and `float64` input.
+Latent Dirichlet allocation (LDA) is a generative statistical model which represents documents as mixtures of topics that spit out words with certain probabilities. It is also an example of a topic model and is very popular for topic discovery. In practice, document and text datasets tends to be really large. Therefore, it would be really useful if we LDA in scikit-learn can handle both `floa32` and `float64` input.
 
 **Goal:** 
 
