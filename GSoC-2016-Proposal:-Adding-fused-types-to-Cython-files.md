@@ -94,7 +94,7 @@ Stochastic Average Gradient (SAG) is another variant of SGD with an averaging st
 
 **Implementation Plan:** 
 
-I'll first modify classes and functions defined in `sag_fast.pyx` such as `MultinomialLogLoss`, and `_multinomial_grad_loss_all_samples`. Then, I'll refactor `sag.py` to make learning methods defined in it such as to support Cython fused types and therefore be able to handle both `float32` and `float64` input.
+I'll first modify classes and functions defined in `sag_fast.pyx` such as `MultinomialLogLoss`, and `_multinomial_grad_loss_all_samples`, then I'll refactor `sag.py` to make learning methods defined in it such as to support Cython fused types and therefore be able to handle both `float32` and `float64` input.
 
 **Goal:** 
 
