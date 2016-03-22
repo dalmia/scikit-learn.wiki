@@ -5,7 +5,7 @@
 * __Email__: ashu.9412@gmail.com
 * __Telephone__: +91 9552119738
 * __Timezone__: +5:30 GMT
-* __GSoC Blog RSS Feed__: [TODO]
+* __GSoC Blog RSS Feed__: http://devashishd.blogspot.in/
 
 ## About me
 My name is Devashish Deshpande. I'm a third year undergraduate student of BITS Pilani, Goa campus. I'm currently pursuing a BE(hons.) in computer science. I am very interested in the field of machine learning and data science and have done a few projects and courses in these areas. The courses I have completed include a course on data mining and an online course on Big Data and Machine Learning offered by BerkeleyX. I am currently pursuing a course on Information Retrieval (where we use sklearn extensively) and the popular MOOC course offered by Andrew Ng. Apart from these, I have done projects on signal analysis and natural language processing which can be found on my GitHub profile. All of these projects involved working with python, C and C++. Apart from these languages, I have done developmental work using java and C# to build applications for different organisations.
