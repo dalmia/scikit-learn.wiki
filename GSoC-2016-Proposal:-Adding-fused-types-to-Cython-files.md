@@ -157,9 +157,9 @@ sklearn/
 	_online_lda.pyx
 ``` 
 
-#### Sidenotes
+#### **Sidenotes
 
-1. SVM is not included in this plan since it is highly relevant with the source cpp code. However, I'll make it adopt Cython fused types after GSoC program if scikit-learn comminity think it is important.
+1. **SVM** is not included in this plan since it is highly relevant with the source cpp code. However, I'll make it adopt Cython fused types after GSoC program if scikit-learn comminity think it is important.
 
 ## Time Line
 
