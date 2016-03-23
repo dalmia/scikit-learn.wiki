@@ -86,7 +86,7 @@ I have been contributing to this organisation since December 2015 and have contr
     - __Week 11 (16th August - 23rd August)__: Improve documentation, tests. Check final code submission. Add examples and maybe demonstrations.
     - __Week 12 - np.inf__: Continue contributing.
 
-* __Other commitments__: Other than the above mentioned period where I will be having exams, I have no commitments. I will be able to put in at least the required minimum of 40 hours a week. If for some reason my code does not get merged into master, I will continue work beyond the summer to ensure that it becomes mergeable.
+* __Other commitments__: I will be having my exams from 1st May - 12th May. In this period my contribution rate might drop but I will pick up as soon as my exams get over. Other than this period, I will be having no commitments. I will be able to put in at least the required minimum of 40 hours a week. If for some reason my code does not get merged into master, I will continue work beyond the summer to ensure that it becomes mergeable.
 
 ## References
 * http://docs.cython.org/src/userguide/fusedtypes.html
