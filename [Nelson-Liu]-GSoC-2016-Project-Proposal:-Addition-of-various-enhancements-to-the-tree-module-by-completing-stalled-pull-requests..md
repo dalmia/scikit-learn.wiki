@@ -173,7 +173,9 @@ request unrelated to the `tree` module / my Google Summer of Code
 project. These weeks are not hard deadlines; if I finish a deadline
 early, I will move on to the next. In other words, this timeline is
 quite flexible and I will adjust it if necessary depending on my summer
-progress.
+progress. This timeline is quite conservative; I think it is far
+better to underscope the project and have it completed and polished by
+the end of the summer than overscope the project and run out of time.
 
 -   **Community Bonding Period (April 22, 2016 - May 22, 2016)** <br />
     During this period, I will continue contributing to scikit-learn by
@@ -182,6 +184,8 @@ progress.
     other contributors. Additionally, I plan to start investigation into
     various aspects of my Google Summer of Code project, such as
     literature reviews about tree pruning algorithms and criterion.
+    I will also implement the MAE regression tree during
+    this time period.
 
 -   **Week 1-3 (May 23, 2016 - June 12, 2016)** <br />
     During these weeks, I plan on working on the tree pruning algorithm.
@@ -200,32 +204,31 @@ progress.
     last kinks in the tree pruning code. I hope to have the tree pruning
     code and docs merged at the end of week 7.
 
--   **Week 8-9 (July 11, 2016 - July 24, 2016)** <br />
-    During these weeks, I plan to work on the MAE regression tree. I
-    plan to review literature regarding MAE and study implementations
-    online to draw the best elements from these eclectic sources for use
-    in a scikit-learn MAE regression tree. I plan on spending thse weeks
-    and the next on implementing the tree code and verifying
-    its correctness.
+-   **Week 8 (July 11, 2016 - July 17, 2016)** <br />
+    During this week, I want to address **[#6169 BestFirstTreeBuilder
+    should ignore
+    tree.max_depth](https://github.com/scikit-learn/scikit-learn/pull/6169)**
+    and get it merged into master.
 
--   **Week 10-11 (July 25, 2016 - August 7, 2016)** <br />
-    During this week, I will write unit tests to verify edge case
-    coverage and add details about the criterion to the documentation. I
-    will also use this time to iron out any last issues with the code,
-    and I plan to have the MAE regression tree merged at the end of
-    Week 11.
+-   **Week 9-12 (July 18, 2016 - August 14, 2016)** <br />
+    During these weeks, I plan on implementing the code for **[#5181
+    Balanced Random
+    Forest](https://github.com/scikit-learn/scikit-learn/pull/5181)**
+
 
 -   **Week 12 (August 8, 2016 - August 14, 2016)** <br />
     During this week, I want to address **[#6169 BestFirstTreeBuilder
     should ignore
-    tree.max <br />_depth](https://github.com/scikit-learn/scikit-learn/pull/6169)**
+    tree.max_depth](https://github.com/scikit-learn/scikit-learn/pull/6169)**
     and get it merged into master.
 
--   **Week 13-14 (August 15, 2016 - August 23, 2016)** <br />
-    During this week, I plan on finishing up pull request **[#5181
-    Balanced Random
-    Forest](https://github.com/scikit-learn/scikit-learn/pull/5181)**
-    and merging the balanced Random Forest parameter into the codebase.
+-   **Week 13 (August 15, 2016 - August 21, 2016)** <br />
+    During this week, I plan on writing tests and documentation for the
+    balanced Random Forest. After this week, it is my goal to get the PR
+    merged into master.
+-   **Week 14 (August 21, 2016 - August 23, 2016)** <br />
+    During this week, I want to finalize any loose ends and make sure my
+    overall project is of polished high quality.
 
 Student Information
 ===================
