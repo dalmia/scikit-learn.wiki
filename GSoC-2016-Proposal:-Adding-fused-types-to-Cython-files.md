@@ -217,7 +217,7 @@ sklearn/
 
 ## Past Works
 
-1. (Open) [#6539 [MRG] Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
+1. (Open) [#6539 [MRG+1] Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
 2. (Open) [#6540 [WIP] Add ensemble selection algorithm](https://github.com/scikit-learn/scikit-learn/pull/6540)
 3. (Merged) [#6395 [MRG+1] Make dump_svmlight_file support sparse y (fixes #6301)](https://github.com/scikit-learn/scikit-learn/pull/6395)
 4. (Open) [#6351 [WIP] Add TimeSeriesCV and HomogeneousTimeSeriesCV](https://github.com/scikit-learn/scikit-learn/pull/6351)
