@@ -215,29 +215,6 @@ sklearn/
     - Add test
     - Wrap up
 
-## Past Works
-
-1. (Open) [#6539 [MRG+1] Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539)
-2. (Open) [#6540 [WIP] Add ensemble selection algorithm](https://github.com/scikit-learn/scikit-learn/pull/6540)
-3. (Merged) [#6395 [MRG+1] Make dump_svmlight_file support sparse y (fixes #6301)](https://github.com/scikit-learn/scikit-learn/pull/6395)
-4. (Open) [#6586 [MRG] Add homogeneous time series cross validation](https://github.com/scikit-learn/scikit-learn/pull/6586)
-5. (Open) [#6435 [MRG] Make GradientBoostingClassifier error message more informative (fixes 6433)](https://github.com/scikit-learn/scikit-learn/pull/6435)
-6. (Open) [#6344 [MRG] DOC Add LabelKFold in _BaseKFold's docstring](https://github.com/scikit-learn/scikit-learn/pull/6344)
-7. (Open) [#6317 Example document_clustering.py has broken](https://github.com/scikit-learn/scikit-learn/issues/6317)
-6. (Merged) Several bug fixes / documentation improvements including [#6458](https://github.com/scikit-learn/scikit-learn/pull/6458), [#6453](https://github.com/scikit-learn/scikit-learn/pull/6453), [#6426](https://github.com/scikit-learn/scikit-learn/pull/6426), [#6393](https://github.com/scikit-learn/scikit-learn/pull/6393),
-[#6391](https://github.com/scikit-learn/scikit-learn/pull/6391),
-[#6384](https://github.com/scikit-learn/scikit-learn/pull/6384),
-[#6371](https://github.com/scikit-learn/scikit-learn/pull/6371),
-[#6349](https://github.com/scikit-learn/scikit-learn/pull/6349),
-[#6339](https://github.com/scikit-learn/scikit-learn/pull/6339),
-[#6327](https://github.com/scikit-learn/scikit-learn/pull/6327),
-[#6293](https://github.com/scikit-learn/scikit-learn/pull/6293),
-[#6292](https://github.com/scikit-learn/scikit-learn/pull/6292),
-[#6285](https://github.com/scikit-learn/scikit-learn/pull/6285),
-[#6267](https://github.com/scikit-learn/scikit-learn/pull/6267),
-[#6264](https://github.com/scikit-learn/scikit-learn/pull/6264),
-and [#6230](https://github.com/scikit-learn/scikit-learn/pull/6230).
-
 ## Other Commitments
 
 I'll graduate in June and will work as a research assistant from September, therefore I can work full time for Google Summer of Code program with scikit-learn.
@@ -289,3 +266,28 @@ I started doing Machine Learning / Computer Vision research one year ago and hav
 In addition to my research experience, I also build interesting side projects such as [DeepLearningFlappyBird](https://github.com/yenchenlin1994/DeepLearningFlappyBird) which is featured on [Hacker News](https://news.ycombinator.com/item?id=11296439), and work as an contract iOS developer for a startup called [Forest](http://www.forestapp.cc/).
 
 I started to use scikit-learn around September of 2014 and have started to contribute to scikit-learn since January 2016 by improving documentation and fixing minor bugs etc.
+
+### 4. Past Works
+1. [[MRG+1] Use fused type in inplace normalize](https://github.com/scikit-learn/scikit-learn/pull/6539) (Open) 
+2. [[WIP] Add ensemble selection algorithm](https://github.com/scikit-learn/scikit-learn/pull/6540) (Open)
+3. [[MRG+1] Make dump_svmlight_file support sparse y (fixes #6301)](https://github.com/scikit-learn/scikit-learn/pull/6395) (Merged)
+4. [[MRG] Add homogeneous time series cross validation](https://github.com/scikit-learn/scikit-learn/pull/6586) (Open) 
+5. [[MRG] Make GradientBoostingClassifier error message more informative (fixes 6433)](https://github.com/scikit-learn/scikit-learn/pull/6435) (Open)
+6. [[MRG] DOC Add LabelKFold in _BaseKFold's docstring](https://github.com/scikit-learn/scikit-learn/pull/6344) (Open)
+7. [Example document_clustering.py has broken](https://github.com/scikit-learn/scikit-learn/issues/6317) (Open)
+8. [[MRG] DOC Add doc of attributes for VotingClassifier](https://github.com/scikit-learn/scikit-learn/pull/6458) (Merged)
+9. [[MRG] DOC Fix misuse of "it's"](https://github.com/scikit-learn/scikit-learn/pull/6453) (Merged)
+10. [[MRG] DOC Remove redundant words in sklearn](https://github.com/scikit-learn/scikit-learn/pull/6426) (Merged)
+11. [Add test for local linear embedding](https://github.com/scikit-learn/scikit-learn/pull/6393) (Merged)
+12. [[MRG] Remove redundant assignment of variable in test_locally_linear.py](https://github.com/scikit-learn/scikit-learn/pull/6391) (Merged)
+13. [[MRG] Fix broken link of Wainwright's paper (fixes #6383)](https://github.com/scikit-learn/scikit-learn/pull/6384) (Merged)
+14. [[MRG+1] Add test for voting classifier‘s init errors](https://github.com/scikit-learn/scikit-learn/pull/6371) (Merged)
+15. [[MRG+1] Remove redundant assignment of parameter in _split.py](https://github.com/scikit-learn/scikit-learn/pull/6349) (Merged)
+16. [[MRG] DOC Remove redundant that in test_ranking.py](https://github.com/scikit-learn/scikit-learn/pull/6339) (Merged)
+17. [BUG: Normalize LDA transform's return value (fixes #6320)](https://github.com/scikit-learn/scikit-learn/pull/6327) (Merged)
+18. [[MRG] DOC Remove redundant "and" in binary_tree.pxi](https://github.com/scikit-learn/scikit-learn/pull/6293) (Merged)
+19. [[MRG] Fix check_cv error message](https://github.com/scikit-learn/scikit-learn/pull/6292) (Merged)
+20. [[MRG+1] Doc Add doc in DictVectorizer when categorical features are numeric values (fixes #4413)](https://github.com/scikit-learn/scikit-learn/pull/6285) (Merged)
+21. [[MRG] DOC: Fix typo in LDA parameter's doc](https://github.com/scikit-learn/scikit-learn/pull/6267) (Merged)
+22. [[MRG+1]Fix axis label in the plot of multioutput regression tree example](https://github.com/scikit-learn/scikit-learn/pull/6264) (Merged)
+23. [[MRG+1] Make doc for parameter in hierarchical.py consistent](https://github.com/scikit-learn/scikit-learn/pull/6230) (Merged)
