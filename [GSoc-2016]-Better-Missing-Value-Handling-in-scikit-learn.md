@@ -2,6 +2,8 @@
 * Author: Maniteja Nandana
 * Date Created: 2016-03-21
 
+[Link to PDF proposal](https://drive.google.com/open?id=0BzDDRCWPRL5Zd0FJVWlPX3FQVE0)
+
 Feedback on Github or  mailing list welcome!
 
 #Proposed projects
@@ -97,6 +99,9 @@ At present, no metric supports the multioutput-multiclass classification task. T
 
 * Week 13(August 16, 2016 - August 23, 2016)
   * Finish up tests and documentation for the work done and get it ready for final review and merging later.
+
+##Commitments
+During the period till August, I have no other commitments during which I will spend extra time for completing the major parts of the project. The schedule of my job is set to begin from around mid August which coincides with the last few weeks but I will definitely still spend the fullest time on it 
 
 ##Contributions
 
