@@ -3,8 +3,10 @@
 ###Detailed Project Information.
 
 </br>
-**NOTE** - I have added descriptive tags to all the links; Reviewers may find it handy to hower over the links instead of actually visiting them.
 
+**EDIT (14-April-2016)** - As I have finished up only the 1st 2 goals during my GSoC, I have removed all the absurd time promises given by me. Right now I am aiming to finish off the rest of the pending work. I'm using this wiki to track my progress in the same.
+
+**NOTE** - I have added descriptive tags to all the links; Reviewers may find it handy to hower over the links instead of actually visiting them.
 
 ####1. Make CV iterators data independent and provide a clean API w/ deprecations.
 </br>
@@ -63,12 +65,6 @@ I am planning to salvage PR [#4254](https://github.com/scikit-learn/scikit-learn
 
 To keep the diff reviewable (as this was a problem previously), I would like to do this, if possible via 3 different PRs one each for `grid_search.py`, `learning_curve.py` and `cross_validation.py`.
 
-**SIDE NOTE**:
-
-One important note for this deliverable is that, this needs to be done in the month of April itself as quite a few other GSoC projects/PRs involve touching `cross_validation.py` et al. and with this as WIP it would be really difficult to keep all of our works synchronized (since we will be disintegrating the code to multiple files, a clean git rebase is impossible, as git would be blind to our refactoring. Only manual update would work, which may be error prone.)
-
-Also, both of the above goals involve touching most of the code of grid search, cross validation et al., which should give me a good understanding of their design and working. This, I believe, will help me a little in adding the multiple metric support to grid search as cleanly as possible.
-
 **3. Multiple metric support to enhance scikit-learn's CV objects.**
 
 **Motivation:**
@@ -95,9 +91,7 @@ Before such a discussion, I should also acquaint myself well with the current si
 
 Probably related issues/ideas to look at are [#2733](https://github.com/scikit-learn/scikit-learn/issues/2733 "CV Attributes") and [#2079](https://github.com/scikit-learn/scikit-learn/issues/2079).
 
-This would involve 1 week to discuss what needs to be done further upon Mathieu's existing work and scavenging the PR ([#2759](https://github.com/scikit-learn/scikit-learn/issues/2759) and issue [#1850](https://github.com/scikit-learn/scikit-learn/issues/1850)) for comments and discussions to frame a clear TODO.
-
-I believe this can be completed, with full time involvement, by May end.
+This would involve discussing what needs to be done further upon Mathieu's existing work and scavenging the PR ([#2759](https://github.com/scikit-learn/scikit-learn/issues/2759) and issue [#1850](https://github.com/scikit-learn/scikit-learn/issues/1850)) for comments and discussions to frame a clear TODO.
 
 **4. sample_weight support in grid_search et al.**
 
@@ -119,10 +113,6 @@ To be frank I am a bit fuzzy with the various options here, as I have not looked
 * Adding `fit_params` and `scorer_params` to allow multiple such estimator / scorer parameters which add flexibility and also provide a way to support `sample_group`.
 
 Hence I'll start working towards this deliverable by raising a new thread for the same and initiating discussion on the API front and later proceed with the evaluation and implementation.
-
-Since this also involves API discussion, I would take around 3 weeks for the same.
-
-**Estimated completion date:** June 20th
 
 **5. Generalized grid search and early stopping**
 
@@ -175,14 +165,6 @@ There are just a few of the topics that could be included. I'll add more after a
 * I've suggested [at this wiki page](https://github.com/scikit-learn/scikit-learn/wiki/Contributors-Guide) the new structure of the contributors guide. The goal would be to fill up all the sections of the suggested tree of headings. Refer - [#3912](https://github.com/scikit-learn/scikit-learn/issues/3912 "Improve guide to contributing")
 * To add `Examples:` section for as many models as possible. - Refer - [#3846](https://github.com/scikit-learn/scikit-learn/pull/3846 "Add examples to class docs")
 
-**Implementation:**
-
-I intend to work on this in parallel with the main work, since this will also help me understand more about contributor best practices as well as about different machine learning models.
-
-For [#3846](https://github.com/scikit-learn/scikit-learn/issues/3846 "Add example to class docs."), the 98 examples can be split up into one example per day, starting from may.
-
-Put together both the goals of this deliverable should take less than 1 hour per day.
-
 **9. Participate in project wide bug fixes/code reviews along the way.**
 
 I am planning to tackle at the least one bug fix, however minor it may be, unrelated to the scheduled work for that week to help bring minor improvements across our code-base.
@@ -195,7 +177,7 @@ I am planning to tackle at the least one bug fix, however minor it may be, unrel
 
 **EMAIL:** rvraghav93@gmail.com</br>
 
-**TELEPHONE:** +91 9176370278</br>
+**TELEPHONE:** +33 752421000</br>
 
 **TIME ZONE:** GMT + 1:00 [ Paris / France ]</br>
 
