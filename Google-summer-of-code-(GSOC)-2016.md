@@ -66,7 +66,7 @@ Gaël
 
 **Possible mentors:** Manoj Kumar and Joel Nothman
 
-**Possible candidates:** Yen-Chen Lin ([yenchenlin1994](https://github.com/yenchenlin1994)), Devashish Deshpande ([dsquareindia](https://github.com/dsquareindia)).
+**Possible candidates:** Yen-Chen Lin ([yenchenlin](https://github.com/yenchenlin)), Devashish Deshpande ([dsquareindia](https://github.com/dsquareindia)).
 
 **Application Link:** [Yen's proposal](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2016-Proposal:-Adding-fused-types-to-Cython-files), [Devashish's proposal](https://github.com/scikit-learn/scikit-learn/wiki/%5BDevashish%5D-GSoC-2016-project-proposal:-Adding-fused-types-to-Cython-files)
 
