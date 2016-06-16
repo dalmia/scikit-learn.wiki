@@ -67,13 +67,24 @@ To keep the diff reviewable (as this was a problem previously), I would like to 
 
 **3. Multiple metric support to enhance scikit-learn's CV objects.**
 
+**Status:**
+* Part 1/3 (Restructure `grid_scores_` to a dict of 1D arrays that can be imported into pandas as a `DataFrame`) -
+
+  Done and merged in [#6697](https://github.com/scikit-learn/scikit-learn/pull/6697)
+
+* Part 2/3 (Attempt improving the scorer API to enable multiple metric grid search)
+
+* Part 3/3 (Enable multiple metric grid search.)
+
+
+This was suggested by [Joel](https://github.com/jnothman) in the issue [#1848](https://github.com/scikit-learn/scikit-learn/issues/1848 "Rename grid_search module").
 **Motivation:**
 
 Search algorithms to optimize and fine tune the model, currently work only with a single metric. Including support for multiple metric would be really useful as a diagnostic tool to provide more insight into the parameter exploration.
 
 **Goal:**
 
-The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t multiple metrics without having to manually repeat the search individually w.r.t every single metric)
+The end goal here is to provide a mechanism with a clean API to allow multiple metric support (with the ability to explore the model simultaneously w.r.t multiple metrics without having to manually repeat the fit/predict individually for each metric)
 
 **Implementation:**
 
@@ -83,7 +94,7 @@ This is a major work requiring a clean design and a lot of discussions regarding
 
 **NOTE:**
 
-There are a few other things that need to be discussed and consolidated before coding them up. Thanks to [Vlad](https://github.com/vene) for pointing the same out, I should probably allocate enough time for API discussions. 
+There are a few other things that need to be discussed and consolidated before coding them up. Thanks to [Vlad](https://github.com/vene) for pointing the same out.
 
 On the issue of how the output should be handled, people had suggested using [masked arrays](http://docs.scipy.org/doc/numpy/reference/maskedarray.html), Pandas, a better dict of arrays and a dedicated class to handle the output. This needs to be discussed with the other developers and consolidated into a nice solution, now that we would be supporting multiple metrics.
 
@@ -121,8 +132,6 @@ There is a detailed discussion here at [#1626](https://github.com/scikit-learn/s
 The basic idea behind generalized cv is that estimators should provide a nice functionality for tuning its multiple parameters. This should work seamlessly with grid search. Such a setup will help build the estimator specific cv functionality inside the estimator itself and the more generalized stuff into our grid search module which should ideally work together with the estimators CV functionality.
 
 This involves heavy discussions and exchange of multiple ideas as this is a major API change which would involve touching several estimators and the grid search module as well. As [Andreas](https://github.com/amueller) and [Olivier](https://github.com/ogrisel) note, this is probably not easy and might not get fully implemented. But this should at the least kindle enough discussion and attempt at implementing the end goal. This should pave way for a full fledged implementation perhaps in the near future.
-
-**Estimated completion date:** July 31st
 
 **6 Introducing additional CV strategies for non trivial cv tasks**
 
@@ -181,9 +190,9 @@ I am planning to tackle at the least one bug fix, however minor it may be, unrel
 
 **TIME ZONE:** GMT + 1:00 [ Paris / France ]</br>
 
-**IRC NICKNAME:** rvraghav93</br>
+**IRC NICKNAME:** raghavrv</br>
 
-**GITHUB HANDLE:** rvraghav93</br>
+**GITHUB HANDLE:** raghavrv</br>
 
 **BLOG:** http://rvraghav93.blogspot.com</br>
 
@@ -223,19 +232,6 @@ I have made bug fixes at quite a few places and hence am quite well versed with 
 
 ####<u>My Contributions to scikit-learn</u></br></br>
 
-* [#3891](https://github.com/scikit-learn/scikit-learn/pull/3891 "Decision function for the OneVsOneClassifier") - (merged) - Decision function for the `OneVsOneClassifier`
-* [#4295](https://github.com/scikit-learn/scikit-learn/pull/4295 "Scaling scores to (-0.5, 0.5) instead of [-0.4, 0.4]") - (merged) - Scaling scores to `(-0.5, 0.5)` instead of `[-0.4, 0.4]`
-* [#4023](https://github.com/scikit-learn/scikit-learn/pull/4023 "Fix docstring/signature mismatch") - (merged) - Fix docstring/signature mismatch
-* [#4029](https://github.com/scikit-learn/scikit-learn/pull/4029 "Add NotFittedError class and fix all modules to raise uniform errors when not fitted") - (merged) - Add `NotFittedError` class and fix all modules to raise uniform errors when not fitted
-* [#3907](https://github.com/scikit-learn/scikit-learn/pull/3907 "partial_fit tests and assert_xmodel helpers") - (unmerged) - `partial_fit` tests and assert_xmodel helpers;
-* [#4261](https://github.com/scikit-learn/scikit-learn/pull/4261 "Fix broken L1 deprecations and svm scale C example") - (merged) - Fix broken `L1` deprecations and `svm` scale `C` example.
-* [#4362](https://github.com/scikit-learn/scikit-learn/pull/4362 "Make PyFuncDistance (cython) picklable.") - (unmerged) - Make PyFuncDistance (cython) picklable.
-* [#4432](https://github.com/scikit-learn/scikit-learn/pull/4432 "docstring --&gt; comments for a cleaner output in nose verbose mode.") - (unmerged) - docstring --&gt; comments for a cleaner output in nose verbose mode.
-* [#4226](https://github.com/scikit-learn/scikit-learn/pull/4226 "Handle numerical instability in ElasticNetCV and LassoCV") - (merged) - Handle numerical instability in ElasticNetCV and LassoCV
-* [#4076](https://github.com/scikit-learn/scikit-learn/pull/4076 "Add silhouette analysis plot for KMeans") - (merged) - Add silhouette analysis plot for KMeans
-* [#4126](https://github.com/scikit-learn/scikit-learn/pull/4126 "(WIP) - Multilabel Confusion Matrix") - (unmerged) -(WIP) - Multilabel Confusion Matrix
-* [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115 "sample_weight support to MCC.") - (WIP - more tests needed) - sample_weight support to MCC.
-* [#4294](https://github.com/scikit-learn/scikit-learn/pull/4294 "Make CV iterators data independent.") - (WIP - 20%) - Make CV iterators data independent.
-* [#4228](https://github.com/scikit-learn/scikit-learn/pull/4288 "Allow nan for userdefined metric in dbscan et al") - (WIP - 80%) - Allow nan for userdefined metric in dbscan et al
+**(Sorted by the number of discussions)**
 
-Few other minor bug/documentation fixes were not included.
+* https://github.com/scikit-learn/scikit-learn/pulls?q=is%3Apr+author%3Araghavrv+sort%3Acomments-desc
