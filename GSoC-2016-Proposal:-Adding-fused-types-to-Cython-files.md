@@ -198,7 +198,7 @@ sklearn/
     - Refactor KMeans/MiniBatchKMeans to handle sparse float32
     - Make other cluster algorithms support fused type
     - Add test for cluster
-* **Week 4-5 (June 13, 2016 - July 26, 2016)**
+* **Week 4-5 (June 13, 2016 - June 26, 2016)**
     - Make SGD related learning methods support fused type
     - Add test for SGD related learning methods   
 * **Week 6-7 (July 27, 2016 - July 10, 2016)**
