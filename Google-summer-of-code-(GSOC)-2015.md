@@ -130,11 +130,11 @@ Not that use of the GP is dependent on #4270.
 
 ## Multiple metric support for cross-validation and gridsearches
 
-**Possible mentor:** Andreas Mueller, Joel Nothman, Olivier Grisel
+**Mentor:** Andreas Mueller, Joel Nothman, Olivier Grisel
 
-**Possible candidate:** Raghav R V (ragv)
+**Candidate:** Raghav R V ([raghavrv](https://github.com/raghavrv))
 
-**Proposal Link:** [Wiki Page Link](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-:-Various-enhancements-to-the-model-selection-API-of-scikit-learn)
+**Proposal/Report Link:** [Wiki Page Link](https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2015-(Proposal-and-Report)-:-Various-enhancements-to-the-model-selection-API-of-scikit-learn-by-Raghav-R-V-(raghavrv))
 
 **Goal:** Allow the simultaneous evaluation of multiple metric functions (like accuracy, AUC, recall) with a single run on cross-validation or Grid Search.
 
