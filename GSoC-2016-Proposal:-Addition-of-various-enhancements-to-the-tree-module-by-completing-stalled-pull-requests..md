@@ -1,5 +1,5 @@
-[tex'd pdf version here](http://nelsonliu.me/files/nelson-liu-scikit-learn-gsoc.pdf)  
-To provide feedback, please either email me at nfliu [at] uw.edu or edit this wiki page and then notify me by email, I'll be reviewing diffs. Thanks for looking!
+To provide feedback, please email me at amandalmia18 [at] gmail.com. Thanks for the review!
+
 Introduction
 ============
 
@@ -232,54 +232,112 @@ the end of the summer than overscope the project and run out of time.
 
 Student Information
 ===================
+##Personal Information
 
-Personal Information
---------------------
+Name: Aman Dalmia <br />
+Email: amandalmia18@gmail.com <br />
+Telephone: +91 8011492025 <br />
+Time Zone: GMT/UTC +05:30 (IST) <br />
+IRC Nick: adalmia on [webchat.freenode.net][1] <br />
+Github handle: [dalmia][2] <br />
+Blog: https://amandalmia.weebly.com/blog <br />
 
-Name: Nelson Liu <br />
-Email: <nfliu@uw.edu> <br />
-Telephone: +1 714 306 9521 <br />
-Time Zone: GMT/UTC -08:00 (PST, I’m usually in Seattle, San Francisco,
-or Los Angeles) <br />
-IRC Nick: nelson-liu on [freenode](https://webchat.freenode.net/) <br />
-Github handle: [nelson-liu](https://github.com/nelson-liu) <br />
-Blog (Currently empty, I have a few unpublished drafts of posts to
-finalize): [https://blog.nelsonliu.me](http://blog.nelsonliu.me) <br />
+##University Information
 
-University Information
-----------------------
+Name: Indian Institute of Technology, Guwahati, India <br />
+Degree: Bachelor of Technology <br />
+Major: Electronics & Communication <br />
 
-Name: [University of Washington, Seattle](http://www.washington.edu/) <br />
-Degree: Bachelor of Science / Bachelor of Arts <br />
-Major: Computer Science, Statistics, Linguistics
+##About Me
 
-About Me
---------
+My name is [Aman Dalmia][3], and I’m a pre-final year undergraduate
+studying Electronics & Communication Engineering at 
+[Indian Institute of Technology Guwahati, India][8]. I'm currently a 
+member of Prof. [Amit Sethi][4]'s research group, where I work on using 
+Deep learning for Medical imaging. My current project involves predicting cancer 
+recurrence using labeled H&E stained nuclei images of patients. Also, I have
+started working under Prof. [Ashish Anand][5], to work on using Natural Language Processing 
+for genome sequencing. <br /> <br />
+Prior to my engagement with research, I have worked on an idea of mine in the 
+education sector to launch a [mini-startup][6], something that turned out to be a 
+great learning curve for me. I received a scholarship from Google & Tata Trusts for
+the Android Developer Nanodegree Program, offered by Udacity, which was given out to only 
+1000 students all over India. I was among the 9 people selected to attend the 
+[MIT Media Labs Workshop][7], Mumbai held on 26th January, 2017. 
+Also, I love reading books and research papers on topics that interest me and 
+being a self-learner for the most part, I am passionate about learning new things.<br /> <br />
+I have been contributing to scikit-learn since November 2016, which was roughly the 
+time when I got myself familiarized with the library. My experience of contributing 
+to scikit-learn has been a great learning curve and I aim to use Google Summer of Code
+as a platform to become a part of the scikit-learn community and help maintain the
+project in the future. I'm quite familiar with the contribution and review process now, 
+am fairly experienced with the library and am gaining more knowledge in machine learning
+by the day. Also, my understanding of the problem statement and the ability to work 
+independently make me a suitable fit for this project. I’ll be posting regular
+updates of my progress towards the completion of the desired functionalities through a series
+of blog posts on my website and will keep my mentor updated with the same.
 
-My name is [Nelson Liu](http://nelsonliu.me/), and I’m a current
-undergraduate at the [University of Washington,
-Seattle](http://www.washington.edu/), studying computer science,
-statistics, and linguistics. <br />
-I have done two summers of NLP research on automated natural language
-question-answering with [MIT CSAIL’s InfoLab
-Group](http://groups.csail.mit.edu/infolab/). I’m currently a member of
-[Noah Smith’s ARK research group](http://www.ark.cs.washington.edu/),
-where I work on natural language processing for social science. My
-current project involve building a model for prediction of Supreme Court
-case decisions based on submitted amicus briefs. <br />
-Beyond my participation in research, I’m an avid hacker – I love
-building personal side projects in my free time and participating in
-collegiate hackathons. For example, I was Top 20 / 200+ at HackPrinceton
-2015, Top 30 / 300+ at PennApps Winter 2015, and a finalist at AngelHack
-Seattle 2015. I work quickly and efficiently, and love to learn new
-things. <br />
-I started contributing to scikit-learn in November of 2015, but I’ve
-been working with the library since early 2014. Scikit-learn is an
-awesome community to work with, and I believe that its mission of
-democratizing machine learning methods is an important one. I’d love to
-contribute my skills to the project as a Google Summer of Code student. <br />
-I think I’m a great fit for this project because of my experience with
-the library, machine learning experience, and familiarity with the
-contribution and review process. I’m committed to staying in constant
-contact with my project mentor to ensure that we reach optimal
-implementations in the allotted time.
+##Contributions
+* Merged
+ * [[MRG] Added explanation for LARS][20]
+ * [[MRG+2] ENH: used SelectorMixin in BaseRandomizedLinearModel][19]
+ * [[MRG+1] TST: added test for estimators supporting list of weights][18]
+ * [[MRG] Replaced float with int in examples][17]
+ * [[MRG+1] BUG: adding check for ipython notebook][16]
+ * [[MRG + 1] Fix the cross_val_predict function for method='predict_proba'][15]
+ * [[MRG+1] DOC adding a warning on the relation between C and alpha][14]
+ * [[MRG] DOC explaining the physical meaning of the ellipsoids][13]
+ * [[MRG+1] DOC adding info about circleci build artifacts][12]
+ * [[MRG + 1] DOC adding note for bessel correction][11]
+ * [[MRG+2] DOC adding separate `fit()` methods (and docstrings) for DecisionTreeClassifier and DecisionTreeRegressor][10]
+ * [[MRG + 2] DOC adding :user: role to whats_new][9]
+* Open
+ * [[WIP] Correct kernel docstrings to explain evaluation of gradient][21]
+ * [[MRG] Better error message for GPR][22]
+ * [[MRG] ENH: added sparse data support for PolynomialFeatures][23]
+ * [[MRG] Adding LinearKernel to GaussianProcesses][24]
+ * [[WIP] minimize validation of X in adaboost][25]
+ * [[MRG] added parse_version to sklearn.utils][26]
+ * [[MRG] DOC: shift projects missing in related_projects from the wiki page][27]
+ * [[MRG] ENH: added max_train_size to TimeSeriesSplit][28]
+ * [[MRG] Added variable_name as a parameter for check_array][29]
+ * [[MRG] Added support for sparse multilabel y for Nearest neighbor classifiers][30]
+ * [[WIP] Adding support for balanced accuracy][31]
+ * [[MRG] Tests for no sparse y support in RandomForests][32]
+ * [[MRG] ENH: Added block_size parameter for lesser memory consumption][33]
+ * [[WIP] DOC: Changing the docString of OneClassSVM.decision_function][34]
+
+[1]: http://webchat.freenode.net/
+[2]: https://github.com/dalmia
+[3]: http://amandalmia.weebly.com/
+[4]: http://www.iitg.ernet.in/amitsethi/
+[5]: https://in.linkedin.com/in/anandashish
+[6]: https://play.google.com/store/apps/details?id=com.aar.scholarmate&hl=en
+[7]: http://mitemergingworlds.com/mumbai-jan-2017
+[8]: http://www.iitg.ernet.in/
+[9]: https://github.com/scikit-learn/scikit-learn/pull/7818
+[10]: https://github.com/scikit-learn/scikit-learn/pull/7824
+[11]: https://github.com/scikit-learn/scikit-learn/pull/7843
+[12]: https://github.com/scikit-learn/scikit-learn/pull/7855
+[13]: https://github.com/scikit-learn/scikit-learn/pull/7856
+[14]: https://github.com/scikit-learn/scikit-learn/pull/7860
+[15]: https://github.com/scikit-learn/scikit-learn/pull/7889
+[16]: https://github.com/scikit-learn/scikit-learn/pull/7924
+[17]: https://github.com/scikit-learn/scikit-learn/pull/8040
+[18]: https://github.com/scikit-learn/scikit-learn/pull/8261
+[19]: https://github.com/scikit-learn/scikit-learn/pull/8263
+[20]: https://github.com/scikit-learn/scikit-learn/pull/8310
+[21]: https://github.com/scikit-learn/scikit-learn/pull/8412
+[22]: https://github.com/scikit-learn/scikit-learn/pull/8386
+[23]: https://github.com/scikit-learn/scikit-learn/pull/8380
+[24]: https://github.com/scikit-learn/scikit-learn/pull/8373
+[25]: https://github.com/scikit-learn/scikit-learn/pull/8304
+[26]: https://github.com/scikit-learn/scikit-learn/pull/8301
+[27]: https://github.com/scikit-learn/scikit-learn/pull/8297
+[28]: https://github.com/scikit-learn/scikit-learn/pull/8282
+[29]: https://github.com/scikit-learn/scikit-learn/pull/8178
+[30]: https://github.com/scikit-learn/scikit-learn/pull/8096
+[31]: https://github.com/scikit-learn/scikit-learn/pull/8066
+[32]: https://github.com/scikit-learn/scikit-learn/pull/7996
+[33]: https://github.com/scikit-learn/scikit-learn/pull/7979
+[34]: https://github.com/scikit-learn/scikit-learn/pull/7788
